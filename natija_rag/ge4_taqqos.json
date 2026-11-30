@@ -1,0 +1,320 @@
+[
+ {
+  "n": 900,
+  "only_in_a": 0,
+  "only_in_b": 0,
+  "acc_a": 0.68,
+  "acc_b": 0.7488888888888889,
+  "diff_a_minus_b": -0.06888888888888889,
+  "diff_ci95": [
+   -0.09111111111111111,
+   -0.04666666666666667
+  ],
+  "a_right_b_wrong": 23,
+  "a_wrong_b_right": 85,
+  "mcnemar_exact_p": 1.5197882162299861e-09,
+  "diff_ci95_cluster": [
+   -0.09060402684563758,
+   -0.04735667299067788
+  ],
+  "a": "natija_rag/ge4_arctic_bge_k3.jsonl",
+  "b": "natija_rag/ge4_oracle.jsonl",
+  "a_config": {
+   "qlang": "uzn_Latn",
+   "id_lang": "uzn_Latn",
+   "mode": "retrieval",
+   "model": "gemma4:e4b",
+   "prompt": "v1",
+   "dataset": "belebele_uzn.json",
+   "results": "belebele_uzn_rr_fast.json",
+   "entry": "rerankers/bge",
+   "k": 3,
+   "num_ctx": 8192,
+   "num_predict": 16,
+   "backend": "ollama",
+   "reasoning": null
+  },
+  "b_config": {
+   "qlang": "uzn_Latn",
+   "id_lang": "uzn_Latn",
+   "mode": "oracle",
+   "model": "gemma4:e4b",
+   "prompt": "v1",
+   "dataset": "belebele_uzn.json",
+   "results": null,
+   "entry": null,
+   "k": null,
+   "num_ctx": 8192,
+   "num_predict": 16,
+   "backend": "ollama",
+   "reasoning": null
+  },
+  "mcnemar_p_holm": 7.59894108114993e-09,
+  "ci_method": "persentil bootstrap, 10000 qayta tanlash, seed 0, savollar bo'yicha juftlangan; TUZATILMAGAN (Holm faqat McNemar p uchun, oila = shu chaqiruvdagi 6 taqqoslash)"
+ },
+ {
+  "n": 900,
+  "only_in_a": 0,
+  "only_in_b": 0,
+  "acc_a": 0.68,
+  "acc_b": 0.41333333333333333,
+  "diff_a_minus_b": 0.2666666666666667,
+  "diff_ci95": [
+   0.22666666666666666,
+   0.30666666666666664
+  ],
+  "a_right_b_wrong": 318,
+  "a_wrong_b_right": 78,
+  "mcnemar_exact_p": 1.771390044254027e-35,
+  "diff_ci95_cluster": [
+   0.22626931567328917,
+   0.3076923076923077
+  ],
+  "a": "natija_rag/ge4_arctic_bge_k3.jsonl",
+  "b": "natija_rag/ge4_closed.jsonl",
+  "a_config": {
+   "qlang": "uzn_Latn",
+   "id_lang": "uzn_Latn",
+   "mode": "retrieval",
+   "model": "gemma4:e4b",
+   "prompt": "v1",
+   "dataset": "belebele_uzn.json",
+   "results": "belebele_uzn_rr_fast.json",
+   "entry": "rerankers/bge",
+   "k": 3,
+   "num_ctx": 8192,
+   "num_predict": 16,
+   "backend": "ollama",
+   "reasoning": null
+  },
+  "b_config": {
+   "qlang": "uzn_Latn",
+   "id_lang": "uzn_Latn",
+   "mode": "closed",
+   "model": "gemma4:e4b",
+   "prompt": "v1",
+   "dataset": null,
+   "results": null,
+   "entry": null,
+   "k": null,
+   "num_ctx": 8192,
+   "num_predict": 16,
+   "backend": "ollama",
+   "reasoning": null
+  },
+  "mcnemar_p_holm": 1.0628340265524161e-34,
+  "ci_method": "persentil bootstrap, 10000 qayta tanlash, seed 0, savollar bo'yicha juftlangan; TUZATILMAGAN (Holm faqat McNemar p uchun, oila = shu chaqiruvdagi 6 taqqoslash)"
+ },
+ {
+  "n": 900,
+  "only_in_a": 0,
+  "only_in_b": 0,
+  "acc_a": 0.68,
+  "acc_b": 0.6066666666666667,
+  "diff_a_minus_b": 0.07333333333333336,
+  "diff_ci95": [
+   0.045527777777777806,
+   0.10111111111111111
+  ],
+  "a_right_b_wrong": 119,
+  "a_wrong_b_right": 53,
+  "mcnemar_exact_p": 5.277501979327359e-07,
+  "diff_ci95_cluster": [
+   0.04540420819490587,
+   0.10068093228529086
+  ],
+  "a": "natija_rag/ge4_arctic_bge_k3.jsonl",
+  "b": "natija_rag/ge4_bm25_k3.jsonl",
+  "a_config": {
+   "qlang": "uzn_Latn",
+   "id_lang": "uzn_Latn",
+   "mode": "retrieval",
+   "model": "gemma4:e4b",
+   "prompt": "v1",
+   "dataset": "belebele_uzn.json",
+   "results": "belebele_uzn_rr_fast.json",
+   "entry": "rerankers/bge",
+   "k": 3,
+   "num_ctx": 8192,
+   "num_predict": 16,
+   "backend": "ollama",
+   "reasoning": null
+  },
+  "b_config": {
+   "qlang": "uzn_Latn",
+   "id_lang": "uzn_Latn",
+   "mode": "retrieval",
+   "model": "gemma4:e4b",
+   "prompt": "v1",
+   "dataset": "belebele_uzn.json",
+   "results": "belebele_uzn_emb.json",
+   "entry": "embedders/bm25",
+   "k": 3,
+   "num_ctx": 8192,
+   "num_predict": 16,
+   "backend": "ollama",
+   "reasoning": null
+  },
+  "mcnemar_p_holm": 2.1110007917309435e-06,
+  "ci_method": "persentil bootstrap, 10000 qayta tanlash, seed 0, savollar bo'yicha juftlangan; TUZATILMAGAN (Holm faqat McNemar p uchun, oila = shu chaqiruvdagi 6 taqqoslash)"
+ },
+ {
+  "n": 900,
+  "only_in_a": 0,
+  "only_in_b": 0,
+  "acc_a": 0.68,
+  "acc_b": 0.6611111111111111,
+  "diff_a_minus_b": 0.018888888888888955,
+  "diff_ci95": [
+   -0.0011111111111111111,
+   0.03888888888888889
+  ],
+  "a_right_b_wrong": 50,
+  "a_wrong_b_right": 33,
+  "mcnemar_exact_p": 0.07841962481580761,
+  "diff_ci95_cluster": [
+   0.0,
+   0.0379041248606466
+  ],
+  "a": "natija_rag/ge4_arctic_bge_k3.jsonl",
+  "b": "natija_rag/ge4_arctic_k3.jsonl",
+  "a_config": {
+   "qlang": "uzn_Latn",
+   "id_lang": "uzn_Latn",
+   "mode": "retrieval",
+   "model": "gemma4:e4b",
+   "prompt": "v1",
+   "dataset": "belebele_uzn.json",
+   "results": "belebele_uzn_rr_fast.json",
+   "entry": "rerankers/bge",
+   "k": 3,
+   "num_ctx": 8192,
+   "num_predict": 16,
+   "backend": "ollama",
+   "reasoning": null
+  },
+  "b_config": {
+   "qlang": "uzn_Latn",
+   "id_lang": "uzn_Latn",
+   "mode": "retrieval",
+   "model": "gemma4:e4b",
+   "prompt": "v1",
+   "dataset": "belebele_uzn.json",
+   "results": "belebele_uzn_emb.json",
+   "entry": "embedders/arctic",
+   "k": 3,
+   "num_ctx": 8192,
+   "num_predict": 16,
+   "backend": "ollama",
+   "reasoning": null
+  },
+  "mcnemar_p_holm": 0.15683924963161522,
+  "ci_method": "persentil bootstrap, 10000 qayta tanlash, seed 0, savollar bo'yicha juftlangan; TUZATILMAGAN (Holm faqat McNemar p uchun, oila = shu chaqiruvdagi 6 taqqoslash)"
+ },
+ {
+  "n": 900,
+  "only_in_a": 0,
+  "only_in_b": 0,
+  "acc_a": 0.68,
+  "acc_b": 0.6644444444444444,
+  "diff_a_minus_b": 0.015555555555555656,
+  "diff_ci95": [
+   -0.005555555555555556,
+   0.03666666666666667
+  ],
+  "a_right_b_wrong": 55,
+  "a_wrong_b_right": 41,
+  "mcnemar_exact_p": 0.18428587288036472,
+  "diff_ci95_cluster": [
+   -0.0066298342541436465,
+   0.03777777777777778
+  ],
+  "a": "natija_rag/ge4_arctic_bge_k3.jsonl",
+  "b": "natija_rag/ge4_me5_large_k3.jsonl",
+  "a_config": {
+   "qlang": "uzn_Latn",
+   "id_lang": "uzn_Latn",
+   "mode": "retrieval",
+   "model": "gemma4:e4b",
+   "prompt": "v1",
+   "dataset": "belebele_uzn.json",
+   "results": "belebele_uzn_rr_fast.json",
+   "entry": "rerankers/bge",
+   "k": 3,
+   "num_ctx": 8192,
+   "num_predict": 16,
+   "backend": "ollama",
+   "reasoning": null
+  },
+  "b_config": {
+   "qlang": "uzn_Latn",
+   "id_lang": "uzn_Latn",
+   "mode": "retrieval",
+   "model": "gemma4:e4b",
+   "prompt": "v1",
+   "dataset": "belebele_uzn.json",
+   "results": "belebele_uzn_emb.json",
+   "entry": "embedders/me5_large",
+   "k": 3,
+   "num_ctx": 8192,
+   "num_predict": 16,
+   "backend": "ollama",
+   "reasoning": null
+  },
+  "mcnemar_p_holm": 0.18428587288036472,
+  "ci_method": "persentil bootstrap, 10000 qayta tanlash, seed 0, savollar bo'yicha juftlangan; TUZATILMAGAN (Holm faqat McNemar p uchun, oila = shu chaqiruvdagi 6 taqqoslash)"
+ },
+ {
+  "n": 900,
+  "only_in_a": 0,
+  "only_in_b": 0,
+  "acc_a": 0.68,
+  "acc_b": 0.7233333333333334,
+  "diff_a_minus_b": -0.043333333333333335,
+  "diff_ci95": [
+   -0.06555555555555556,
+   -0.022222222222222223
+  ],
+  "a_right_b_wrong": 32,
+  "a_wrong_b_right": 71,
+  "mcnemar_exact_p": 0.00015323388084216908,
+  "diff_ci95_cluster": [
+   -0.06502242152466367,
+   -0.021158129175946547
+  ],
+  "a": "natija_rag/ge4_arctic_bge_k3.jsonl",
+  "b": "natija_rag/ge4_arctic_bge_k1.jsonl",
+  "a_config": {
+   "qlang": "uzn_Latn",
+   "id_lang": "uzn_Latn",
+   "mode": "retrieval",
+   "model": "gemma4:e4b",
+   "prompt": "v1",
+   "dataset": "belebele_uzn.json",
+   "results": "belebele_uzn_rr_fast.json",
+   "entry": "rerankers/bge",
+   "k": 3,
+   "num_ctx": 8192,
+   "num_predict": 16,
+   "backend": "ollama",
+   "reasoning": null
+  },
+  "b_config": {
+   "qlang": "uzn_Latn",
+   "id_lang": "uzn_Latn",
+   "mode": "retrieval",
+   "model": "gemma4:e4b",
+   "prompt": "v1",
+   "dataset": "belebele_uzn.json",
+   "results": "belebele_uzn_rr_fast.json",
+   "entry": "rerankers/bge",
+   "k": 1,
+   "num_ctx": 8192,
+   "num_predict": 16,
+   "backend": "ollama",
+   "reasoning": null
+  },
+  "mcnemar_p_holm": 0.00045970164252650723,
+  "ci_method": "persentil bootstrap, 10000 qayta tanlash, seed 0, savollar bo'yicha juftlangan; TUZATILMAGAN (Holm faqat McNemar p uchun, oila = shu chaqiruvdagi 6 taqqoslash)"
+ }
+]

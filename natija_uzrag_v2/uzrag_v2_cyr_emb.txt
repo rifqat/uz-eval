@@ -1,0 +1,127 @@
+Hujjatlar: 5885, savollar: 1200, qurilma: cuda
+
+> tfidf 
+  => nDCG@10=0.466  R@1=0.275  R@10=0.582  MRR@10=0.467  vaqt=18.6s
+
+> bm25 
+  => nDCG@10=0.513  R@1=0.321  R@10=0.615  MRR@10=0.525  vaqt=8.8s
+
+> bm25_stem 
+  => nDCG@10=0.628  R@1=0.415  R@10=0.725  MRR@10=0.638  vaqt=9.5s
+
+> arctic Snowflake/snowflake-arctic-embed-l-v2.0
+  dtype: torch.float32
+  => nDCG@10=0.740  R@1=0.495  R@10=0.829  MRR@10=0.764  vaqt=191.9s
+
+> e5_instruct intfloat/multilingual-e5-large-instruct
+  dtype: torch.float32
+  => nDCG@10=0.669  R@1=0.438  R@10=0.769  MRR@10=0.692  vaqt=123.1s
+
+> qwen3_0.6b Qwen/Qwen3-Embedding-0.6B
+  dtype: torch.float32
+  => nDCG@10=0.506  R@1=0.305  R@10=0.624  MRR@10=0.510  vaqt=453.4s
+
+> e5_small_uz sukhrobnurali/uzbek-e5-small
+  dtype: torch.float32
+  => nDCG@10=0.433  R@1=0.240  R@10=0.556  MRR@10=0.430  vaqt=10.3s
+
+> gemma2 google/embeddinggemma-2
+  dtype: torch.float32
+  => nDCG@10=0.531  R@1=0.343  R@10=0.634  MRR@10=0.535  vaqt=155.2s
+
+> bge_m3 BAAI/bge-m3
+  dtype: torch.float32
+  => nDCG@10=0.747  R@1=0.508  R@10=0.832  MRR@10=0.776  vaqt=190.1s
+
+> labse sentence-transformers/LaBSE
+  dtype: torch.float32
+  => nDCG@10=0.529  R@1=0.307  R@10=0.653  MRR@10=0.543  vaqt=34.1s
+
+> me5_large intfloat/multilingual-e5-large
+  dtype: torch.float32
+  => nDCG@10=0.497  R@1=0.326  R@10=0.582  MRR@10=0.518  vaqt=122.3s
+
+> me5_base intfloat/multilingual-e5-base
+  dtype: torch.float32
+  => nDCG@10=0.428  R@1=0.274  R@10=0.518  MRR@10=0.437  vaqt=39.8s
+
+> gte_ml_base Alibaba-NLP/gte-multilingual-base
+[transformers] [1mGteModel LOAD REPORT[0m from: Alibaba-NLP/gte-multilingual-base
+Key               | Status     |  | 
+------------------+------------+--+-
+classifier.weight | UNEXPECTED |  | 
+classifier.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+  dtype: torch.float32
+  => nDCG@10=0.620  R@1=0.390  R@10=0.733  MRR@10=0.638  vaqt=80.2s
+
+> granite_278m ibm-granite/granite-embedding-278m-multilingual
+  dtype: torch.float32
+  => nDCG@10=0.358  R@1=0.207  R@10=0.453  MRR@10=0.358  vaqt=39.4s
+
+> gemma_300m unsloth/embeddinggemma-300m
+  dtype: torch.float32
+  => nDCG@10=0.503  R@1=0.327  R@10=0.597  MRR@10=0.506  vaqt=100.6s
+
+> minilm_uz sukhrobnurali/uzbek-minilm
+  dtype: torch.float32
+  => nDCG@10=0.297  R@1=0.158  R@10=0.402  MRR@10=0.286  vaqt=10.4s
+
+> nomic_v2_moe nomic-ai/nomic-embed-text-v2-moe
+  dtype: torch.float32
+  => nDCG@10=0.594  R@1=0.372  R@10=0.704  MRR@10=0.605  vaqt=77.0s
+
+> arctic_m Snowflake/snowflake-arctic-embed-m-v2.0
+  dtype: torch.float32
+  => nDCG@10=0.425  R@1=0.243  R@10=0.534  MRR@10=0.423  vaqt=80.7s
+
+> e5_small_uz_512 sukhrobnurali/uzbek-e5-small
+  dtype: torch.float32
+  => nDCG@10=0.439  R@1=0.253  R@10=0.550  MRR@10=0.439  vaqt=17.6s
+
+> minilm_uz_512 sukhrobnurali/uzbek-minilm
+  dtype: torch.float32
+  => nDCG@10=0.188  R@1=0.100  R@10=0.256  MRR@10=0.191  vaqt=17.8s
+
+> qwen3_0.6b_off Qwen/Qwen3-Embedding-0.6B
+  dtype: torch.float32
+  => nDCG@10=0.510  R@1=0.306  R@10=0.631  MRR@10=0.511  vaqt=452.8s
+
+> gemma2_ret google/embeddinggemma-2
+  dtype: torch.float32
+  => nDCG@10=0.549  R@1=0.362  R@10=0.645  MRR@10=0.555  vaqt=155.2s
+
+> e5_instruct_web intfloat/multilingual-e5-large-instruct
+  dtype: torch.float32
+  => nDCG@10=0.655  R@1=0.423  R@10=0.758  MRR@10=0.675  vaqt=123.3s
+
+=== Embedding modellar ===
+Model                   R@1       R@5      R@10   nDCG@10    MRR@10   vaqt(s)
+-----------------------------------------------------------------------------
+bge_m3                0.508     0.765     0.832     0.747     0.776     190.1
+arctic                0.495     0.770     0.829     0.740     0.764     191.9
+e5_instruct           0.438     0.706     0.769     0.669     0.692     123.1
+e5_instruct_web       0.423     0.697     0.758     0.655     0.675     123.3
+bm25_stem             0.415     0.666     0.725     0.628     0.638       9.5
+gte_ml_base           0.390     0.656     0.733     0.620     0.638      80.2
+nomic_v2_moe          0.372     0.644     0.704     0.594     0.605      77.0
+gemma2_ret            0.362     0.591     0.645     0.549     0.555     155.2
+gemma2                0.343     0.577     0.634     0.531     0.535     155.2
+labse                 0.307     0.575     0.653     0.529     0.543      34.1
+bm25                  0.321     0.554     0.615     0.513     0.525       8.8
+qwen3_0.6b_off        0.306     0.567     0.631     0.510     0.511     452.8
+qwen3_0.6b            0.305     0.561     0.624     0.506     0.510     453.4
+gemma_300m            0.327     0.554     0.597     0.503     0.506     100.6
+me5_large             0.326     0.524     0.582     0.497     0.518     122.3
+tfidf                 0.275     0.510     0.582     0.466     0.467      18.6
+e5_small_uz_512       0.253     0.488     0.550     0.439     0.439      17.6
+e5_small_uz           0.240     0.491     0.556     0.433     0.430      10.3
+me5_base              0.274     0.457     0.518     0.428     0.437      39.8
+arctic_m              0.243     0.482     0.534     0.425     0.423      80.7
+granite_278m          0.207     0.398     0.453     0.358     0.358      39.4
+minilm_uz             0.158     0.339     0.402     0.297     0.286      10.4
+minilm_uz_512         0.100     0.212     0.256     0.188     0.191      17.8
+
+Natijalar saqlandi: natija_uzrag_v2/uzrag_v2_cyr_emb.json

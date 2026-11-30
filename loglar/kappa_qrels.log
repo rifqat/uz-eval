@@ -1,0 +1,25 @@
+{
+ "n_common": 13408,
+ "only_a": 0,
+ "only_b": 0,
+ "agreement": 0.9442869928400954,
+ "kappa_3": 0.8271347101365167,
+ "kappa_3_linear": 0.8843888939871858,
+ "kappa_binary": 0.8502954375561618,
+ "kappa_binary_strict": 0.9406554893286974,
+ "dist_a": {
+  "0": 10791,
+  "1": 1189,
+  "2": 1428
+ },
+ "dist_b": {
+  "0": 10995,
+  "1": 1080,
+  "2": 1333
+ },
+ "adjudicated": 0,
+ "single_annotated_used": 0,
+ "single_annotated_dropped": 0,
+ "unresolved_disagreements": 747
+}
+-> data/uzrag/qrels.json (qrels: 1200 savol; hal qilinmagan kelishmovchilik: 747)

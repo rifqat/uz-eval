@@ -1,0 +1,1239 @@
+=== muhit: dgx-DGX-Station | 2026-11-08 14:47:39 | GPU=1 | HF_HOME=/raid/Projects/embedding_reranker_rag/hf_cache | OLLAMA_URL=http://127.0.0.1:11435
+1, Tesla V100-DGXS-32GB, 580.173.02, 32768 MiB, 10 MiB
+torch 2.14.1+cu126 | cuda 12.6 | transformers 5.22.1 | sentence-transformers 6.2.0
+=== o'tkazildi: mxbai_large belebele_uzn_rr_slow.json da bor (run_A dayoq hisoblangan)
+=== o'tkazildi: mxbai_large webfaq_uzb_rr_slow.json da bor (run_A dayoq hisoblangan)
+
+=== 14:47:47 NLLB 600M savollar uz->ru
+Loading weights:   0%|          | 0/512 [00:00<?, ?it/s]Loading weights: 100%|██████████| 512/512 [00:00<00:00, 14624.25it/s]
+facebook/nllb-200-distilled-600M yuklandi (5s, cuda, float32); uzn_Latn -> rus_Cyrl
+  640/900 segment (17s, 37.9 seg/s)
+facebook/nllb-200-distilled-600M: 900 ta (queries), 900 noyob segment, 22s (41.56 segment/s, 0.02 s/matn) -> data/belebele_mt_uzn2rus_nllb600m.json
+  Quyidagi gaplardan qaysi biri sherlarning xatti-harakatlarini to'g'ri tasvirlamaydi?  ->  Какая из этих слов не точно описывает поведение львов?
+  Quyonlar qaysi turdagi yirtqichlar uchun doimiy o'lja hisoblanadi?  ->  Для каких видов диких животных кролики являются постоянной добычей?
+  Quyidagilardan qaysi biri odatda kichik mushuksimonlar tomonidan ovlanadi?  ->  Какой из следующих обычно охотится на маленьких кошек?
+
+=== 14:48:19 NLLB 1.3B savollar uz->ru
+Loading weights:   0%|          | 0/1016 [00:00<?, ?it/s]Loading weights: 100%|██████████| 1016/1016 [00:00<00:00, 13742.24it/s]
+facebook/nllb-200-distilled-1.3B yuklandi (6s, cuda, float32); uzn_Latn -> rus_Cyrl
+  640/900 segment (30s, 21.2 seg/s)
+facebook/nllb-200-distilled-1.3B: 900 ta (queries), 900 noyob segment, 39s (23.30 segment/s, 0.04 s/matn) -> data/belebele_mt_uzn2rus_nllb13b.json
+  Quyidagi gaplardan qaysi biri sherlarning xatti-harakatlarini to'g'ri tasvirlamaydi?  ->  Какое из следующих утверждений неверно описывает поведение льва?
+  Quyonlar qaysi turdagi yirtqichlar uchun doimiy o'lja hisoblanadi?  ->  Для каких видов хищников кролики являются постоянной добычей?
+  Quyidagilardan qaysi biri odatda kichik mushuksimonlar tomonidan ovlanadi?  ->  Какие из следующих животных обычно охотятся на мелких кошек?
+
+=== 14:49:08 NLLB 3.3B savollar uz->ru
+Loading weights:   0%|          | 0/1016 [00:00<?, ?it/s]Loading weights: 100%|██████████| 1016/1016 [00:00<00:00, 11715.71it/s]
+facebook/nllb-200-3.3B yuklandi (8s, cuda, float32); uzn_Latn -> rus_Cyrl
+  640/900 segment (59s, 10.8 seg/s)
+facebook/nllb-200-3.3B: 900 ta (queries), 900 noyob segment, 75s (12.03 segment/s, 0.08 s/matn) -> data/belebele_mt_uzn2rus_nllb33b.json
+  Quyidagi gaplardan qaysi biri sherlarning xatti-harakatlarini to'g'ri tasvirlamaydi?  ->  Какое из следующих утверждений не соответствует поведению льва?
+  Quyonlar qaysi turdagi yirtqichlar uchun doimiy o'lja hisoblanadi?  ->  Для каких видов хищников кролики являются постоянной добычей?
+  Quyidagilardan qaysi biri odatda kichik mushuksimonlar tomonidan ovlanadi?  ->  Какие из этих животных обычно охотятся на маленьких котят?
+
+=== 14:50:36 NLLB 3.3B savollar uz->en
+Loading weights:   0%|          | 0/1016 [00:00<?, ?it/s]Loading weights: 100%|██████████| 1016/1016 [00:00<00:00, 12190.72it/s]
+facebook/nllb-200-3.3B yuklandi (8s, cuda, float32); uzn_Latn -> eng_Latn
+  640/900 segment (46s, 13.8 seg/s)
+facebook/nllb-200-3.3B: 900 ta (queries), 900 noyob segment, 59s (15.18 segment/s, 0.07 s/matn) -> data/belebele_mt_uzn2eng_nllb33b.json
+  Quyidagi gaplardan qaysi biri sherlarning xatti-harakatlarini to'g'ri tasvirlamaydi?  ->  Which of the following sentences does not accurately describe the behavior of lions?
+  Quyonlar qaysi turdagi yirtqichlar uchun doimiy o'lja hisoblanadi?  ->  What kind of predators prey on rabbits all the time?
+  Quyidagilardan qaysi biri odatda kichik mushuksimonlar tomonidan ovlanadi?  ->  Which of the following is most commonly hunted by small felines?
+
+=== 14:51:49 NLLB 3.3B korpus ru->uz
+Loading weights:   0%|          | 0/1016 [00:00<?, ?it/s]Loading weights: 100%|██████████| 1016/1016 [00:00<00:00, 12151.51it/s]
+facebook/nllb-200-3.3B yuklandi (8s, cuda, float32); rus_Cyrl -> uzn_Latn
+  640/2041 segment (136s, 4.7 seg/s)
+  1280/2041 segment (224s, 5.7 seg/s)
+  1920/2041 segment (285s, 6.7 seg/s)
+facebook/nllb-200-3.3B: 488 ta (corpus), 2041 noyob segment, 292s (7.00 segment/s, 0.60 s/matn) -> data/belebele_dmt_rus2uzn_nllb33b.json
+  Убедитесь, что ваша рука расслаблена насколько это возможно и в то же время правильно попадает по всем нотам, также постарайтесь не делать много посто  ->  Qo'lingizni iloji boricha bo'shatib, har bir notaga to'g'ri tegishingizga ishonch hosil qiling va barmoqlaringiz bilan juda ko'p harakat qilmang. Bu e
+  Одной из наиболее распространённых проблем при попытке конвертирования фильма в формат DVD является вылет развертки. Большинство телевизоров сделано т  ->  Filmni DVD formatga aylantirishda eng ko'p uchraydigan muammolardan biri shundaki, filmning sarlavhasi chiqib ketadi. Televizorlarning aksariyati keng
+  Американский план опирался на проведение скоординированных атак из трёх разных направлений. Генарал Джон Кадвалдер начнет диверсионную атаку против га  ->  Amerika rejasi uchta turli yo'nalishlardan kelishilgan hujumlarni amalga oshirishga asoslangan. General Jon Kadvalder Bordentoundagi ingliz garnizonla
+
+=== 14:56:54 NLLB 3.3B korpus en->uz
+Loading weights:   0%|          | 0/1016 [00:00<?, ?it/s]Loading weights: 100%|██████████| 1016/1016 [00:00<00:00, 15401.23it/s]
+facebook/nllb-200-3.3B yuklandi (8s, cuda, float32); eng_Latn -> uzn_Latn
+  640/1967 segment (127s, 5.0 seg/s)
+  1280/1967 segment (213s, 6.0 seg/s)
+  1920/1967 segment (272s, 7.1 seg/s)
+facebook/nllb-200-3.3B: 488 ta (corpus), 1967 noyob segment, 275s (7.17 segment/s, 0.56 s/matn) -> data/belebele_dmt_eng2uzn_nllb33b.json
+  Make sure your hand is as relaxed as possible while still hitting all the notes correctly - also try not to make much extraneous motion with your fing  ->  Qo'lingiz iloji boricha xotirjam bo'lishiga ishonch hosil qiling, shu bilan birga barcha notalarni to'g'ri urishda davom eting - shuningdek, barmoqlar
+  One of the most common problems when trying to convert a movie to DVD format is the overscan. Most televisions are made in a way to please the general  ->  Filmni DVD formatga aylantirishda eng keng tarqalgan muammolardan biri bu ortiqcha skanerlashdir. Televizorlarning aksariyati keng ommaga yoqadigan ta
+  The American plan relied on launching coordinated attacks from three different directions. General John Cadwalder would launch a diversionary attack a  ->  Amerika rejasi uchta turli yo'nalishlardan kelishilgan hujumlarni amalga oshirishga asoslangan edi. General Jon Kadvalder, qo'llab-quvvatlashni to'xta
+
+=== 15:01:41 qidiruv: NLLB 600m tarjimasi (uz->ru)
+Hujjatlar: 488, savollar: 900, qurilma: cuda
+
+> arctic Snowflake/snowflake-arctic-embed-l-v2.0
+  dtype: torch.float32
+  => nDCG@10=0.877  R@1=0.811  R@10=0.940  MRR@10=0.856  vaqt=6.1s
+
+=== Embedding modellar ===
+Model          R@1       R@5      R@10   nDCG@10    MRR@10   vaqt(s)
+--------------------------------------------------------------------
+arctic       0.811     0.919     0.940     0.877     0.856       6.1
+
+> reranker bge BAAI/bge-reranker-v2-m3
+  dtype: torch.float32
+  => nDCG@10=0.907  R@1=0.859  R@10=0.948  MRR@10=0.893  vaqt=266.7s  batch=20  xotira~3.9GB
+
+=== Rerankerlar (arctic top-20 ustida) ===
+Model                        R@1       R@5      R@10   nDCG@10    MRR@10   vaqt(s)
+----------------------------------------------------------------------------------
+arctic + bge               0.859     0.936     0.948     0.907     0.893     266.7
+arctic (rerankersiz)       0.811     0.919     0.940     0.877     0.856       0.0
+
+Natijalar saqlandi: natija_A/tarjima_uzn2rus_nllb600m.json
+
+=== 15:06:33 qidiruv: NLLB 13b tarjimasi (uz->ru)
+Hujjatlar: 488, savollar: 900, qurilma: cuda
+
+> arctic Snowflake/snowflake-arctic-embed-l-v2.0
+  dtype: torch.float32
+  => nDCG@10=0.889  R@1=0.820  R@10=0.954  MRR@10=0.868  vaqt=6.1s
+
+=== Embedding modellar ===
+Model          R@1       R@5      R@10   nDCG@10    MRR@10   vaqt(s)
+--------------------------------------------------------------------
+arctic       0.820     0.929     0.954     0.889     0.868       6.1
+
+> reranker bge BAAI/bge-reranker-v2-m3
+  dtype: torch.float32
+  => nDCG@10=0.925  R@1=0.878  R@10=0.966  MRR@10=0.912  vaqt=268.2s  batch=20  xotira~3.5GB
+
+=== Rerankerlar (arctic top-20 ustida) ===
+Model                        R@1       R@5      R@10   nDCG@10    MRR@10   vaqt(s)
+----------------------------------------------------------------------------------
+arctic + bge               0.878     0.953     0.966     0.925     0.912     268.2
+arctic (rerankersiz)       0.820     0.929     0.954     0.889     0.868       0.0
+
+Natijalar saqlandi: natija_A/tarjima_uzn2rus_nllb13b.json
+
+=== 15:11:25 qidiruv: NLLB 33b tarjimasi (uz->ru)
+Hujjatlar: 488, savollar: 900, qurilma: cuda
+
+> arctic Snowflake/snowflake-arctic-embed-l-v2.0
+  dtype: torch.float32
+  => nDCG@10=0.895  R@1=0.830  R@10=0.952  MRR@10=0.876  vaqt=6.1s
+
+=== Embedding modellar ===
+Model          R@1       R@5      R@10   nDCG@10    MRR@10   vaqt(s)
+--------------------------------------------------------------------
+arctic       0.830     0.939     0.952     0.895     0.876       6.1
+
+> reranker bge BAAI/bge-reranker-v2-m3
+  dtype: torch.float32
+  => nDCG@10=0.929  R@1=0.886  R@10=0.966  MRR@10=0.917  vaqt=270.3s  batch=20  xotira~3.4GB
+
+=== Rerankerlar (arctic top-20 ustida) ===
+Model                        R@1       R@5      R@10   nDCG@10    MRR@10   vaqt(s)
+----------------------------------------------------------------------------------
+arctic + bge               0.886     0.954     0.966     0.929     0.917     270.3
+arctic (rerankersiz)       0.830     0.939     0.952     0.895     0.876       0.0
+
+Natijalar saqlandi: natija_A/tarjima_uzn2rus_nllb33b.json
+
+=== 15:16:20 qidiruv: NLLB 3.3B tarjimasi (uz->en)
+Hujjatlar: 488, savollar: 900, qurilma: cuda
+
+> arctic Snowflake/snowflake-arctic-embed-l-v2.0
+  dtype: torch.float32
+  => nDCG@10=0.924  R@1=0.878  R@10=0.968  MRR@10=0.910  vaqt=5.3s
+
+=== Embedding modellar ===
+Model          R@1       R@5      R@10   nDCG@10    MRR@10   vaqt(s)
+--------------------------------------------------------------------
+arctic       0.878     0.954     0.968     0.924     0.910       5.3
+
+> reranker bge BAAI/bge-reranker-v2-m3
+  dtype: torch.float32
+  => nDCG@10=0.942  R@1=0.907  R@10=0.970  MRR@10=0.932  vaqt=216.3s  batch=20  xotira~3.3GB
+
+=== Rerankerlar (arctic top-20 ustida) ===
+Model                        R@1       R@5      R@10   nDCG@10    MRR@10   vaqt(s)
+----------------------------------------------------------------------------------
+arctic + bge               0.907     0.963     0.970     0.942     0.932     216.3
+arctic (rerankersiz)       0.878     0.954     0.968     0.924     0.910       0.0
+
+Natijalar saqlandi: natija_A/tarjima_uzn2eng_nllb33b.json
+
+=== 15:20:20 ikki tilli indeks: uz savol -> ru korpus
+900 savol, 488 hujjat; model arctic; qurilma cuda
+  kodlash: 13s
+  dtype: torch.float32
+  direct + bge(orig): nDCG@10 0.817 (18000 yangi juftlik, 270s qo'shimcha)
+  qmt + bge(orig): nDCG@10 0.849 (8460 yangi juftlik, 121s qo'shimcha)
+  dmt + bge(orig): nDCG@10 0.835 (5967 yangi juftlik, 80s qo'shimcha)
+  bi_max + bge(orig): nDCG@10 0.836 (0 yangi juftlik, 0s qo'shimcha)
+  bi_rrf + bge(orig): nDCG@10 0.829 (340 yangi juftlik, 7s qo'shimcha)
+  qmt_dmt + bge(orig): nDCG@10 0.844 (594 yangi juftlik, 12s qo'shimcha)
+  all_rrf + bge(orig): nDCG@10 0.837 (78 yangi juftlik, 2s qo'shimcha)
+  direct + bge(qmt): nDCG@10 0.878 (18000 yangi juftlik, 267s qo'shimcha)
+  qmt + bge(qmt): nDCG@10 0.929 (8460 yangi juftlik, 119s qo'shimcha)
+  dmt + bge(qmt): nDCG@10 0.907 (5967 yangi juftlik, 78s qo'shimcha)
+  bi_max + bge(qmt): nDCG@10 0.909 (0 yangi juftlik, 0s qo'shimcha)
+  bi_rrf + bge(qmt): nDCG@10 0.898 (340 yangi juftlik, 7s qo'shimcha)
+  qmt_dmt + bge(qmt): nDCG@10 0.927 (594 yangi juftlik, 11s qo'shimcha)
+  all_rrf + bge(qmt): nDCG@10 0.920 (78 yangi juftlik, 2s qo'shimcha)
+  direct + bge(dmt): nDCG@10 0.880 (18000 yangi juftlik, 297s qo'shimcha)
+  qmt + bge(dmt): nDCG@10 0.929 (8460 yangi juftlik, 137s qo'shimcha)
+  dmt + bge(dmt): nDCG@10 0.908 (5967 yangi juftlik, 90s qo'shimcha)
+  bi_max + bge(dmt): nDCG@10 0.909 (0 yangi juftlik, 0s qo'shimcha)
+  bi_rrf + bge(dmt): nDCG@10 0.899 (340 yangi juftlik, 7s qo'shimcha)
+  qmt_dmt + bge(dmt): nDCG@10 0.928 (594 yangi juftlik, 12s qo'shimcha)
+  all_rrf + bge(dmt): nDCG@10 0.920 (78 yangi juftlik, 2s qo'shimcha)
+
+=== Ikki tilli indeksatsiya (arctic) ===
+Model                       R@1       R@5      R@10   nDCG@10    MRR@10   vaqt(s)
+---------------------------------------------------------------------------------
+qmt + bge(qmt)            0.886     0.954     0.966     0.929     0.917       nan
+qmt + bge(dmt)            0.889     0.956     0.967     0.929     0.916       nan
+qmt_dmt + bge(dmt)        0.890     0.954     0.963     0.928     0.917       nan
+qmt_dmt + bge(qmt)        0.882     0.952     0.964     0.927     0.915       nan
+all_rrf + bge(dmt)        0.883     0.944     0.952     0.920     0.910       nan
+all_rrf + bge(qmt)        0.879     0.943     0.953     0.920     0.908       nan
+bi_max + bge(dmt)         0.874     0.932     0.938     0.909     0.899       nan
+bi_max + bge(qmt)         0.871     0.930     0.939     0.909     0.899       nan
+dmt + bge(dmt)            0.873     0.931     0.937     0.908     0.898       nan
+dmt + bge(qmt)            0.870     0.928     0.937     0.907     0.897       nan
+bi_rrf + bge(dmt)         0.864     0.921     0.928     0.899     0.889       nan
+bi_rrf + bge(qmt)         0.862     0.920     0.928     0.898     0.889       nan
+qmt                       0.830     0.939     0.952     0.895     0.876       nan
+direct + bge(dmt)         0.848     0.899     0.907     0.880     0.871       nan
+qmt_dmt                   0.802     0.918     0.953     0.879     0.855       nan
+direct + bge(qmt)         0.842     0.901     0.908     0.878     0.869       nan
+all_rrf                   0.789     0.906     0.933     0.861     0.838       nan
+qmt + bge(orig)           0.771     0.884     0.934     0.849     0.822       nan
+bi_max                    0.779     0.884     0.916     0.846     0.824       nan
+qmt_dmt + bge(orig)       0.768     0.883     0.924     0.844     0.818       nan
+dmt                       0.770     0.878     0.912     0.839     0.816       nan
+all_rrf + bge(orig)       0.763     0.871     0.916     0.837     0.812       nan
+bi_max + bge(orig)        0.762     0.873     0.914     0.836     0.811       nan
+dmt + bge(orig)           0.761     0.871     0.913     0.835     0.810       nan
+bi_rrf                    0.762     0.873     0.908     0.834     0.811       nan
+bi_rrf + bge(orig)        0.760     0.868     0.902     0.829     0.806       nan
+direct + bge(orig)        0.753     0.852     0.884     0.817     0.796       nan
+direct                    0.728     0.859     0.887     0.808     0.783       nan
+  vaqt(s) = nan: bu jadvalda usul bo'yicha vaqt o'lchanmaydi (kodlash umumiy; reranker ballari keshlanadi, usul bo'yicha vaqt tartibga bog'liq). Reranker narxi pastda (keshsiz o'lchov).
+
+Reranker vaqti (bge, isitishdan keyin, faqat rr.score): bitta usulni keshsiz reranklash (top-20 x 900 savol) | hamma usullar, kesh bilan:
+  orig  direct: 18000 juftlik, 270.1s (15.01 ms/juftlik) | 33439 juftlik, 492.0s
+  qmt   direct: 18000 juftlik, 266.4s (14.80 ms/juftlik) | 33439 juftlik, 484.2s
+  dmt   direct: 18000 juftlik, 296.9s (16.49 ms/juftlik) | 33439 juftlik, 544.7s
+
+nDCG@10 farqi 'direct' ga nisbatan: farq [bootstrap 95% CI, tuzatilmagan], p (randomization), p_holm (27 ta taqqoslash ichida):
+  qmt + bge(qmt)                   +0.121 [+0.101, +0.142]  p=0.0001  p_holm=0.0027
+  qmt + bge(dmt)                   +0.121 [+0.101, +0.141]  p=0.0001  p_holm=0.0027
+  qmt_dmt + bge(dmt)               +0.120 [+0.101, +0.140]  p=0.0001  p_holm=0.0027
+  qmt_dmt + bge(qmt)               +0.119 [+0.100, +0.139]  p=0.0001  p_holm=0.0027
+  all_rrf + bge(dmt)               +0.112 [+0.093, +0.131]  p=0.0001  p_holm=0.0027
+  all_rrf + bge(qmt)               +0.112 [+0.093, +0.131]  p=0.0001  p_holm=0.0027
+  bi_max + bge(dmt)                +0.101 [+0.083, +0.119]  p=0.0001  p_holm=0.0027
+  bi_max + bge(qmt)                +0.101 [+0.083, +0.119]  p=0.0001  p_holm=0.0027
+  dmt + bge(dmt)                   +0.100 [+0.082, +0.118]  p=0.0001  p_holm=0.0027
+  dmt + bge(qmt)                   +0.099 [+0.081, +0.117]  p=0.0001  p_holm=0.0027
+  bi_rrf + bge(dmt)                +0.091 [+0.074, +0.108]  p=0.0001  p_holm=0.0027
+  bi_rrf + bge(qmt)                +0.090 [+0.074, +0.107]  p=0.0001  p_holm=0.0027
+  qmt                              +0.087 [+0.069, +0.105]  p=0.0001  p_holm=0.0027
+  direct + bge(dmt)                +0.072 [+0.057, +0.087]  p=0.0001  p_holm=0.0027
+  qmt_dmt                          +0.071 [+0.056, +0.086]  p=0.0001  p_holm=0.0027
+  direct + bge(qmt)                +0.070 [+0.056, +0.085]  p=0.0001  p_holm=0.0027
+  all_rrf                          +0.053 [+0.043, +0.063]  p=0.0001  p_holm=0.0027
+  qmt + bge(orig)                  +0.041 [+0.024, +0.058]  p=0.0001  p_holm=0.0027
+  bi_max                           +0.038 [+0.024, +0.053]  p=0.0001  p_holm=0.0027
+  qmt_dmt + bge(orig)              +0.036 [+0.019, +0.053]  p=0.0001  p_holm=0.0027
+  dmt                              +0.031 [+0.015, +0.047]  p=0.0002  p_holm=0.0027
+  all_rrf + bge(orig)              +0.029 [+0.012, +0.045]  p=0.0009  p_holm=0.0045
+  bi_max + bge(orig)               +0.028 [+0.012, +0.044]  p=0.0010  p_holm=0.0045
+  dmt + bge(orig)                  +0.027 [+0.011, +0.043]  p=0.0016  p_holm=0.0048
+  bi_rrf                           +0.026 [+0.017, +0.035]  p=0.0001  p_holm=0.0027
+  bi_rrf + bge(orig)               +0.021 [+0.005, +0.038]  p=0.0103  p_holm=0.0206
+  direct + bge(orig)               +0.009 [-0.005, +0.024]  p=0.2156  p_holm=0.2156
+
+nDCG@10 farqi o'sha usulning reranksiz qatoriga nisbatan (reranker foydasi): farq [bootstrap 95% CI, tuzatilmagan], p (randomization), p_holm (21 ta taqqoslash ichida):
+  qmt + bge(qmt)                   +0.035 [+0.024, +0.046]  p=0.0001  p_holm=0.0021
+  qmt + bge(dmt)                   +0.034 [+0.021, +0.048]  p=0.0001  p_holm=0.0021
+  qmt_dmt + bge(dmt)               +0.049 [+0.037, +0.062]  p=0.0001  p_holm=0.0021
+  qmt_dmt + bge(qmt)               +0.048 [+0.036, +0.062]  p=0.0001  p_holm=0.0021
+  all_rrf + bge(dmt)               +0.059 [+0.045, +0.074]  p=0.0001  p_holm=0.0021
+  all_rrf + bge(qmt)               +0.059 [+0.045, +0.073]  p=0.0001  p_holm=0.0021
+  bi_max + bge(dmt)                +0.063 [+0.049, +0.077]  p=0.0001  p_holm=0.0021
+  bi_max + bge(qmt)                +0.062 [+0.048, +0.078]  p=0.0001  p_holm=0.0021
+  dmt + bge(dmt)                   +0.069 [+0.055, +0.084]  p=0.0001  p_holm=0.0021
+  dmt + bge(qmt)                   +0.068 [+0.053, +0.084]  p=0.0001  p_holm=0.0021
+  bi_rrf + bge(dmt)                +0.065 [+0.051, +0.079]  p=0.0001  p_holm=0.0021
+  bi_rrf + bge(qmt)                +0.064 [+0.050, +0.080]  p=0.0001  p_holm=0.0021
+  direct + bge(dmt)                +0.072 [+0.057, +0.087]  p=0.0001  p_holm=0.0021
+  direct + bge(qmt)                +0.070 [+0.056, +0.085]  p=0.0001  p_holm=0.0021
+  qmt + bge(orig)                  -0.046 [-0.063, -0.028]  p=0.0001  p_holm=0.0021
+  qmt_dmt + bge(orig)              -0.035 [-0.051, -0.018]  p=0.0001  p_holm=0.0021
+  all_rrf + bge(orig)              -0.024 [-0.040, -0.009]  p=0.0026  p_holm=0.0130
+  bi_max + bge(orig)               -0.010 [-0.027, +0.006]  p=0.2247  p_holm=0.8623
+  dmt + bge(orig)                  -0.004 [-0.021, +0.013]  p=0.6518  p_holm=1.0000
+  bi_rrf + bge(orig)               -0.005 [-0.020, +0.011]  p=0.5631  p_holm=1.0000
+  direct + bge(orig)               +0.009 [-0.005, +0.024]  p=0.2156  p_holm=0.8623
+
+nDCG@10 farqi 'direct + bge(orig)' ga nisbatan (reranklangan tillararo baseline): farq [bootstrap 95% CI, tuzatilmagan], p (randomization), p_holm (20 ta taqqoslash ichida):
+  qmt + bge(qmt)                   +0.112 [+0.092, +0.132]  p=0.0001  p_holm=0.0020
+  qmt + bge(dmt)                   +0.111 [+0.092, +0.131]  p=0.0001  p_holm=0.0020
+  qmt_dmt + bge(dmt)               +0.111 [+0.092, +0.130]  p=0.0001  p_holm=0.0020
+  qmt_dmt + bge(qmt)               +0.110 [+0.091, +0.129]  p=0.0001  p_holm=0.0020
+  all_rrf + bge(dmt)               +0.103 [+0.084, +0.121]  p=0.0001  p_holm=0.0020
+  all_rrf + bge(qmt)               +0.102 [+0.084, +0.121]  p=0.0001  p_holm=0.0020
+  bi_max + bge(dmt)                +0.092 [+0.074, +0.109]  p=0.0001  p_holm=0.0020
+  bi_max + bge(qmt)                +0.091 [+0.074, +0.109]  p=0.0001  p_holm=0.0020
+  dmt + bge(dmt)                   +0.091 [+0.073, +0.109]  p=0.0001  p_holm=0.0020
+  dmt + bge(qmt)                   +0.090 [+0.072, +0.108]  p=0.0001  p_holm=0.0020
+  bi_rrf + bge(dmt)                +0.082 [+0.065, +0.098]  p=0.0001  p_holm=0.0020
+  bi_rrf + bge(qmt)                +0.081 [+0.065, +0.098]  p=0.0001  p_holm=0.0020
+  direct + bge(dmt)                +0.063 [+0.049, +0.077]  p=0.0001  p_holm=0.0020
+  direct + bge(qmt)                +0.061 [+0.048, +0.075]  p=0.0001  p_holm=0.0020
+  qmt + bge(orig)                  +0.031 [+0.021, +0.042]  p=0.0001  p_holm=0.0020
+  qmt_dmt + bge(orig)              +0.027 [+0.018, +0.036]  p=0.0001  p_holm=0.0020
+  all_rrf + bge(orig)              +0.019 [+0.012, +0.028]  p=0.0001  p_holm=0.0020
+  bi_max + bge(orig)               +0.019 [+0.011, +0.027]  p=0.0001  p_holm=0.0020
+  dmt + bge(orig)                  +0.018 [+0.009, +0.026]  p=0.0001  p_holm=0.0020
+  bi_rrf + bge(orig)               +0.012 [+0.005, +0.019]  p=0.0005  p_holm=0.0020
+
+-> natija_A/ikki_tilli_rus_nllb33b.json
+
+=== 15:46:26 ikki tilli indeks: uz savol -> ru korpus (savol tarjimasi gemma4:26b)
+900 savol, 488 hujjat; model arctic; qurilma cuda
+  kodlash: 13s
+  dtype: torch.float32
+  direct + bge(orig): nDCG@10 0.817 (18000 yangi juftlik, 270s qo'shimcha)
+  qmt + bge(orig): nDCG@10 0.847 (8181 yangi juftlik, 118s qo'shimcha)
+  dmt + bge(orig): nDCG@10 0.835 (6013 yangi juftlik, 81s qo'shimcha)
+  bi_max + bge(orig): nDCG@10 0.836 (0 yangi juftlik, 0s qo'shimcha)
+  bi_rrf + bge(orig): nDCG@10 0.829 (321 yangi juftlik, 7s qo'shimcha)
+  qmt_dmt + bge(orig): nDCG@10 0.843 (603 yangi juftlik, 12s qo'shimcha)
+  all_rrf + bge(orig): nDCG@10 0.834 (85 yangi juftlik, 2s qo'shimcha)
+  direct + bge(qmt): nDCG@10 0.880 (18000 yangi juftlik, 267s qo'shimcha)
+  qmt + bge(qmt): nDCG@10 0.928 (8181 yangi juftlik, 116s qo'shimcha)
+  dmt + bge(qmt): nDCG@10 0.907 (6013 yangi juftlik, 79s qo'shimcha)
+  bi_max + bge(qmt): nDCG@10 0.909 (0 yangi juftlik, 0s qo'shimcha)
+  bi_rrf + bge(qmt): nDCG@10 0.899 (321 yangi juftlik, 7s qo'shimcha)
+  qmt_dmt + bge(qmt): nDCG@10 0.924 (603 yangi juftlik, 12s qo'shimcha)
+  all_rrf + bge(qmt): nDCG@10 0.917 (85 yangi juftlik, 2s qo'shimcha)
+  direct + bge(dmt): nDCG@10 0.880 (18000 yangi juftlik, 297s qo'shimcha)
+  qmt + bge(dmt): nDCG@10 0.926 (8181 yangi juftlik, 132s qo'shimcha)
+  dmt + bge(dmt): nDCG@10 0.908 (6013 yangi juftlik, 91s qo'shimcha)
+  bi_max + bge(dmt): nDCG@10 0.909 (0 yangi juftlik, 0s qo'shimcha)
+  bi_rrf + bge(dmt): nDCG@10 0.899 (321 yangi juftlik, 7s qo'shimcha)
+  qmt_dmt + bge(dmt): nDCG@10 0.925 (603 yangi juftlik, 12s qo'shimcha)
+  all_rrf + bge(dmt): nDCG@10 0.916 (85 yangi juftlik, 2s qo'shimcha)
+
+=== Ikki tilli indeksatsiya (arctic) ===
+Model                       R@1       R@5      R@10   nDCG@10    MRR@10   vaqt(s)
+---------------------------------------------------------------------------------
+qmt + bge(qmt)            0.883     0.958     0.968     0.928     0.915       nan
+qmt + bge(dmt)            0.884     0.951     0.966     0.926     0.913       nan
+qmt_dmt + bge(dmt)        0.887     0.948     0.960     0.925     0.913       nan
+qmt_dmt + bge(qmt)        0.880     0.950     0.962     0.924     0.911       nan
+all_rrf + bge(qmt)        0.878     0.941     0.950     0.917     0.906       nan
+all_rrf + bge(dmt)        0.879     0.940     0.948     0.916     0.906       nan
+bi_max + bge(dmt)         0.874     0.932     0.938     0.909     0.899       nan
+bi_max + bge(qmt)         0.871     0.930     0.939     0.909     0.899       nan
+dmt + bge(dmt)            0.873     0.931     0.937     0.908     0.898       nan
+dmt + bge(qmt)            0.869     0.928     0.937     0.907     0.897       nan
+bi_rrf + bge(qmt)         0.861     0.921     0.930     0.899     0.889       nan
+bi_rrf + bge(dmt)         0.864     0.921     0.928     0.899     0.889       nan
+qmt                       0.834     0.937     0.957     0.897     0.878       nan
+direct + bge(qmt)         0.844     0.900     0.909     0.880     0.871       nan
+direct + bge(dmt)         0.848     0.899     0.907     0.880     0.871       nan
+qmt_dmt                   0.802     0.918     0.950     0.878     0.854       nan
+all_rrf                   0.796     0.908     0.937     0.866     0.843       nan
+qmt + bge(orig)           0.772     0.884     0.930     0.847     0.822       nan
+bi_max                    0.779     0.884     0.916     0.846     0.824       nan
+qmt_dmt + bge(orig)       0.768     0.884     0.923     0.843     0.818       nan
+dmt                       0.770     0.878     0.912     0.839     0.816       nan
+bi_max + bge(orig)        0.762     0.873     0.914     0.836     0.811       nan
+dmt + bge(orig)           0.761     0.871     0.913     0.835     0.810       nan
+bi_rrf                    0.762     0.873     0.908     0.834     0.811       nan
+all_rrf + bge(orig)       0.761     0.873     0.911     0.834     0.810       nan
+bi_rrf + bge(orig)        0.760     0.868     0.902     0.829     0.806       nan
+direct + bge(orig)        0.753     0.852     0.884     0.817     0.796       nan
+direct                    0.728     0.859     0.887     0.808     0.783       nan
+  vaqt(s) = nan: bu jadvalda usul bo'yicha vaqt o'lchanmaydi (kodlash umumiy; reranker ballari keshlanadi, usul bo'yicha vaqt tartibga bog'liq). Reranker narxi pastda (keshsiz o'lchov).
+
+Reranker vaqti (bge, isitishdan keyin, faqat rr.score): bitta usulni keshsiz reranklash (top-20 x 900 savol) | hamma usullar, kesh bilan:
+  orig  direct: 18000 juftlik, 269.9s (15.00 ms/juftlik) | 33203 juftlik, 488.4s
+  qmt   direct: 18000 juftlik, 266.7s (14.81 ms/juftlik) | 33203 juftlik, 481.4s
+  dmt   direct: 18000 juftlik, 296.6s (16.48 ms/juftlik) | 33203 juftlik, 540.4s
+
+nDCG@10 farqi 'direct' ga nisbatan: farq [bootstrap 95% CI, tuzatilmagan], p (randomization), p_holm (27 ta taqqoslash ichida):
+  qmt + bge(qmt)                   +0.120 [+0.101, +0.140]  p=0.0001  p_holm=0.0027
+  qmt + bge(dmt)                   +0.118 [+0.099, +0.138]  p=0.0001  p_holm=0.0027
+  qmt_dmt + bge(dmt)               +0.117 [+0.097, +0.136]  p=0.0001  p_holm=0.0027
+  qmt_dmt + bge(qmt)               +0.116 [+0.097, +0.135]  p=0.0001  p_holm=0.0027
+  all_rrf + bge(qmt)               +0.109 [+0.091, +0.128]  p=0.0001  p_holm=0.0027
+  all_rrf + bge(dmt)               +0.108 [+0.089, +0.127]  p=0.0001  p_holm=0.0027
+  bi_max + bge(dmt)                +0.101 [+0.083, +0.119]  p=0.0001  p_holm=0.0027
+  bi_max + bge(qmt)                +0.101 [+0.084, +0.119]  p=0.0001  p_holm=0.0027
+  dmt + bge(dmt)                   +0.100 [+0.082, +0.118]  p=0.0001  p_holm=0.0027
+  dmt + bge(qmt)                   +0.099 [+0.081, +0.116]  p=0.0001  p_holm=0.0027
+  bi_rrf + bge(qmt)                +0.091 [+0.075, +0.108]  p=0.0001  p_holm=0.0027
+  bi_rrf + bge(dmt)                +0.091 [+0.074, +0.108]  p=0.0001  p_holm=0.0027
+  qmt                              +0.089 [+0.072, +0.107]  p=0.0001  p_holm=0.0027
+  direct + bge(qmt)                +0.072 [+0.058, +0.087]  p=0.0001  p_holm=0.0027
+  direct + bge(dmt)                +0.072 [+0.057, +0.087]  p=0.0001  p_holm=0.0027
+  qmt_dmt                          +0.070 [+0.055, +0.085]  p=0.0001  p_holm=0.0027
+  all_rrf                          +0.058 [+0.047, +0.068]  p=0.0001  p_holm=0.0027
+  qmt + bge(orig)                  +0.039 [+0.022, +0.057]  p=0.0001  p_holm=0.0027
+  bi_max                           +0.038 [+0.024, +0.053]  p=0.0001  p_holm=0.0027
+  qmt_dmt + bge(orig)              +0.035 [+0.018, +0.052]  p=0.0001  p_holm=0.0027
+  dmt                              +0.031 [+0.015, +0.047]  p=0.0002  p_holm=0.0027
+  bi_max + bge(orig)               +0.028 [+0.012, +0.044]  p=0.0010  p_holm=0.0050
+  dmt + bge(orig)                  +0.027 [+0.011, +0.043]  p=0.0016  p_holm=0.0064
+  bi_rrf                           +0.026 [+0.017, +0.035]  p=0.0001  p_holm=0.0027
+  all_rrf + bge(orig)              +0.026 [+0.010, +0.042]  p=0.0026  p_holm=0.0078
+  bi_rrf + bge(orig)               +0.021 [+0.005, +0.038]  p=0.0103  p_holm=0.0206
+  direct + bge(orig)               +0.009 [-0.005, +0.024]  p=0.2156  p_holm=0.2156
+
+nDCG@10 farqi o'sha usulning reranksiz qatoriga nisbatan (reranker foydasi): farq [bootstrap 95% CI, tuzatilmagan], p (randomization), p_holm (21 ta taqqoslash ichida):
+  qmt + bge(qmt)                   +0.031 [+0.020, +0.042]  p=0.0001  p_holm=0.0021
+  qmt + bge(dmt)                   +0.029 [+0.017, +0.041]  p=0.0001  p_holm=0.0021
+  qmt_dmt + bge(dmt)               +0.047 [+0.034, +0.060]  p=0.0001  p_holm=0.0021
+  qmt_dmt + bge(qmt)               +0.046 [+0.034, +0.059]  p=0.0001  p_holm=0.0021
+  all_rrf + bge(qmt)               +0.051 [+0.038, +0.065]  p=0.0001  p_holm=0.0021
+  all_rrf + bge(dmt)               +0.050 [+0.037, +0.064]  p=0.0001  p_holm=0.0021
+  bi_max + bge(dmt)                +0.063 [+0.049, +0.077]  p=0.0001  p_holm=0.0021
+  bi_max + bge(qmt)                +0.063 [+0.049, +0.077]  p=0.0001  p_holm=0.0021
+  dmt + bge(dmt)                   +0.069 [+0.055, +0.084]  p=0.0001  p_holm=0.0021
+  dmt + bge(qmt)                   +0.068 [+0.053, +0.083]  p=0.0001  p_holm=0.0021
+  bi_rrf + bge(qmt)                +0.065 [+0.051, +0.080]  p=0.0001  p_holm=0.0021
+  bi_rrf + bge(dmt)                +0.065 [+0.051, +0.079]  p=0.0001  p_holm=0.0021
+  direct + bge(qmt)                +0.072 [+0.058, +0.087]  p=0.0001  p_holm=0.0021
+  direct + bge(dmt)                +0.072 [+0.057, +0.087]  p=0.0001  p_holm=0.0021
+  qmt + bge(orig)                  -0.050 [-0.067, -0.033]  p=0.0001  p_holm=0.0021
+  qmt_dmt + bge(orig)              -0.035 [-0.051, -0.018]  p=0.0001  p_holm=0.0021
+  bi_max + bge(orig)               -0.010 [-0.027, +0.006]  p=0.2247  p_holm=0.8623
+  dmt + bge(orig)                  -0.004 [-0.021, +0.013]  p=0.6518  p_holm=1.0000
+  all_rrf + bge(orig)              -0.032 [-0.048, -0.017]  p=0.0001  p_holm=0.0021
+  bi_rrf + bge(orig)               -0.005 [-0.020, +0.011]  p=0.5631  p_holm=1.0000
+  direct + bge(orig)               +0.009 [-0.005, +0.024]  p=0.2156  p_holm=0.8623
+
+nDCG@10 farqi 'direct + bge(orig)' ga nisbatan (reranklangan tillararo baseline): farq [bootstrap 95% CI, tuzatilmagan], p (randomization), p_holm (20 ta taqqoslash ichida):
+  qmt + bge(qmt)                   +0.111 [+0.092, +0.130]  p=0.0001  p_holm=0.0020
+  qmt + bge(dmt)                   +0.109 [+0.089, +0.128]  p=0.0001  p_holm=0.0020
+  qmt_dmt + bge(dmt)               +0.107 [+0.088, +0.126]  p=0.0001  p_holm=0.0020
+  qmt_dmt + bge(qmt)               +0.107 [+0.088, +0.126]  p=0.0001  p_holm=0.0020
+  all_rrf + bge(qmt)               +0.100 [+0.082, +0.118]  p=0.0001  p_holm=0.0020
+  all_rrf + bge(dmt)               +0.099 [+0.081, +0.117]  p=0.0001  p_holm=0.0020
+  bi_max + bge(dmt)                +0.092 [+0.074, +0.109]  p=0.0001  p_holm=0.0020
+  bi_max + bge(qmt)                +0.091 [+0.074, +0.109]  p=0.0001  p_holm=0.0020
+  dmt + bge(dmt)                   +0.091 [+0.073, +0.109]  p=0.0001  p_holm=0.0020
+  dmt + bge(qmt)                   +0.089 [+0.071, +0.107]  p=0.0001  p_holm=0.0020
+  bi_rrf + bge(qmt)                +0.082 [+0.066, +0.098]  p=0.0001  p_holm=0.0020
+  bi_rrf + bge(dmt)                +0.082 [+0.065, +0.098]  p=0.0001  p_holm=0.0020
+  direct + bge(qmt)                +0.063 [+0.050, +0.077]  p=0.0001  p_holm=0.0020
+  direct + bge(dmt)                +0.063 [+0.049, +0.077]  p=0.0001  p_holm=0.0020
+  qmt + bge(orig)                  +0.030 [+0.020, +0.041]  p=0.0001  p_holm=0.0020
+  qmt_dmt + bge(orig)              +0.026 [+0.017, +0.034]  p=0.0001  p_holm=0.0020
+  bi_max + bge(orig)               +0.019 [+0.011, +0.027]  p=0.0001  p_holm=0.0020
+  dmt + bge(orig)                  +0.018 [+0.009, +0.026]  p=0.0001  p_holm=0.0020
+  all_rrf + bge(orig)              +0.017 [+0.010, +0.024]  p=0.0001  p_holm=0.0020
+  bi_rrf + bge(orig)               +0.012 [+0.005, +0.019]  p=0.0005  p_holm=0.0020
+
+-> natija_A/ikki_tilli_rus_gemma26b.json
+
+=== 16:12:22 ikki tilli indeks: uz savol -> en korpus
+900 savol, 488 hujjat; model arctic; qurilma cuda
+  kodlash: 12s
+  dtype: torch.float32
+  direct + bge(orig): nDCG@10 0.790 (18000 yangi juftlik, 224s qo'shimcha)
+  qmt + bge(orig): nDCG@10 0.825 (8916 yangi juftlik, 105s qo'shimcha)
+  dmt + bge(orig): nDCG@10 0.807 (6674 yangi juftlik, 80s qo'shimcha)
+  bi_max + bge(orig): nDCG@10 0.807 (0 yangi juftlik, 0s qo'shimcha)
+  bi_rrf + bge(orig): nDCG@10 0.800 (536 yangi juftlik, 10s qo'shimcha)
+  qmt_dmt + bge(orig): nDCG@10 0.815 (706 yangi juftlik, 12s qo'shimcha)
+  all_rrf + bge(orig): nDCG@10 0.813 (101 yangi juftlik, 2s qo'shimcha)
+  direct + bge(qmt): nDCG@10 0.878 (18000 yangi juftlik, 221s qo'shimcha)
+  qmt + bge(qmt): nDCG@10 0.942 (8916 yangi juftlik, 102s qo'shimcha)
+  dmt + bge(qmt): nDCG@10 0.916 (6674 yangi juftlik, 79s qo'shimcha)
+  bi_max + bge(qmt): nDCG@10 0.916 (0 yangi juftlik, 0s qo'shimcha)
+  bi_rrf + bge(qmt): nDCG@10 0.907 (536 yangi juftlik, 10s qo'shimcha)
+  qmt_dmt + bge(qmt): nDCG@10 0.935 (706 yangi juftlik, 12s qo'shimcha)
+  all_rrf + bge(qmt): nDCG@10 0.936 (101 yangi juftlik, 2s qo'shimcha)
+  direct + bge(dmt): nDCG@10 0.870 (18000 yangi juftlik, 286s qo'shimcha)
+  qmt + bge(dmt): nDCG@10 0.935 (8916 yangi juftlik, 132s qo'shimcha)
+  dmt + bge(dmt): nDCG@10 0.906 (6674 yangi juftlik, 103s qo'shimcha)
+  bi_max + bge(dmt): nDCG@10 0.906 (0 yangi juftlik, 0s qo'shimcha)
+  bi_rrf + bge(dmt): nDCG@10 0.897 (536 yangi juftlik, 11s qo'shimcha)
+  qmt_dmt + bge(dmt): nDCG@10 0.926 (706 yangi juftlik, 14s qo'shimcha)
+  all_rrf + bge(dmt): nDCG@10 0.925 (101 yangi juftlik, 2s qo'shimcha)
+
+=== Ikki tilli indeksatsiya (arctic) ===
+Model                       R@1       R@5      R@10   nDCG@10    MRR@10   vaqt(s)
+---------------------------------------------------------------------------------
+qmt + bge(qmt)            0.907     0.963     0.970     0.942     0.932       nan
+all_rrf + bge(qmt)        0.901     0.956     0.963     0.936     0.926       nan
+qmt_dmt + bge(qmt)        0.900     0.957     0.962     0.935     0.926       nan
+qmt + bge(dmt)            0.893     0.960     0.972     0.935     0.922       nan
+qmt_dmt + bge(dmt)        0.889     0.949     0.961     0.926     0.915       nan
+all_rrf + bge(dmt)        0.888     0.949     0.959     0.925     0.914       nan
+qmt                       0.878     0.954     0.968     0.924     0.910       nan
+dmt + bge(qmt)            0.888     0.932     0.939     0.916     0.909       nan
+bi_max + bge(qmt)         0.888     0.932     0.939     0.916     0.909       nan
+bi_rrf + bge(qmt)         0.878     0.922     0.930     0.907     0.899       nan
+dmt + bge(dmt)            0.873     0.928     0.936     0.906     0.896       nan
+bi_max + bge(dmt)         0.873     0.928     0.936     0.906     0.896       nan
+bi_rrf + bge(dmt)         0.864     0.917     0.926     0.897     0.887       nan
+qmt_dmt                   0.824     0.942     0.957     0.894     0.874       nan
+direct + bge(qmt)         0.852     0.894     0.900     0.878     0.871       nan
+direct + bge(dmt)         0.839     0.891     0.896     0.870     0.861       nan
+all_rrf                   0.784     0.910     0.939     0.864     0.839       nan
+bi_max                    0.767     0.891     0.921     0.844     0.819       nan
+dmt                       0.764     0.887     0.919     0.841     0.816       nan
+qmt + bge(orig)           0.737     0.872     0.920     0.825     0.796       nan
+bi_rrf                    0.738     0.868     0.901     0.819     0.793       nan
+qmt_dmt + bge(orig)       0.728     0.854     0.909     0.815     0.785       nan
+all_rrf + bge(orig)       0.724     0.859     0.908     0.813     0.783       nan
+dmt + bge(orig)           0.729     0.850     0.892     0.807     0.780       nan
+bi_max + bge(orig)        0.729     0.850     0.892     0.807     0.780       nan
+bi_rrf + bge(orig)        0.720     0.840     0.888     0.800     0.773       nan
+direct + bge(orig)        0.718     0.833     0.864     0.790     0.766       nan
+direct                    0.692     0.829     0.864     0.779     0.751       nan
+  vaqt(s) = nan: bu jadvalda usul bo'yicha vaqt o'lchanmaydi (kodlash umumiy; reranker ballari keshlanadi, usul bo'yicha vaqt tartibga bog'liq). Reranker narxi pastda (keshsiz o'lchov).
+
+Reranker vaqti (bge, isitishdan keyin, faqat rr.score): bitta usulni keshsiz reranklash (top-20 x 900 savol) | hamma usullar, kesh bilan:
+  orig  direct: 18000 juftlik, 224.1s (12.45 ms/juftlik) | 34933 juftlik, 432.5s
+  qmt   direct: 18000 juftlik, 220.8s (12.27 ms/juftlik) | 34933 juftlik, 425.6s
+  dmt   direct: 18000 juftlik, 285.8s (15.88 ms/juftlik) | 34933 juftlik, 546.6s
+
+nDCG@10 farqi 'direct' ga nisbatan: farq [bootstrap 95% CI, tuzatilmagan], p (randomization), p_holm (27 ta taqqoslash ichida):
+  qmt + bge(qmt)                   +0.163 [+0.140, +0.186]  p=0.0001  p_holm=0.0027
+  all_rrf + bge(qmt)               +0.157 [+0.135, +0.179]  p=0.0001  p_holm=0.0027
+  qmt_dmt + bge(qmt)               +0.156 [+0.134, +0.177]  p=0.0001  p_holm=0.0027
+  qmt + bge(dmt)                   +0.156 [+0.134, +0.178]  p=0.0001  p_holm=0.0027
+  qmt_dmt + bge(dmt)               +0.147 [+0.126, +0.169]  p=0.0001  p_holm=0.0027
+  all_rrf + bge(dmt)               +0.146 [+0.125, +0.167]  p=0.0001  p_holm=0.0027
+  qmt                              +0.145 [+0.125, +0.167]  p=0.0001  p_holm=0.0027
+  dmt + bge(qmt)                   +0.137 [+0.116, +0.159]  p=0.0001  p_holm=0.0027
+  bi_max + bge(qmt)                +0.137 [+0.116, +0.159]  p=0.0001  p_holm=0.0027
+  bi_rrf + bge(qmt)                +0.128 [+0.108, +0.147]  p=0.0001  p_holm=0.0027
+  dmt + bge(dmt)                   +0.127 [+0.106, +0.148]  p=0.0001  p_holm=0.0027
+  bi_max + bge(dmt)                +0.127 [+0.106, +0.148]  p=0.0001  p_holm=0.0027
+  bi_rrf + bge(dmt)                +0.118 [+0.099, +0.137]  p=0.0001  p_holm=0.0027
+  qmt_dmt                          +0.115 [+0.096, +0.134]  p=0.0001  p_holm=0.0027
+  direct + bge(qmt)                +0.099 [+0.083, +0.116]  p=0.0001  p_holm=0.0027
+  direct + bge(dmt)                +0.091 [+0.075, +0.107]  p=0.0001  p_holm=0.0027
+  all_rrf                          +0.085 [+0.072, +0.098]  p=0.0001  p_holm=0.0027
+  bi_max                           +0.065 [+0.047, +0.083]  p=0.0001  p_holm=0.0027
+  dmt                              +0.062 [+0.044, +0.081]  p=0.0001  p_holm=0.0027
+  qmt + bge(orig)                  +0.047 [+0.028, +0.065]  p=0.0001  p_holm=0.0027
+  bi_rrf                           +0.040 [+0.030, +0.050]  p=0.0001  p_holm=0.0027
+  qmt_dmt + bge(orig)              +0.036 [+0.017, +0.054]  p=0.0002  p_holm=0.0027
+  all_rrf + bge(orig)              +0.034 [+0.015, +0.052]  p=0.0005  p_holm=0.0027
+  dmt + bge(orig)                  +0.028 [+0.010, +0.047]  p=0.0031  p_holm=0.0124
+  bi_max + bge(orig)               +0.028 [+0.010, +0.047]  p=0.0031  p_holm=0.0124
+  bi_rrf + bge(orig)               +0.021 [+0.004, +0.039]  p=0.0178  p_holm=0.0356
+  direct + bge(orig)               +0.011 [-0.006, +0.028]  p=0.2016  p_holm=0.2016
+
+nDCG@10 farqi o'sha usulning reranksiz qatoriga nisbatan (reranker foydasi): farq [bootstrap 95% CI, tuzatilmagan], p (randomization), p_holm (21 ta taqqoslash ichida):
+  qmt + bge(qmt)                   +0.017 [+0.007, +0.028]  p=0.0010  p_holm=0.0040
+  all_rrf + bge(qmt)               +0.072 [+0.057, +0.087]  p=0.0001  p_holm=0.0021
+  qmt_dmt + bge(qmt)               +0.041 [+0.028, +0.053]  p=0.0001  p_holm=0.0021
+  qmt + bge(dmt)                   +0.010 [-0.001, +0.021]  p=0.0710  p_holm=0.1420
+  qmt_dmt + bge(dmt)               +0.032 [+0.020, +0.045]  p=0.0001  p_holm=0.0021
+  all_rrf + bge(dmt)               +0.061 [+0.046, +0.076]  p=0.0001  p_holm=0.0021
+  dmt + bge(qmt)                   +0.075 [+0.060, +0.090]  p=0.0001  p_holm=0.0021
+  bi_max + bge(qmt)                +0.072 [+0.058, +0.087]  p=0.0001  p_holm=0.0021
+  bi_rrf + bge(qmt)                +0.087 [+0.072, +0.104]  p=0.0001  p_holm=0.0021
+  dmt + bge(dmt)                   +0.064 [+0.051, +0.079]  p=0.0001  p_holm=0.0021
+  bi_max + bge(dmt)                +0.062 [+0.049, +0.076]  p=0.0001  p_holm=0.0021
+  bi_rrf + bge(dmt)                +0.077 [+0.062, +0.094]  p=0.0001  p_holm=0.0021
+  direct + bge(qmt)                +0.099 [+0.083, +0.116]  p=0.0001  p_holm=0.0021
+  direct + bge(dmt)                +0.091 [+0.075, +0.107]  p=0.0001  p_holm=0.0021
+  qmt + bge(orig)                  -0.099 [-0.117, -0.081]  p=0.0001  p_holm=0.0021
+  qmt_dmt + bge(orig)              -0.079 [-0.098, -0.061]  p=0.0001  p_holm=0.0021
+  all_rrf + bge(orig)              -0.051 [-0.068, -0.034]  p=0.0001  p_holm=0.0021
+  dmt + bge(orig)                  -0.034 [-0.053, -0.016]  p=0.0004  p_holm=0.0021
+  bi_max + bge(orig)               -0.036 [-0.055, -0.018]  p=0.0003  p_holm=0.0021
+  bi_rrf + bge(orig)               -0.019 [-0.036, -0.002]  p=0.0318  p_holm=0.0954
+  direct + bge(orig)               +0.011 [-0.006, +0.028]  p=0.2016  p_holm=0.2016
+
+nDCG@10 farqi 'direct + bge(orig)' ga nisbatan (reranklangan tillararo baseline): farq [bootstrap 95% CI, tuzatilmagan], p (randomization), p_holm (20 ta taqqoslash ichida):
+  qmt + bge(qmt)                   +0.152 [+0.129, +0.175]  p=0.0001  p_holm=0.0020
+  all_rrf + bge(qmt)               +0.146 [+0.125, +0.167]  p=0.0001  p_holm=0.0020
+  qmt_dmt + bge(qmt)               +0.145 [+0.123, +0.167]  p=0.0001  p_holm=0.0020
+  qmt + bge(dmt)                   +0.145 [+0.124, +0.166]  p=0.0001  p_holm=0.0020
+  qmt_dmt + bge(dmt)               +0.136 [+0.116, +0.157]  p=0.0001  p_holm=0.0020
+  all_rrf + bge(dmt)               +0.135 [+0.115, +0.155]  p=0.0001  p_holm=0.0020
+  dmt + bge(qmt)                   +0.126 [+0.105, +0.148]  p=0.0001  p_holm=0.0020
+  bi_max + bge(qmt)                +0.126 [+0.105, +0.148]  p=0.0001  p_holm=0.0020
+  bi_rrf + bge(qmt)                +0.117 [+0.097, +0.137]  p=0.0001  p_holm=0.0020
+  dmt + bge(dmt)                   +0.116 [+0.096, +0.137]  p=0.0001  p_holm=0.0020
+  bi_max + bge(dmt)                +0.116 [+0.096, +0.137]  p=0.0001  p_holm=0.0020
+  bi_rrf + bge(dmt)                +0.107 [+0.088, +0.125]  p=0.0001  p_holm=0.0020
+  direct + bge(qmt)                +0.089 [+0.072, +0.105]  p=0.0001  p_holm=0.0020
+  direct + bge(dmt)                +0.080 [+0.066, +0.095]  p=0.0001  p_holm=0.0020
+  qmt + bge(orig)                  +0.036 [+0.024, +0.048]  p=0.0001  p_holm=0.0020
+  qmt_dmt + bge(orig)              +0.025 [+0.015, +0.035]  p=0.0001  p_holm=0.0020
+  all_rrf + bge(orig)              +0.023 [+0.014, +0.032]  p=0.0001  p_holm=0.0020
+  dmt + bge(orig)                  +0.017 [+0.007, +0.028]  p=0.0012  p_holm=0.0036
+  bi_max + bge(orig)               +0.017 [+0.007, +0.028]  p=0.0012  p_holm=0.0036
+  bi_rrf + bge(orig)               +0.010 [+0.002, +0.019]  p=0.0146  p_holm=0.0146
+
+-> natija_A/ikki_tilli_eng_nllb33b.json
+
+=== 16:36:31 ikki tilli indeks: uz savol -> ru korpus (dmt = inson tarjimasi, yuqori chegara)
+  ESLATMA: --dmt: corpus da 'orig' maydoni yo'q (inson tarjimasi?) - tarjima qilingan matnlar --base ga mosligi tekshirilmadi; faqat id'lar, ikkinchi maydon matni va 'relevant' ro'yxatlari tekshirildi
+900 savol, 488 hujjat; model arctic; qurilma cuda
+  kodlash: 13s
+  dtype: torch.float32
+  direct + bge(orig): nDCG@10 0.817 (18000 yangi juftlik, 270s qo'shimcha)
+  qmt + bge(orig): nDCG@10 0.849 (8460 yangi juftlik, 121s qo'shimcha)
+  dmt + bge(orig): nDCG@10 0.841 (6319 yangi juftlik, 85s qo'shimcha)
+  bi_max + bge(orig): nDCG@10 0.841 (0 yangi juftlik, 0s qo'shimcha)
+  bi_rrf + bge(orig): nDCG@10 0.831 (430 yangi juftlik, 9s qo'shimcha)
+  qmt_dmt + bge(orig): nDCG@10 0.843 (606 yangi juftlik, 11s qo'shimcha)
+  all_rrf + bge(orig): nDCG@10 0.838 (82 yangi juftlik, 2s qo'shimcha)
+  direct + bge(qmt): nDCG@10 0.878 (18000 yangi juftlik, 267s qo'shimcha)
+  qmt + bge(qmt): nDCG@10 0.929 (8460 yangi juftlik, 120s qo'shimcha)
+  dmt + bge(qmt): nDCG@10 0.921 (6319 yangi juftlik, 84s qo'shimcha)
+  bi_max + bge(qmt): nDCG@10 0.922 (0 yangi juftlik, 0s qo'shimcha)
+  bi_rrf + bge(qmt): nDCG@10 0.906 (430 yangi juftlik, 9s qo'shimcha)
+  qmt_dmt + bge(qmt): nDCG@10 0.929 (606 yangi juftlik, 11s qo'shimcha)
+  all_rrf + bge(qmt): nDCG@10 0.923 (82 yangi juftlik, 2s qo'shimcha)
+  direct + bge(dmt): nDCG@10 0.891 (18000 yangi juftlik, 293s qo'shimcha)
+  qmt + bge(dmt): nDCG@10 0.946 (8460 yangi juftlik, 134s qo'shimcha)
+  dmt + bge(dmt): nDCG@10 0.937 (6319 yangi juftlik, 95s qo'shimcha)
+  bi_max + bge(dmt): nDCG@10 0.937 (0 yangi juftlik, 0s qo'shimcha)
+  bi_rrf + bge(dmt): nDCG@10 0.918 (430 yangi juftlik, 9s qo'shimcha)
+  qmt_dmt + bge(dmt): nDCG@10 0.950 (606 yangi juftlik, 12s qo'shimcha)
+  all_rrf + bge(dmt): nDCG@10 0.941 (82 yangi juftlik, 2s qo'shimcha)
+
+=== Ikki tilli indeksatsiya (arctic) ===
+Model                       R@1       R@5      R@10   nDCG@10    MRR@10   vaqt(s)
+---------------------------------------------------------------------------------
+qmt_dmt + bge(dmt)        0.924     0.966     0.971     0.950     0.943       nan
+qmt + bge(dmt)            0.921     0.963     0.968     0.946     0.939       nan
+all_rrf + bge(dmt)        0.918     0.957     0.960     0.941     0.935       nan
+bi_max + bge(dmt)         0.913     0.951     0.957     0.937     0.930       nan
+dmt + bge(dmt)            0.913     0.951     0.956     0.937     0.930       nan
+qmt_dmt + bge(qmt)        0.884     0.956     0.968     0.929     0.917       nan
+qmt + bge(qmt)            0.886     0.954     0.966     0.929     0.917       nan
+all_rrf + bge(qmt)        0.880     0.948     0.958     0.923     0.911       nan
+bi_max + bge(qmt)         0.882     0.947     0.954     0.922     0.911       nan
+dmt + bge(qmt)            0.881     0.946     0.953     0.921     0.910       nan
+bi_rrf + bge(dmt)         0.896     0.933     0.937     0.918     0.912       nan
+bi_rrf + bge(qmt)         0.869     0.929     0.937     0.906     0.896       nan
+qmt_dmt                   0.838     0.940     0.960     0.901     0.882       nan
+qmt                       0.830     0.939     0.952     0.895     0.876       nan
+direct + bge(dmt)         0.869     0.904     0.909     0.891     0.884       nan
+bi_max                    0.819     0.917     0.938     0.880     0.862       nan
+dmt                       0.818     0.914     0.937     0.879     0.860       nan
+direct + bge(qmt)         0.842     0.901     0.908     0.878     0.869       nan
+all_rrf                   0.807     0.910     0.939     0.872     0.850       nan
+qmt + bge(orig)           0.771     0.884     0.934     0.849     0.822       nan
+qmt_dmt + bge(orig)       0.768     0.880     0.926     0.843     0.817       nan
+dmt + bge(orig)           0.769     0.878     0.918     0.841     0.817       nan
+bi_max + bge(orig)        0.768     0.878     0.918     0.841     0.816       nan
+bi_rrf                    0.763     0.884     0.911     0.839     0.816       nan
+all_rrf + bge(orig)       0.766     0.878     0.917     0.838     0.814       nan
+bi_rrf + bge(orig)        0.761     0.867     0.903     0.831     0.808       nan
+direct + bge(orig)        0.753     0.852     0.884     0.817     0.796       nan
+direct                    0.728     0.859     0.887     0.808     0.783       nan
+  vaqt(s) = nan: bu jadvalda usul bo'yicha vaqt o'lchanmaydi (kodlash umumiy; reranker ballari keshlanadi, usul bo'yicha vaqt tartibga bog'liq). Reranker narxi pastda (keshsiz o'lchov).
+
+Reranker vaqti (bge, isitishdan keyin, faqat rr.score): bitta usulni keshsiz reranklash (top-20 x 900 savol) | hamma usullar, kesh bilan:
+  orig  direct: 18000 juftlik, 270.2s (15.01 ms/juftlik) | 33897 juftlik, 498.8s
+  qmt   direct: 18000 juftlik, 266.7s (14.82 ms/juftlik) | 33897 juftlik, 491.9s
+  dmt   direct: 18000 juftlik, 293.2s (16.29 ms/juftlik) | 33897 juftlik, 544.9s
+
+nDCG@10 farqi 'direct' ga nisbatan: farq [bootstrap 95% CI, tuzatilmagan], p (randomization), p_holm (27 ta taqqoslash ichida):
+  qmt_dmt + bge(dmt)               +0.142 [+0.122, +0.162]  p=0.0001  p_holm=0.0027
+  qmt + bge(dmt)                   +0.138 [+0.119, +0.159]  p=0.0001  p_holm=0.0027
+  all_rrf + bge(dmt)               +0.133 [+0.114, +0.153]  p=0.0001  p_holm=0.0027
+  bi_max + bge(dmt)                +0.129 [+0.110, +0.149]  p=0.0001  p_holm=0.0027
+  dmt + bge(dmt)                   +0.129 [+0.109, +0.148]  p=0.0001  p_holm=0.0027
+  qmt_dmt + bge(qmt)               +0.121 [+0.102, +0.142]  p=0.0001  p_holm=0.0027
+  qmt + bge(qmt)                   +0.121 [+0.101, +0.142]  p=0.0001  p_holm=0.0027
+  all_rrf + bge(qmt)               +0.115 [+0.095, +0.134]  p=0.0001  p_holm=0.0027
+  bi_max + bge(qmt)                +0.114 [+0.094, +0.133]  p=0.0001  p_holm=0.0027
+  dmt + bge(qmt)                   +0.113 [+0.094, +0.132]  p=0.0001  p_holm=0.0027
+  bi_rrf + bge(dmt)                +0.110 [+0.093, +0.128]  p=0.0001  p_holm=0.0027
+  bi_rrf + bge(qmt)                +0.098 [+0.081, +0.116]  p=0.0001  p_holm=0.0027
+  qmt_dmt                          +0.093 [+0.076, +0.110]  p=0.0001  p_holm=0.0027
+  qmt                              +0.087 [+0.069, +0.105]  p=0.0001  p_holm=0.0027
+  direct + bge(dmt)                +0.083 [+0.068, +0.097]  p=0.0001  p_holm=0.0027
+  bi_max                           +0.072 [+0.056, +0.089]  p=0.0001  p_holm=0.0027
+  dmt                              +0.071 [+0.055, +0.087]  p=0.0001  p_holm=0.0027
+  direct + bge(qmt)                +0.070 [+0.056, +0.085]  p=0.0001  p_holm=0.0027
+  all_rrf                          +0.064 [+0.052, +0.075]  p=0.0001  p_holm=0.0027
+  qmt + bge(orig)                  +0.041 [+0.024, +0.058]  p=0.0001  p_holm=0.0027
+  qmt_dmt + bge(orig)              +0.035 [+0.019, +0.052]  p=0.0002  p_holm=0.0027
+  dmt + bge(orig)                  +0.033 [+0.017, +0.050]  p=0.0001  p_holm=0.0027
+  bi_max + bge(orig)               +0.033 [+0.016, +0.050]  p=0.0002  p_holm=0.0027
+  bi_rrf                           +0.031 [+0.022, +0.039]  p=0.0001  p_holm=0.0027
+  all_rrf + bge(orig)              +0.030 [+0.014, +0.047]  p=0.0002  p_holm=0.0027
+  bi_rrf + bge(orig)               +0.023 [+0.007, +0.039]  p=0.0059  p_holm=0.0118
+  direct + bge(orig)               +0.009 [-0.005, +0.024]  p=0.2156  p_holm=0.2156
+
+nDCG@10 farqi o'sha usulning reranksiz qatoriga nisbatan (reranker foydasi): farq [bootstrap 95% CI, tuzatilmagan], p (randomization), p_holm (21 ta taqqoslash ichida):
+  qmt_dmt + bge(dmt)               +0.049 [+0.037, +0.061]  p=0.0001  p_holm=0.0021
+  qmt + bge(dmt)                   +0.052 [+0.039, +0.065]  p=0.0001  p_holm=0.0021
+  all_rrf + bge(dmt)               +0.069 [+0.055, +0.084]  p=0.0001  p_holm=0.0021
+  bi_max + bge(dmt)                +0.057 [+0.045, +0.069]  p=0.0001  p_holm=0.0021
+  dmt + bge(dmt)                   +0.058 [+0.046, +0.071]  p=0.0001  p_holm=0.0021
+  qmt_dmt + bge(qmt)               +0.029 [+0.017, +0.041]  p=0.0001  p_holm=0.0021
+  qmt + bge(qmt)                   +0.035 [+0.024, +0.046]  p=0.0001  p_holm=0.0021
+  all_rrf + bge(qmt)               +0.051 [+0.037, +0.065]  p=0.0001  p_holm=0.0021
+  bi_max + bge(qmt)                +0.041 [+0.027, +0.056]  p=0.0001  p_holm=0.0021
+  dmt + bge(qmt)                   +0.042 [+0.027, +0.056]  p=0.0001  p_holm=0.0021
+  bi_rrf + bge(dmt)                +0.079 [+0.064, +0.094]  p=0.0001  p_holm=0.0021
+  bi_rrf + bge(qmt)                +0.067 [+0.052, +0.083]  p=0.0001  p_holm=0.0021
+  direct + bge(dmt)                +0.083 [+0.068, +0.097]  p=0.0001  p_holm=0.0021
+  direct + bge(qmt)                +0.070 [+0.056, +0.085]  p=0.0001  p_holm=0.0021
+  qmt + bge(orig)                  -0.046 [-0.063, -0.028]  p=0.0001  p_holm=0.0021
+  qmt_dmt + bge(orig)              -0.058 [-0.075, -0.041]  p=0.0001  p_holm=0.0021
+  dmt + bge(orig)                  -0.037 [-0.054, -0.020]  p=0.0001  p_holm=0.0021
+  bi_max + bge(orig)               -0.040 [-0.056, -0.023]  p=0.0001  p_holm=0.0021
+  all_rrf + bge(orig)              -0.033 [-0.049, -0.018]  p=0.0002  p_holm=0.0021
+  bi_rrf + bge(orig)               -0.008 [-0.024, +0.007]  p=0.2844  p_holm=0.4312
+  direct + bge(orig)               +0.009 [-0.005, +0.024]  p=0.2156  p_holm=0.4312
+
+nDCG@10 farqi 'direct + bge(orig)' ga nisbatan (reranklangan tillararo baseline): farq [bootstrap 95% CI, tuzatilmagan], p (randomization), p_holm (20 ta taqqoslash ichida):
+  qmt_dmt + bge(dmt)               +0.132 [+0.113, +0.153]  p=0.0001  p_holm=0.0020
+  qmt + bge(dmt)                   +0.129 [+0.109, +0.149]  p=0.0001  p_holm=0.0020
+  all_rrf + bge(dmt)               +0.124 [+0.105, +0.144]  p=0.0001  p_holm=0.0020
+  bi_max + bge(dmt)                +0.120 [+0.100, +0.139]  p=0.0001  p_holm=0.0020
+  dmt + bge(dmt)                   +0.119 [+0.100, +0.139]  p=0.0001  p_holm=0.0020
+  qmt_dmt + bge(qmt)               +0.112 [+0.093, +0.132]  p=0.0001  p_holm=0.0020
+  qmt + bge(qmt)                   +0.112 [+0.092, +0.132]  p=0.0001  p_holm=0.0020
+  all_rrf + bge(qmt)               +0.105 [+0.086, +0.125]  p=0.0001  p_holm=0.0020
+  bi_max + bge(qmt)                +0.104 [+0.085, +0.124]  p=0.0001  p_holm=0.0020
+  dmt + bge(qmt)                   +0.103 [+0.085, +0.123]  p=0.0001  p_holm=0.0020
+  bi_rrf + bge(dmt)                +0.101 [+0.084, +0.118]  p=0.0001  p_holm=0.0020
+  bi_rrf + bge(qmt)                +0.089 [+0.072, +0.107]  p=0.0001  p_holm=0.0020
+  direct + bge(dmt)                +0.073 [+0.059, +0.088]  p=0.0001  p_holm=0.0020
+  direct + bge(qmt)                +0.061 [+0.048, +0.075]  p=0.0001  p_holm=0.0020
+  qmt + bge(orig)                  +0.031 [+0.021, +0.042]  p=0.0001  p_holm=0.0020
+  qmt_dmt + bge(orig)              +0.026 [+0.017, +0.036]  p=0.0001  p_holm=0.0020
+  dmt + bge(orig)                  +0.024 [+0.015, +0.034]  p=0.0001  p_holm=0.0020
+  bi_max + bge(orig)               +0.023 [+0.014, +0.033]  p=0.0001  p_holm=0.0020
+  all_rrf + bge(orig)              +0.021 [+0.013, +0.030]  p=0.0001  p_holm=0.0020
+  bi_rrf + bge(orig)               +0.013 [+0.007, +0.021]  p=0.0002  p_holm=0.0020
+
+-> natija_A/ikki_tilli_rus_human_dmt.json
+
+=== 17:02:51 ikki tilli indeks: uz savol -> en korpus (dmt = inson tarjimasi, yuqori chegara)
+  ESLATMA: --dmt: corpus da 'orig' maydoni yo'q (inson tarjimasi?) - tarjima qilingan matnlar --base ga mosligi tekshirilmadi; faqat id'lar, ikkinchi maydon matni va 'relevant' ro'yxatlari tekshirildi
+900 savol, 488 hujjat; model arctic; qurilma cuda
+  kodlash: 12s
+  dtype: torch.float32
+  direct + bge(orig): nDCG@10 0.790 (18000 yangi juftlik, 225s qo'shimcha)
+  qmt + bge(orig): nDCG@10 0.825 (8916 yangi juftlik, 105s qo'shimcha)
+  dmt + bge(orig): nDCG@10 0.817 (6781 yangi juftlik, 81s qo'shimcha)
+  bi_max + bge(orig): nDCG@10 0.817 (0 yangi juftlik, 0s qo'shimcha)
+  bi_rrf + bge(orig): nDCG@10 0.806 (516 yangi juftlik, 10s qo'shimcha)
+  qmt_dmt + bge(orig): nDCG@10 0.820 (677 yangi juftlik, 12s qo'shimcha)
+  all_rrf + bge(orig): nDCG@10 0.813 (104 yangi juftlik, 3s qo'shimcha)
+  direct + bge(qmt): nDCG@10 0.878 (18000 yangi juftlik, 221s qo'shimcha)
+  qmt + bge(qmt): nDCG@10 0.942 (8916 yangi juftlik, 102s qo'shimcha)
+  dmt + bge(qmt): nDCG@10 0.932 (6781 yangi juftlik, 79s qo'shimcha)
+  bi_max + bge(qmt): nDCG@10 0.932 (0 yangi juftlik, 0s qo'shimcha)
+  bi_rrf + bge(qmt): nDCG@10 0.913 (516 yangi juftlik, 10s qo'shimcha)
+  qmt_dmt + bge(qmt): nDCG@10 0.943 (677 yangi juftlik, 12s qo'shimcha)
+  all_rrf + bge(qmt): nDCG@10 0.936 (104 yangi juftlik, 2s qo'shimcha)
+  direct + bge(dmt): nDCG@10 0.882 (18000 yangi juftlik, 293s qo'shimcha)
+  qmt + bge(dmt): nDCG@10 0.950 (8916 yangi juftlik, 135s qo'shimcha)
+  dmt + bge(dmt): nDCG@10 0.937 (6781 yangi juftlik, 104s qo'shimcha)
+  bi_max + bge(dmt): nDCG@10 0.937 (0 yangi juftlik, 0s qo'shimcha)
+  bi_rrf + bge(dmt): nDCG@10 0.917 (516 yangi juftlik, 11s qo'shimcha)
+  qmt_dmt + bge(dmt): nDCG@10 0.953 (677 yangi juftlik, 14s qo'shimcha)
+  all_rrf + bge(dmt): nDCG@10 0.941 (104 yangi juftlik, 3s qo'shimcha)
+
+=== Ikki tilli indeksatsiya (arctic) ===
+Model                       R@1       R@5      R@10   nDCG@10    MRR@10   vaqt(s)
+---------------------------------------------------------------------------------
+qmt_dmt + bge(dmt)        0.929     0.968     0.973     0.953     0.946       nan
+qmt + bge(dmt)            0.923     0.964     0.973     0.950     0.942       nan
+qmt_dmt + bge(qmt)        0.909     0.963     0.970     0.943     0.934       nan
+qmt + bge(qmt)            0.907     0.963     0.970     0.942     0.932       nan
+all_rrf + bge(dmt)        0.918     0.956     0.960     0.941     0.934       nan
+dmt + bge(dmt)            0.913     0.951     0.956     0.937     0.930       nan
+bi_max + bge(dmt)         0.913     0.951     0.956     0.937     0.930       nan
+all_rrf + bge(qmt)        0.904     0.953     0.961     0.936     0.927       nan
+dmt + bge(qmt)            0.902     0.949     0.956     0.932     0.924       nan
+bi_max + bge(qmt)         0.902     0.949     0.956     0.932     0.924       nan
+qmt                       0.878     0.954     0.968     0.924     0.910       nan
+bi_rrf + bge(dmt)         0.894     0.932     0.937     0.917     0.911       nan
+bi_rrf + bge(qmt)         0.886     0.931     0.936     0.913     0.906       nan
+qmt_dmt                   0.859     0.952     0.960     0.913     0.898       nan
+direct + bge(dmt)         0.862     0.896     0.899     0.882     0.877       nan
+bi_max                    0.818     0.916     0.938     0.879     0.860       nan
+dmt                       0.818     0.914     0.937     0.879     0.860       nan
+direct + bge(qmt)         0.852     0.894     0.900     0.878     0.871       nan
+all_rrf                   0.806     0.921     0.944     0.875     0.853       nan
+bi_rrf                    0.744     0.880     0.909     0.828     0.802       nan
+qmt + bge(orig)           0.737     0.872     0.920     0.825     0.796       nan
+qmt_dmt + bge(orig)       0.731     0.861     0.917     0.820     0.789       nan
+dmt + bge(orig)           0.733     0.863     0.907     0.817     0.788       nan
+bi_max + bge(orig)        0.733     0.863     0.907     0.817     0.788       nan
+all_rrf + bge(orig)       0.724     0.859     0.906     0.813     0.783       nan
+bi_rrf + bge(orig)        0.724     0.847     0.898     0.806     0.778       nan
+direct + bge(orig)        0.718     0.833     0.864     0.790     0.766       nan
+direct                    0.692     0.829     0.864     0.779     0.751       nan
+  vaqt(s) = nan: bu jadvalda usul bo'yicha vaqt o'lchanmaydi (kodlash umumiy; reranker ballari keshlanadi, usul bo'yicha vaqt tartibga bog'liq). Reranker narxi pastda (keshsiz o'lchov).
+
+Reranker vaqti (bge, isitishdan keyin, faqat rr.score): bitta usulni keshsiz reranklash (top-20 x 900 savol) | hamma usullar, kesh bilan:
+  orig  direct: 18000 juftlik, 224.6s (12.48 ms/juftlik) | 34994 juftlik, 434.2s
+  qmt   direct: 18000 juftlik, 221.1s (12.29 ms/juftlik) | 34994 juftlik, 425.9s
+  dmt   direct: 18000 juftlik, 292.4s (16.24 ms/juftlik) | 34994 juftlik, 557.9s
+
+nDCG@10 farqi 'direct' ga nisbatan: farq [bootstrap 95% CI, tuzatilmagan], p (randomization), p_holm (27 ta taqqoslash ichida):
+  qmt_dmt + bge(dmt)               +0.174 [+0.152, +0.196]  p=0.0001  p_holm=0.0027
+  qmt + bge(dmt)                   +0.171 [+0.149, +0.193]  p=0.0001  p_holm=0.0027
+  qmt_dmt + bge(qmt)               +0.164 [+0.142, +0.186]  p=0.0001  p_holm=0.0027
+  qmt + bge(qmt)                   +0.163 [+0.140, +0.186]  p=0.0001  p_holm=0.0027
+  all_rrf + bge(dmt)               +0.162 [+0.141, +0.183]  p=0.0001  p_holm=0.0027
+  dmt + bge(dmt)                   +0.158 [+0.137, +0.179]  p=0.0001  p_holm=0.0027
+  bi_max + bge(dmt)                +0.158 [+0.137, +0.179]  p=0.0001  p_holm=0.0027
+  all_rrf + bge(qmt)               +0.157 [+0.135, +0.179]  p=0.0001  p_holm=0.0027
+  dmt + bge(qmt)                   +0.153 [+0.132, +0.174]  p=0.0001  p_holm=0.0027
+  bi_max + bge(qmt)                +0.153 [+0.132, +0.174]  p=0.0001  p_holm=0.0027
+  qmt                              +0.145 [+0.125, +0.167]  p=0.0001  p_holm=0.0027
+  bi_rrf + bge(dmt)                +0.138 [+0.119, +0.158]  p=0.0001  p_holm=0.0027
+  bi_rrf + bge(qmt)                +0.134 [+0.115, +0.154]  p=0.0001  p_holm=0.0027
+  qmt_dmt                          +0.134 [+0.115, +0.154]  p=0.0001  p_holm=0.0027
+  direct + bge(dmt)                +0.104 [+0.087, +0.120]  p=0.0001  p_holm=0.0027
+  bi_max                           +0.100 [+0.082, +0.119]  p=0.0001  p_holm=0.0027
+  dmt                              +0.100 [+0.081, +0.119]  p=0.0001  p_holm=0.0027
+  direct + bge(qmt)                +0.099 [+0.083, +0.116]  p=0.0001  p_holm=0.0027
+  all_rrf                          +0.097 [+0.083, +0.111]  p=0.0001  p_holm=0.0027
+  bi_rrf                           +0.049 [+0.039, +0.059]  p=0.0001  p_holm=0.0027
+  qmt + bge(orig)                  +0.047 [+0.028, +0.065]  p=0.0001  p_holm=0.0027
+  qmt_dmt + bge(orig)              +0.041 [+0.022, +0.059]  p=0.0001  p_holm=0.0027
+  dmt + bge(orig)                  +0.038 [+0.019, +0.056]  p=0.0002  p_holm=0.0027
+  bi_max + bge(orig)               +0.038 [+0.019, +0.056]  p=0.0002  p_holm=0.0027
+  all_rrf + bge(orig)              +0.034 [+0.015, +0.052]  p=0.0004  p_holm=0.0027
+  bi_rrf + bge(orig)               +0.027 [+0.009, +0.046]  p=0.0039  p_holm=0.0078
+  direct + bge(orig)               +0.011 [-0.006, +0.028]  p=0.2016  p_holm=0.2016
+
+nDCG@10 farqi o'sha usulning reranksiz qatoriga nisbatan (reranker foydasi): farq [bootstrap 95% CI, tuzatilmagan], p (randomization), p_holm (21 ta taqqoslash ichida):
+  qmt_dmt + bge(dmt)               +0.040 [+0.028, +0.051]  p=0.0001  p_holm=0.0021
+  qmt + bge(dmt)                   +0.025 [+0.015, +0.036]  p=0.0001  p_holm=0.0021
+  qmt_dmt + bge(qmt)               +0.030 [+0.018, +0.042]  p=0.0001  p_holm=0.0021
+  qmt + bge(qmt)                   +0.017 [+0.007, +0.028]  p=0.0010  p_holm=0.0030
+  all_rrf + bge(dmt)               +0.065 [+0.052, +0.079]  p=0.0001  p_holm=0.0021
+  dmt + bge(dmt)                   +0.058 [+0.046, +0.071]  p=0.0001  p_holm=0.0021
+  bi_max + bge(dmt)                +0.057 [+0.045, +0.070]  p=0.0001  p_holm=0.0021
+  all_rrf + bge(qmt)               +0.060 [+0.046, +0.074]  p=0.0001  p_holm=0.0021
+  dmt + bge(qmt)                   +0.053 [+0.039, +0.068]  p=0.0001  p_holm=0.0021
+  bi_max + bge(qmt)                +0.052 [+0.038, +0.067]  p=0.0001  p_holm=0.0021
+  bi_rrf + bge(dmt)                +0.090 [+0.075, +0.105]  p=0.0001  p_holm=0.0021
+  bi_rrf + bge(qmt)                +0.086 [+0.070, +0.102]  p=0.0001  p_holm=0.0021
+  direct + bge(dmt)                +0.104 [+0.087, +0.120]  p=0.0001  p_holm=0.0021
+  direct + bge(qmt)                +0.099 [+0.083, +0.116]  p=0.0001  p_holm=0.0021
+  qmt + bge(orig)                  -0.099 [-0.117, -0.081]  p=0.0001  p_holm=0.0021
+  qmt_dmt + bge(orig)              -0.093 [-0.112, -0.075]  p=0.0001  p_holm=0.0021
+  dmt + bge(orig)                  -0.062 [-0.081, -0.043]  p=0.0001  p_holm=0.0021
+  bi_max + bge(orig)               -0.062 [-0.081, -0.044]  p=0.0001  p_holm=0.0021
+  all_rrf + bge(orig)              -0.063 [-0.080, -0.046]  p=0.0001  p_holm=0.0021
+  bi_rrf + bge(orig)               -0.021 [-0.038, -0.005]  p=0.0119  p_holm=0.0238
+  direct + bge(orig)               +0.011 [-0.006, +0.028]  p=0.2016  p_holm=0.2016
+
+nDCG@10 farqi 'direct + bge(orig)' ga nisbatan (reranklangan tillararo baseline): farq [bootstrap 95% CI, tuzatilmagan], p (randomization), p_holm (20 ta taqqoslash ichida):
+  qmt_dmt + bge(dmt)               +0.163 [+0.141, +0.185]  p=0.0001  p_holm=0.0020
+  qmt + bge(dmt)                   +0.160 [+0.138, +0.182]  p=0.0001  p_holm=0.0020
+  qmt_dmt + bge(qmt)               +0.153 [+0.131, +0.175]  p=0.0001  p_holm=0.0020
+  qmt + bge(qmt)                   +0.152 [+0.129, +0.175]  p=0.0001  p_holm=0.0020
+  all_rrf + bge(dmt)               +0.151 [+0.130, +0.172]  p=0.0001  p_holm=0.0020
+  dmt + bge(dmt)                   +0.147 [+0.126, +0.168]  p=0.0001  p_holm=0.0020
+  bi_max + bge(dmt)                +0.147 [+0.126, +0.168]  p=0.0001  p_holm=0.0020
+  all_rrf + bge(qmt)               +0.146 [+0.125, +0.168]  p=0.0001  p_holm=0.0020
+  dmt + bge(qmt)                   +0.142 [+0.121, +0.163]  p=0.0001  p_holm=0.0020
+  bi_max + bge(qmt)                +0.142 [+0.121, +0.163]  p=0.0001  p_holm=0.0020
+  bi_rrf + bge(dmt)                +0.128 [+0.108, +0.147]  p=0.0001  p_holm=0.0020
+  bi_rrf + bge(qmt)                +0.124 [+0.104, +0.144]  p=0.0001  p_holm=0.0020
+  direct + bge(dmt)                +0.093 [+0.077, +0.109]  p=0.0001  p_holm=0.0020
+  direct + bge(qmt)                +0.089 [+0.072, +0.105]  p=0.0001  p_holm=0.0020
+  qmt + bge(orig)                  +0.036 [+0.024, +0.048]  p=0.0001  p_holm=0.0020
+  qmt_dmt + bge(orig)              +0.030 [+0.020, +0.040]  p=0.0001  p_holm=0.0020
+  dmt + bge(orig)                  +0.027 [+0.017, +0.037]  p=0.0001  p_holm=0.0020
+  bi_max + bge(orig)               +0.027 [+0.017, +0.037]  p=0.0001  p_holm=0.0020
+  all_rrf + bge(orig)              +0.023 [+0.014, +0.032]  p=0.0001  p_holm=0.0020
+  bi_rrf + bge(orig)               +0.016 [+0.008, +0.025]  p=0.0001  p_holm=0.0020
+
+-> natija_A/ikki_tilli_eng_human_dmt.json
+
+=== 17:27:46 RAG gemma4:26b tutun sinovi (5 savol)
+[closed gemma4:26b q=uzn_Latn] 5 savol, keshda 0, so'raladi 5
+  5/5 (13s)
+aniqlik 0.6000  95% CI [0.2000, 1.0000]  n=5/5  tahlil qilinmadi=0  qat'iy emas=0
+-> natija_rag/tutun_g26.jsonl, natija_rag/tutun_g26_summary.json
+
+=== 17:27:59 RAG gemma4:26b closed
+[closed gemma4:26b q=uzn_Latn] 900 savol, keshda 0, so'raladi 900
+  50/900 (108s)
+  100/900 (224s)
+  150/900 (347s)
+  200/900 (464s)
+  250/900 (584s)
+  300/900 (703s)
+  350/900 (831s)
+  400/900 (946s)
+  450/900 (1074s)
+  500/900 (1197s)
+  550/900 (1322s)
+  600/900 (1449s)
+  650/900 (1572s)
+  700/900 (1695s)
+  750/900 (1828s)
+  800/900 (1949s)
+  850/900 (2075s)
+  900/900 (2210s)
+aniqlik 0.4711  95% CI [0.4389, 0.5044]  n=900/900  tahlil qilinmadi=34  qat'iy emas=34
+-> natija_rag/g26_closed.jsonl, natija_rag/g26_closed_summary.json
+
+=== 18:04:49 RAG gemma4:26b oracle
+  to'plam tekshiruvi: 900/900 savol matni uzn_Latn qatorlari bilan bir xil
+[oracle gemma4:26b q=uzn_Latn ds=belebele_uzn.json] 900 savol, keshda 0, so'raladi 900
+  50/900 (258s)
+  100/900 (516s)
+  150/900 (779s)
+  200/900 (1049s)
+  250/900 (1310s)
+  300/900 (1576s)
+  350/900 (1835s)
+  400/900 (2087s)
+  450/900 (2371s)
+  500/900 (2641s)
+  550/900 (2938s)
+  600/900 (3231s)
+  650/900 (3502s)
+  700/900 (3778s)
+  750/900 (4084s)
+  800/900 (4365s)
+  850/900 (4649s)
+  900/900 (4948s)
+aniqlik 0.8767  95% CI [0.8544, 0.8978]  n=900/900  tahlil qilinmadi=0  qat'iy emas=0
+  to'g'ri matn kontekstda: 1.000; aniqlik: bor 0.8767 (n=900), yo'q - (n=0)
+-> natija_rag/g26_oracle.jsonl, natija_rag/g26_oracle_summary.json
+
+=== 19:27:17 RAG gemma4:26b retrieval bm25 k=3
+  to'plam tekshiruvi: 900/900 savol matni uzn_Latn qatorlari bilan bir xil
+  natija tekshiruvi: 900 savol, 0 ta nomuvofiqlik
+[retrieval gemma4:26b q=uzn_Latn belebele_uzn_emb.json:embedders/bm25 k=3 ds=belebele_uzn.json] 900 savol, keshda 0, so'raladi 900
+  50/900 (532s)
+  100/900 (1039s)
+  150/900 (1582s)
+  200/900 (2138s)
+  250/900 (2682s)
+  300/900 (3247s)
+  350/900 (3802s)
+  400/900 (4344s)
+  450/900 (4900s)
+  500/900 (5469s)
+  550/900 (6042s)
+  600/900 (6627s)
+  650/900 (7182s)
+  700/900 (7741s)
+  750/900 (8328s)
+  800/900 (8885s)
+  850/900 (9465s)
+  900/900 (10012s)
+aniqlik 0.6856  95% CI [0.6556, 0.7156]  n=900/900  tahlil qilinmadi=139  qat'iy emas=143
+  to'g'ri matn kontekstda: 0.733; aniqlik: bor 0.8758 (n=660), yo'q 0.1625 (n=240)
+-> natija_rag/g26_bm25_k3.jsonl, natija_rag/g26_bm25_k3_summary.json
+
+=== 22:14:10 RAG gemma4:26b retrieval arctic k=3
+  to'plam tekshiruvi: 900/900 savol matni uzn_Latn qatorlari bilan bir xil
+  natija tekshiruvi: 900 savol, 0 ta nomuvofiqlik
+[retrieval gemma4:26b q=uzn_Latn belebele_uzn_emb.json:embedders/arctic k=3 ds=belebele_uzn.json] 900 savol, keshda 0, so'raladi 900
+  50/900 (533s)
+  100/900 (1079s)
+  150/900 (1608s)
+  200/900 (2158s)
+  250/900 (2697s)
+  300/900 (3225s)
+  350/900 (3792s)
+  400/900 (4398s)
+  450/900 (5051s)
+  500/900 (5696s)
+  550/900 (6268s)
+  600/900 (6849s)
+  650/900 (7382s)
+  700/900 (7940s)
+  750/900 (8549s)
+  800/900 (9140s)
+  850/900 (9711s)
+  900/900 (10303s)
+aniqlik 0.7978  95% CI [0.7711, 0.8233]  n=900/900  tahlil qilinmadi=51  qat'iy emas=55
+  to'g'ri matn kontekstda: 0.891; aniqlik: bor 0.8678 (n=802), yo'q 0.2245 (n=98)
+-> natija_rag/g26_arctic_k3.jsonl, natija_rag/g26_arctic_k3_summary.json
+
+=== 01:05:54 RAG gemma4:26b retrieval me5_large k=3
+  to'plam tekshiruvi: 900/900 savol matni uzn_Latn qatorlari bilan bir xil
+  natija tekshiruvi: 900 savol, 0 ta nomuvofiqlik
+[retrieval gemma4:26b q=uzn_Latn belebele_uzn_emb.json:embedders/me5_large k=3 ds=belebele_uzn.json] 900 savol, keshda 0, so'raladi 900
+  50/900 (553s)
+  100/900 (1111s)
+  150/900 (1665s)
+  200/900 (2222s)
+  250/900 (2771s)
+  300/900 (3345s)
+  350/900 (3905s)
+  400/900 (4447s)
+  450/900 (5033s)
+  500/900 (5610s)
+  550/900 (6214s)
+  600/900 (6812s)
+  650/900 (7384s)
+  700/900 (7938s)
+  750/900 (8534s)
+  800/900 (9113s)
+  850/900 (9703s)
+  900/900 (10306s)
+aniqlik 0.7844  95% CI [0.7567, 0.8111]  n=900/900  tahlil qilinmadi=77  qat'iy emas=80
+  to'g'ri matn kontekstda: 0.874; aniqlik: bor 0.8767 (n=787), yo'q 0.1416 (n=113)
+-> natija_rag/g26_me5_large_k3.jsonl, natija_rag/g26_me5_large_k3_summary.json
+
+=== 03:57:40 RAG gemma4:26b retrieval arctic+bge k=1
+  to'plam tekshiruvi: 900/900 savol matni uzn_Latn qatorlari bilan bir xil
+  natija tekshiruvi: 900 savol, 0 ta nomuvofiqlik
+[retrieval gemma4:26b q=uzn_Latn belebele_uzn_rr_fast.json:rerankers/bge k=1 ds=belebele_uzn.json] 900 savol, keshda 0, so'raladi 900
+  50/900 (255s)
+  100/900 (517s)
+  150/900 (781s)
+  200/900 (1060s)
+  250/900 (1320s)
+  300/900 (1587s)
+  350/900 (1850s)
+  400/900 (2113s)
+  450/900 (2389s)
+  500/900 (2659s)
+  550/900 (2943s)
+  600/900 (3236s)
+  650/900 (3508s)
+  700/900 (3787s)
+  750/900 (4099s)
+  800/900 (4383s)
+  850/900 (4669s)
+  900/900 (4972s)
+aniqlik 0.8267  95% CI [0.8022, 0.8500]  n=900/900  tahlil qilinmadi=28  qat'iy emas=29
+  to'g'ri matn kontekstda: 0.913; aniqlik: bor 0.8844 (n=822), yo'q 0.2179 (n=78)
+-> natija_rag/g26_arctic_bge_k1.jsonl, natija_rag/g26_arctic_bge_k1_summary.json
+
+=== 05:20:33 RAG gemma4:26b retrieval arctic+bge k=3
+  to'plam tekshiruvi: 900/900 savol matni uzn_Latn qatorlari bilan bir xil
+  natija tekshiruvi: 900 savol, 0 ta nomuvofiqlik
+[retrieval gemma4:26b q=uzn_Latn belebele_uzn_rr_fast.json:rerankers/bge k=3 ds=belebele_uzn.json] 900 savol, keshda 0, so'raladi 900
+  50/900 (557s)
+  100/900 (1122s)
+  150/900 (1659s)
+  200/900 (2217s)
+  250/900 (2760s)
+  300/900 (3314s)
+  350/900 (3853s)
+  400/900 (4384s)
+  450/900 (4943s)
+  500/900 (5515s)
+  550/900 (6063s)
+  600/900 (6650s)
+  650/900 (7226s)
+  700/900 (7788s)
+  750/900 (8381s)
+  800/900 (8973s)
+  850/900 (9576s)
+  900/900 (10189s)
+aniqlik 0.8189  95% CI [0.7933, 0.8433]  n=900/900  tahlil qilinmadi=26  qat'iy emas=29
+  to'g'ri matn kontekstda: 0.943; aniqlik: bor 0.8563 (n=849), yo'q 0.1961 (n=51)
+-> natija_rag/g26_arctic_bge_k3.jsonl, natija_rag/g26_arctic_bge_k3_summary.json
+
+=== 08:10:22 RAG gemma4:26b juftlab solishtirish (har biri arctic+bge k=3 bilan; Holm shu 6 taqqoslash bo'yicha)
+A = natija_rag/g26_arctic_bge_k3.jsonl  [retrieval gemma4:26b q=uzn_Latn belebele_uzn_rr_fast.json:rerankers/bge k=3 ds=belebele_uzn.json]
+B = natija_rag/g26_oracle.jsonl  [oracle gemma4:26b q=uzn_Latn ds=belebele_uzn.json]
+  n=900  aniqlik A=0.8189  B=0.8767  A-B=-0.0578  95% CI [-0.0789, -0.0378]  klaster [-0.0787, -0.0379]
+  A to'g'ri/B xato=19  A xato/B to'g'ri=71  McNemar aniq p=3.127e-08  Holm p=1.251e-07 (oila: 6)
+A = natija_rag/g26_arctic_bge_k3.jsonl  [retrieval gemma4:26b q=uzn_Latn belebele_uzn_rr_fast.json:rerankers/bge k=3 ds=belebele_uzn.json]
+B = natija_rag/g26_closed.jsonl  [closed gemma4:26b q=uzn_Latn]
+  n=900  aniqlik A=0.8189  B=0.4711  A-B=+0.3478  95% CI [+0.3100, +0.3856]  klaster [+0.3091, +0.3864]
+  A to'g'ri/B xato=366  A xato/B to'g'ri=53  McNemar aniq p=1.234e-58  Holm p=7.405e-58 (oila: 6)
+A = natija_rag/g26_arctic_bge_k3.jsonl  [retrieval gemma4:26b q=uzn_Latn belebele_uzn_rr_fast.json:rerankers/bge k=3 ds=belebele_uzn.json]
+B = natija_rag/g26_bm25_k3.jsonl  [retrieval gemma4:26b q=uzn_Latn belebele_uzn_emb.json:embedders/bm25 k=3 ds=belebele_uzn.json]
+  n=900  aniqlik A=0.8189  B=0.6856  A-B=+0.1333  95% CI [+0.1033, +0.1633]  klaster [+0.1026, +0.1643]
+  A to'g'ri/B xato=161  A xato/B to'g'ri=41  McNemar aniq p=5.236e-18  Holm p=2.618e-17 (oila: 6)
+A = natija_rag/g26_arctic_bge_k3.jsonl  [retrieval gemma4:26b q=uzn_Latn belebele_uzn_rr_fast.json:rerankers/bge k=3 ds=belebele_uzn.json]
+B = natija_rag/g26_arctic_k3.jsonl  [retrieval gemma4:26b q=uzn_Latn belebele_uzn_emb.json:embedders/arctic k=3 ds=belebele_uzn.json]
+  n=900  aniqlik A=0.8189  B=0.7978  A-B=+0.0211  95% CI [+0.0022, +0.0411]  klaster [+0.0022, +0.0410]
+  A to'g'ri/B xato=49  A xato/B to'g'ri=30  McNemar aniq p=0.04217  Holm p=0.08433 (oila: 6)
+A = natija_rag/g26_arctic_bge_k3.jsonl  [retrieval gemma4:26b q=uzn_Latn belebele_uzn_rr_fast.json:rerankers/bge k=3 ds=belebele_uzn.json]
+B = natija_rag/g26_me5_large_k3.jsonl  [retrieval gemma4:26b q=uzn_Latn belebele_uzn_emb.json:embedders/me5_large k=3 ds=belebele_uzn.json]
+  n=900  aniqlik A=0.8189  B=0.7844  A-B=+0.0344  95% CI [+0.0133, +0.0556]  klaster [+0.0132, +0.0556]
+  A to'g'ri/B xato=65  A xato/B to'g'ri=34  McNemar aniq p=0.002395  Holm p=0.007184 (oila: 6)
+A = natija_rag/g26_arctic_bge_k3.jsonl  [retrieval gemma4:26b q=uzn_Latn belebele_uzn_rr_fast.json:rerankers/bge k=3 ds=belebele_uzn.json]
+B = natija_rag/g26_arctic_bge_k1.jsonl  [retrieval gemma4:26b q=uzn_Latn belebele_uzn_rr_fast.json:rerankers/bge k=1 ds=belebele_uzn.json]
+  n=900  aniqlik A=0.8189  B=0.8267  A-B=-0.0078  95% CI [-0.0267, +0.0111]  klaster [-0.0280, +0.0123]
+  A to'g'ri/B xato=36  A xato/B to'g'ri=43  McNemar aniq p=0.4999  Holm p=0.4999 (oila: 6)
+-> natija_rag/g26_taqqos.json
+
+=== 08:10:44 RAG gemma4:e4b tutun sinovi (5 savol)
+[closed gemma4:e4b q=uzn_Latn] 5 savol, keshda 0, so'raladi 5
+  5/5 (10s)
+aniqlik 0.2000  95% CI [0.0000, 0.6000]  n=5/5  tahlil qilinmadi=0  qat'iy emas=0
+-> natija_rag/tutun_ge4.jsonl, natija_rag/tutun_ge4_summary.json
+
+=== 08:10:54 RAG gemma4:e4b closed
+[closed gemma4:e4b q=uzn_Latn] 900 savol, keshda 0, so'raladi 900
+  50/900 (80s)
+  100/900 (168s)
+  150/900 (261s)
+  200/900 (351s)
+  250/900 (441s)
+  300/900 (532s)
+  350/900 (628s)
+  400/900 (716s)
+  450/900 (811s)
+  500/900 (905s)
+  550/900 (1001s)
+  600/900 (1099s)
+  650/900 (1193s)
+  700/900 (1289s)
+  750/900 (1392s)
+  800/900 (1486s)
+  850/900 (1583s)
+  900/900 (1688s)
+aniqlik 0.4067  95% CI [0.3756, 0.4389]  n=900/900  tahlil qilinmadi=0  qat'iy emas=0
+-> natija_rag/ge4_closed.jsonl, natija_rag/ge4_closed_summary.json
+
+=== 08:39:02 RAG gemma4:e4b oracle
+  to'plam tekshiruvi: 900/900 savol matni uzn_Latn qatorlari bilan bir xil
+[oracle gemma4:e4b q=uzn_Latn ds=belebele_uzn.json] 900 savol, keshda 0, so'raladi 900
+  50/900 (200s)
+  100/900 (401s)
+  150/900 (604s)
+  200/900 (814s)
+  250/900 (1016s)
+  300/900 (1223s)
+  350/900 (1426s)
+  400/900 (1623s)
+  450/900 (1829s)
+  500/900 (2037s)
+  550/900 (2254s)
+  600/900 (2474s)
+  650/900 (2687s)
+  700/900 (2901s)
+  750/900 (3142s)
+  800/900 (3363s)
+  850/900 (3584s)
+  900/900 (3817s)
+aniqlik 0.7489  95% CI [0.7200, 0.7767]  n=900/900  tahlil qilinmadi=0  qat'iy emas=0
+  to'g'ri matn kontekstda: 1.000; aniqlik: bor 0.7489 (n=900), yo'q - (n=0)
+-> natija_rag/ge4_oracle.jsonl, natija_rag/ge4_oracle_summary.json
+
+=== 09:42:39 RAG gemma4:e4b retrieval bm25 k=3
+  to'plam tekshiruvi: 900/900 savol matni uzn_Latn qatorlari bilan bir xil
+  natija tekshiruvi: 900 savol, 0 ta nomuvofiqlik
+[retrieval gemma4:e4b q=uzn_Latn belebele_uzn_emb.json:embedders/bm25 k=3 ds=belebele_uzn.json] 900 savol, keshda 0, so'raladi 900
+  50/900 (404s)
+  100/900 (814s)
+  150/900 (1227s)
+  200/900 (1647s)
+  250/900 (2059s)
+  300/900 (2474s)
+  350/900 (2885s)
+  400/900 (3293s)
+  450/900 (3710s)
+  500/900 (4139s)
+  550/900 (4556s)
+  600/900 (4987s)
+  650/900 (5401s)
+  700/900 (5826s)
+  750/900 (6261s)
+  800/900 (6674s)
+  850/900 (7109s)
+  900/900 (7547s)
+aniqlik 0.6022  95% CI [0.5700, 0.6344]  n=900/900  tahlil qilinmadi=0  qat'iy emas=0
+  to'g'ri matn kontekstda: 0.733; aniqlik: bor 0.7106 (n=660), yo'q 0.3042 (n=240)
+-> natija_rag/ge4_bm25_k3.jsonl, natija_rag/ge4_bm25_k3_summary.json
+
+=== 11:48:27 RAG gemma4:e4b retrieval arctic k=3
+  to'plam tekshiruvi: 900/900 savol matni uzn_Latn qatorlari bilan bir xil
+  natija tekshiruvi: 900 savol, 0 ta nomuvofiqlik
+[retrieval gemma4:e4b q=uzn_Latn belebele_uzn_emb.json:embedders/arctic k=3 ds=belebele_uzn.json] 900 savol, keshda 0, so'raladi 900
+  50/900 (403s)
+  100/900 (802s)
+  150/900 (1203s)
+  200/900 (1605s)
+  250/900 (2002s)
+  300/900 (2401s)
+  350/900 (2803s)
+  400/900 (3191s)
+  450/900 (3610s)
+  500/900 (4026s)
+  550/900 (4452s)
+  600/900 (4886s)
+  650/900 (5303s)
+  700/900 (5729s)
+  750/900 (6168s)
+  800/900 (6601s)
+  850/900 (7024s)
+  900/900 (7469s)
+aniqlik 0.6578  95% CI [0.6267, 0.6889]  n=900/900  tahlil qilinmadi=0  qat'iy emas=0
+  to'g'ri matn kontekstda: 0.891; aniqlik: bor 0.7032 (n=802), yo'q 0.2857 (n=98)
+-> natija_rag/ge4_arctic_k3.jsonl, natija_rag/ge4_arctic_k3_summary.json
+
+=== 13:52:56 RAG gemma4:e4b retrieval me5_large k=3
+  to'plam tekshiruvi: 900/900 savol matni uzn_Latn qatorlari bilan bir xil
+  natija tekshiruvi: 900 savol, 0 ta nomuvofiqlik
+[retrieval gemma4:e4b q=uzn_Latn belebele_uzn_emb.json:embedders/me5_large k=3 ds=belebele_uzn.json] 900 savol, keshda 0, so'raladi 900
+  50/900 (410s)
+  100/900 (821s)
+  150/900 (1242s)
+  200/900 (1655s)
+  250/900 (2058s)
+  300/900 (2473s)
+  350/900 (2886s)
+  400/900 (3275s)
+  450/900 (3703s)
+  500/900 (4124s)
+  550/900 (4578s)
+  600/900 (5027s)
+  650/900 (5448s)
+  700/900 (5878s)
+  750/900 (6331s)
+  800/900 (6772s)
+  850/900 (7207s)
+  900/900 (7662s)
+aniqlik 0.6633  95% CI [0.6333, 0.6944]  n=900/900  tahlil qilinmadi=0  qat'iy emas=0
+  to'g'ri matn kontekstda: 0.874; aniqlik: bor 0.7128 (n=787), yo'q 0.3186 (n=113)
+-> natija_rag/ge4_me5_large_k3.jsonl, natija_rag/ge4_me5_large_k3_summary.json
+
+=== 16:00:39 RAG gemma4:e4b retrieval arctic+bge k=1
+  to'plam tekshiruvi: 900/900 savol matni uzn_Latn qatorlari bilan bir xil
+  natija tekshiruvi: 900 savol, 0 ta nomuvofiqlik
+[retrieval gemma4:e4b q=uzn_Latn belebele_uzn_rr_fast.json:rerankers/bge k=1 ds=belebele_uzn.json] 900 savol, keshda 0, so'raladi 900
+  50/900 (199s)
+  100/900 (402s)
+  150/900 (606s)
+  200/900 (819s)
+  250/900 (1021s)
+  300/900 (1231s)
+  350/900 (1441s)
+  400/900 (1642s)
+  450/900 (1853s)
+  500/900 (2071s)
+  550/900 (2292s)
+  600/900 (2509s)
+  650/900 (2721s)
+  700/900 (2955s)
+  750/900 (3228s)
+  800/900 (3477s)
+  850/900 (3729s)
+  900/900 (3990s)
+aniqlik 0.7233  95% CI [0.6933, 0.7522]  n=900/900  tahlil qilinmadi=0  qat'iy emas=0
+  to'g'ri matn kontekstda: 0.913; aniqlik: bor 0.7567 (n=822), yo'q 0.3718 (n=78)
+-> natija_rag/ge4_arctic_bge_k1.jsonl, natija_rag/ge4_arctic_bge_k1_summary.json
+
+=== 17:07:09 RAG gemma4:e4b retrieval arctic+bge k=3
+  to'plam tekshiruvi: 900/900 savol matni uzn_Latn qatorlari bilan bir xil
+  natija tekshiruvi: 900 savol, 0 ta nomuvofiqlik
+[retrieval gemma4:e4b q=uzn_Latn belebele_uzn_rr_fast.json:rerankers/bge k=3 ds=belebele_uzn.json] 900 savol, keshda 0, so'raladi 900
+  50/900 (464s)
+  100/900 (940s)
+  150/900 (1395s)
+  200/900 (1855s)

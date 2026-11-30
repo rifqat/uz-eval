@@ -1,0 +1,196 @@
+....................................................................................................................................../raid/Projects/embedding_reranker_rag/modellar.py:117: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp93pr4npz/models--a--b/refs/main' mode='r' encoding='UTF-8'>
+  got = open(rp).read().strip() if os.path.exists(rp) else None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/raid/Projects/embedding_reranker_rag/modellar.py:117: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp93pr4npz/models--c--d/refs/main' mode='r' encoding='UTF-8'>
+  got = open(rp).read().strip() if os.path.exists(rp) else None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+........................................ss..................................................../raid/Projects/embedding_reranker_rag/tests/test_rag_baho.py:446: ResourceWarning: unclosed file <_io.TextIOWrapper name='/raid/Projects/embedding_reranker_rag/data/belebele_uzn.json' mode='r' encoding='utf-8'>
+  cls.ds = json.load(open(DS_UZ, encoding="utf-8"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+............................../raid/Projects/embedding_reranker_rag/tests/test_rag_baho.py:266: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpnvcd65ps/t.json' mode='r' encoding='utf-8'>
+  j = json.load(open(out, encoding="utf-8"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/raid/Projects/embedding_reranker_rag/tests/test_rag_baho.py:271: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpnvcd65ps/t.json' mode='r' encoding='UTF-8'>
+  self.assertEqual([x["b"] for x in json.load(open(out))], [b, c])
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+./raid/Projects/embedding_reranker_rag/rag_baho.py:431: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp4z21ywzi/ds.json' mode='r' encoding='utf-8'>
+  d = json.load(open(dataset_path, encoding="utf-8"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/raid/Projects/embedding_reranker_rag/tests/test_rag_baho.py:239: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp4z21ywzi/farq.json' mode='r' encoding='utf-8'>
+  j = json.load(open(out, encoding="utf-8"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+..................................................s/raid/Projects/embedding_reranker_rag/tests/test_uzrag.py:193: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpte1don4d/a.json' mode='w' encoding='UTF-8'>
+  json.dump({"annotator": who, "labels": [
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/raid/Projects/embedding_reranker_rag/tests/test_uzrag.py:193: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpte1don4d/b.json' mode='w' encoding='UTF-8'>
+  json.dump({"annotator": who, "labels": [
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/raid/Projects/embedding_reranker_rag/tests/test_uzrag.py:202: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpte1don4d/adj.json' mode='w' encoding='UTF-8'>
+  json.dump({"labels": [{"pair_id": "p1", "qid": "q0", "doc_id": "d1", "score": 1},
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/raid/Projects/embedding_reranker_rag/tests/test_uzrag.py:209: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpte1don4d/q1.json' mode='r' encoding='UTF-8'>
+  q1 = json.load(open(f"{t}/q1.json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/raid/Projects/embedding_reranker_rag/tests/test_uzrag.py:215: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpte1don4d/q2.json' mode='r' encoding='UTF-8'>
+  q2 = json.load(open(f"{t}/q2.json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+../raid/Projects/embedding_reranker_rag/uzrag_annotatsiya.py:109: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp4h8xguno/pool.jsonl' mode='r' encoding='utf-8'>
+  pool = [json.loads(l) for l in open(args.pool, encoding="utf-8") if l.strip()]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/raid/Projects/embedding_reranker_rag/tests/test_uzrag.py:184: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp4h8xguno/a.html' mode='r' encoding='utf-8'>
+  s = open(f"{t}/a.html", encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+./raid/Projects/embedding_reranker_rag/uzrag_annotatsiya.py:109: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmphap_37ho/pool.jsonl' mode='r' encoding='utf-8'>
+  pool = [json.loads(l) for l in open(args.pool, encoding="utf-8") if l.strip()]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/raid/Projects/embedding_reranker_rag/tests/test_uzrag.py:172: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmphap_37ho/a.html' mode='r' encoding='UTF-8'>
+  s = open(f"{t}/a.html").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+./raid/Projects/embedding_reranker_rag/tests/test_uzrag.py:193: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp92d29u0d/a.json' mode='w' encoding='UTF-8'>
+  json.dump({"annotator": who, "labels": [
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/raid/Projects/embedding_reranker_rag/tests/test_uzrag.py:193: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp92d29u0d/b.json' mode='w' encoding='UTF-8'>
+  json.dump({"annotator": who, "labels": [
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/raid/Projects/embedding_reranker_rag/uzrag_annotatsiya.py:148: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp92d29u0d/a.json' mode='r' encoding='utf-8'>
+  return {x["pair_id"]: x for x in json.load(open(path, encoding="utf-8"))["labels"] if x.get("score") is not None}
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/raid/Projects/embedding_reranker_rag/uzrag_annotatsiya.py:148: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp92d29u0d/b.json' mode='r' encoding='utf-8'>
+  return {x["pair_id"]: x for x in json.load(open(path, encoding="utf-8"))["labels"] if x.get("score") is not None}
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/raid/Projects/embedding_reranker_rag/tests/test_uzrag.py:230: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp92d29u0d/q.json' mode='r' encoding='UTF-8'>
+  out = json.loads(open(f"{t}/q.json").read(), parse_constant=bad)  # NaN bo'lsa xato beradi
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+./raid/Projects/embedding_reranker_rag/tests/test_uzrag.py:157: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpvkime5n8/a.json' mode='w' encoding='UTF-8'>
+  json.dump(lab("A", [2, 0, 1, 2, None]), open(f"{t}/a.json", "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/raid/Projects/embedding_reranker_rag/tests/test_uzrag.py:158: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpvkime5n8/b.json' mode='w' encoding='UTF-8'>
+  json.dump(lab("B", [2, 0, 2, 2, 1]), open(f"{t}/b.json", "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/raid/Projects/embedding_reranker_rag/uzrag_annotatsiya.py:148: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpvkime5n8/a.json' mode='r' encoding='utf-8'>
+  return {x["pair_id"]: x for x in json.load(open(path, encoding="utf-8"))["labels"] if x.get("score") is not None}
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/raid/Projects/embedding_reranker_rag/uzrag_annotatsiya.py:148: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpvkime5n8/b.json' mode='r' encoding='utf-8'>
+  return {x["pair_id"]: x for x in json.load(open(path, encoding="utf-8"))["labels"] if x.get("score") is not None}
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+OGOHLANTIRISH: faqat bitta izohlovchi baholagan juftliklar bor (faqat A: 0, faqat B: 1); --single drop: qrels ga kirmaydi
+/raid/Projects/embedding_reranker_rag/tests/test_uzrag.py:160: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpvkime5n8/q.json' mode='r' encoding='UTF-8'>
+  out = json.load(open(f"{t}/q.json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+......./raid/Projects/embedding_reranker_rag/uzrag_pool.py:62: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmptly79ktf/c.jsonl' mode='r' encoding='utf-8'>
+  corpus = [json.loads(l) for path in args.corpus for l in open(path, encoding="utf-8") if l.strip()]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/raid/Projects/embedding_reranker_rag/uzrag_pool.py:63: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmptly79ktf/q.jsonl' mode='r' encoding='utf-8'>
+  qs = [json.loads(l) for l in open(args.queries, encoding="utf-8") if l.strip()]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/raid/Projects/embedding_reranker_rag/tests/test_uzrag.py:448: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmptly79ktf/u_lat.json' mode='r' encoding='UTF-8'>
+  lat = json.load(open(f"{t}/u_lat.json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/raid/Projects/embedding_reranker_rag/tests/test_uzrag.py:449: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmptly79ktf/u_cyrQ.json' mode='r' encoding='UTF-8'>
+  cyr = json.load(open(f"{t}/u_cyrQ.json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+.../raid/Projects/embedding_reranker_rag/uzrag_savollar.py:257: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpv_5gjx52/src.jsonl' mode='r' encoding='utf-8'>
+  recs = [json.loads(l) for l in open(args.src, encoding="utf-8") if l.strip()]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/raid/Projects/embedding_reranker_rag/uzrag_savollar.py:221: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpv_5gjx52/q.jsonl' mode='r' encoding='utf-8'>
+  for l in open(path, encoding="utf-8"):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+....../raid/Projects/embedding_reranker_rag/uzrag_savollar.py:257: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmprsmgzaq8/src.jsonl' mode='r' encoding='utf-8'>
+  recs = [json.loads(l) for l in open(args.src, encoding="utf-8") if l.strip()]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/raid/Projects/embedding_reranker_rag/uzrag_savollar.py:221: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmprsmgzaq8/q.jsonl' mode='r' encoding='utf-8'>
+  for l in open(path, encoding="utf-8"):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/raid/Projects/embedding_reranker_rag/tests/test_uzrag.py:386: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmprsmgzaq8/q.jsonl' mode='r' encoding='UTF-8'>
+  lines = [json.loads(l) for l in open(f"{t}/q.jsonl")]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+......./raid/Projects/embedding_reranker_rag/uzrag_claude.py:38: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpe27smu0_/lex.jsonl' mode='r' encoding='utf-8'>
+  return [json.loads(l) for l in open(path, encoding="utf-8") if l.strip()]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/raid/Projects/embedding_reranker_rag/tests/test_uzrag_claude.py:60: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpe27smu0_/lex.jsonl' mode='r' encoding='utf-8'>
+  recs = [json.loads(l) for l in open(self.src, encoding="utf-8")]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/raid/Projects/embedding_reranker_rag/tests/test_uzrag_claude.py:62: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpe27smu0_/b/meta.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(os.path.join(self.outdir, "meta.json")))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/raid/Projects/embedding_reranker_rag/tests/test_uzrag_claude.py:65: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpe27smu0_/b/batch_000.json' mode='r' encoding='utf-8'>
+  b0 = json.load(open(os.path.join(self.outdir, "batch_000.json"), encoding="utf-8"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+./raid/Projects/embedding_reranker_rag/tests/test_uzrag_claude.py:128: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpfh0i1gzh/lex.jsonl' mode='r' encoding='utf-8'>
+  f.write(open(self.src, encoding="utf-8").read() + open(wiki, encoding="utf-8").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/raid/Projects/embedding_reranker_rag/tests/test_uzrag_claude.py:128: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpfh0i1gzh/wiki.jsonl' mode='r' encoding='utf-8'>
+  f.write(open(self.src, encoding="utf-8").read() + open(wiki, encoding="utf-8").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/raid/Projects/embedding_reranker_rag/uzrag_claude.py:38: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpfh0i1gzh/mixed.jsonl' mode='r' encoding='utf-8'>
+  return [json.loads(l) for l in open(path, encoding="utf-8") if l.strip()]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+./raid/Projects/embedding_reranker_rag/uzrag_claude.py:38: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpg8jhk7dl/lex.jsonl' mode='r' encoding='utf-8'>
+  return [json.loads(l) for l in open(path, encoding="utf-8") if l.strip()]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/raid/Projects/embedding_reranker_rag/tests/test_uzrag_claude.py:113: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpg8jhk7dl/b/meta.json' mode='r' encoding='UTF-8'>
+  ids = json.load(open(os.path.join(self.outdir, "meta.json")))["ids"]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/raid/Projects/embedding_reranker_rag/uzrag_claude.py:87: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpg8jhk7dl/b/meta.json' mode='r' encoding='utf-8'>
+  expected = json.load(open(meta_fp, encoding="utf-8"))["ids"] if os.path.exists(meta_fp) else None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/raid/Projects/embedding_reranker_rag/uzrag_claude.py:75: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpg8jhk7dl/b/batch_000.out.json' mode='r' encoding='utf-8'>
+  d = json.load(open(fp, encoding="utf-8"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/raid/Projects/embedding_reranker_rag/uzrag_claude.py:75: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpg8jhk7dl/b/batch_001.out.json' mode='r' encoding='utf-8'>
+  d = json.load(open(fp, encoding="utf-8"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+./raid/Projects/embedding_reranker_rag/uzrag_claude.py:38: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpue9dyaxu/lex.jsonl' mode='r' encoding='utf-8'>
+  return [json.loads(l) for l in open(path, encoding="utf-8") if l.strip()]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/raid/Projects/embedding_reranker_rag/tests/test_uzrag_claude.py:80: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpue9dyaxu/b/meta.json' mode='r' encoding='UTF-8'>
+  ids = json.load(open(os.path.join(self.outdir, "meta.json")))["ids"]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/raid/Projects/embedding_reranker_rag/uzrag_claude.py:87: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpue9dyaxu/b/meta.json' mode='r' encoding='utf-8'>
+  expected = json.load(open(meta_fp, encoding="utf-8"))["ids"] if os.path.exists(meta_fp) else None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/raid/Projects/embedding_reranker_rag/uzrag_claude.py:75: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpue9dyaxu/b/batch_000.out.json' mode='r' encoding='utf-8'>
+  d = json.load(open(fp, encoding="utf-8"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/raid/Projects/embedding_reranker_rag/uzrag_claude.py:75: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpue9dyaxu/b/batch_001.out.json' mode='r' encoding='utf-8'>
+  d = json.load(open(fp, encoding="utf-8"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/raid/Projects/embedding_reranker_rag/tests/test_uzrag_claude.py:89: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpue9dyaxu/q.jsonl' mode='r' encoding='utf-8'>
+  rows = [json.loads(l) for l in open(out, encoding="utf-8")]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/raid/Projects/embedding_reranker_rag/uzrag_savollar.py:221: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpue9dyaxu/q.jsonl' mode='r' encoding='utf-8'>
+  for l in open(path, encoding="utf-8"):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+...............
+----------------------------------------------------------------------
+Ran 356 tests in 14.043s
+
+OK (skipped=3)
+  dtype: <MagicMock name='CrossEncoder().parameters().__next__().dtype' id='137617201033536'>
+  dtype: <MagicMock name='CrossEncoder().parameters().__next__().dtype' id='137617201033536'>
+1 juftlik -> /tmp/tmp4h8xguno/a.html (izohlovchi A<b>)
+20 juftlik -> /tmp/tmphap_37ho/a.html (izohlovchi A)
+{
+ "n_common": 4,
+ "only_a": 0,
+ "only_b": 1,
+ "agreement": 0.75,
+ "kappa_3": 0.5555555555555556,
+ "kappa_3_linear": 0.7142857142857143,
+ "kappa_binary": 1.0,
+ "kappa_binary_strict": 0.5,
+ "dist_a": {
+  "2": 2,
+  "0": 1,
+  "1": 1
+ },
+ "dist_b": {
+  "2": 3,
+  "0": 1
+ },
+ "adjudicated": 0,
+ "single_annotated_used": 0,
+ "single_annotated_dropped": 1,
+ "unresolved_disagreements": 1
+}
+-> /tmp/tmpvkime5n8/q.json (qrels: 2 savol; hal qilinmagan kelishmovchilik: 1)

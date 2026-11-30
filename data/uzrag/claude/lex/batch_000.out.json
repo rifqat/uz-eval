@@ -1,0 +1,218 @@
+{
+  "model": "claude-opus-5-5",
+  "stage": "draft+critic",
+  "batch_in": "data/uzrag/claude/lex/batch_000.json",
+  "items": [
+    {
+      "id": "lex97664_6667749",
+      "rasmiy": "Boshqa kompaniyaning brend nomini ruxsatsiz oʻz mahsulotiga yopishtirib sotgan tadbirkorga qanday jarima solinadi?",
+      "sozlashuv": "birovni brendini ruxsatsiz ishlatib tovar sotsa qancha shtraf boladi?",
+      "sozlashuv_kirill": "бировни брендини рухсатсиз ишлатиб товар сотса қанча штраф бўлади?",
+      "revised": false
+    },
+    {
+      "id": "lex104720_158735",
+      "rasmiy": "Ajrashgandan soʻng er-xotin birga topgan mulkni boʻlish uchun sudga necha yil ichida murojaat qilish mumkin?",
+      "sozlashuv": "razvoddan keyin umumiy narsalarni bolishga sudga qachongacha ariza bersa boladi?",
+      "sozlashuv_kirill": "разводдан кейин умумий нарсаларни бўлишга судга қачонгача ариза берса бўлади?",
+      "revised": true,
+      "draft": {
+        "rasmiy": "Ajrashgandan soʻng er-xotinning umumiy mol-mulkini boʻlish talabi bilan sudga necha yil ichida murojaat qilish mumkin?",
+        "sozlashuv": "razvoddan keyin umumiy narsalarni bolishga sudga qachongacha ariza bersa boladi?",
+        "sozlashuv_kirill": "разводдан кейин умумий нарсаларни бўлишга судга қачонгача ариза берса бўлади?"
+      },
+      "note": "rasmiy copied the passage span 'umumiy mol-mulkni boʻlish talabi bilan'; paraphrased"
+    },
+    {
+      "id": "lex106136_149267",
+      "rasmiy": "Muayyan toifadagi fuqarolar yashashi uchun ajratiladigan uylarga qanday turdagi binolar kiradi?",
+      "sozlashuv": "maxsus toifadagi odamlar yashaydigan uylarning qanaqa turlari bor?",
+      "sozlashuv_kirill": "махсус тоифадаги одамлар яшайдиган уйларнинг қанақа турлари бор?",
+      "revised": false
+    },
+    {
+      "id": "lex111189_155058",
+      "rasmiy": "Bank kafolati boʻyicha toʻlov majburiyati asosiy shartnomaga qanchalik bogʻliq boʻladi?",
+      "sozlashuv": "bank garantiyasi asosiy dogovorga boglanganmi yoki alohida ishlaydimi?",
+      "sozlashuv_kirill": "банк гарантияси асосий договорга боғланганми ёки алоҳида ишлайдими?",
+      "revised": true,
+      "draft": {
+        "rasmiy": "Bank bergan kafolat boʻyicha toʻlov majburiyati kafolat berilgan asosiy shartnomaga qanchalik bogʻliq boʻladi?",
+        "sozlashuv": "bank garantiyasi asosiy dogovorga boglanganmi yoki alohida ishlaydimi?",
+        "sozlashuv_kirill": "банк гарантияси асосий договорга боғланганми ёки алоҳида ишлайдими?"
+      },
+      "note": "rasmiy copied the passage span 'kafolat berilgan asosiy'; shortened and paraphrased"
+    },
+    {
+      "id": "lex111453_266207",
+      "rasmiy": "Mansabdor shaxs lavozimidan gʻarazli maqsadda foydalanib davlatga katta zarar yetkazsa, qanday jazo beriladi?",
+      "sozlashuv": "chinovnik shaxsiy foyda uchun lavozimidan foydalansa qancha qamoq beradi?",
+      "sozlashuv_kirill": "чиновник шахсий фойда учун лавозимидан фойдаланса қанча қамоқ беради?",
+      "revised": false
+    },
+    {
+      "id": "lex152653_154618",
+      "rasmiy": "Davlat yoʻl qurish uchun yer uchastkamni olib qoʻymoqchi boʻlsa, kompensatsiya qachon va qancha hajmda berilishi kerak?",
+      "sozlashuv": "yol quramiz deb yerimni olishsa, pulini qachon va qancha tolashadi?",
+      "sozlashuv_kirill": "йўл қурамиз деб еримни олишса, пулини қачон ва қанча тўлашади?",
+      "revised": true,
+      "draft": {
+        "rasmiy": "Davlat yoʻl qurish uchun yer uchastkamni olib qoʻymoqchi boʻlsa, kompensatsiya qachon va qancha hajmda berilishi kerak?",
+        "sozlashuv": "davlat yerni olib qoysa kompensatsiyani qachon va qancha berishi kerak?",
+        "sozlashuv_kirill": "давлат ерни олиб қўйса компенсацияни қачон ва қанча бериши керак?"
+      },
+      "note": "sozlashuv was nearly rasmiy with endings changed; rephrased in spoken style"
+    },
+    {
+      "id": "lex180552_197318",
+      "rasmiy": "Muallif kelajakda yaratadigan barcha asarlariga huquqlarni bitta shaxsga oldindan berish haqidagi shartnoma qanday huquqiy kuchga ega?",
+      "sozlashuv": "kelajakda qiladigan hamma ishlarimga pravani firmaga beradigan dogovorni kuchi qanaqa boladi?",
+      "sozlashuv_kirill": "келажакда қиладиган ҳамма ишларимга правани фирмага берадиган договорни кучи қанақа бўлади?",
+      "revised": true,
+      "draft": {
+        "rasmiy": "Muallif kelajakda yaratadigan barcha asarlariga huquqlarni bitta shaxsga oldindan berish haqidagi shartnoma qanday huquqiy kuchga ega?",
+        "sozlashuv": "kelajakda qiladigan hamma ishlarimga pravani firmaga beradigan dogovorning kuchi bormi?",
+        "sozlashuv_kirill": "келажакда қиладиган ҳамма ишларимга правани фирмага берадиган договорнинг кучи борми?"
+      },
+      "note": "sozlashuv was a yes/no echo of the 'void' sentence; made it a wh-question like rasmiy"
+    },
+    {
+      "id": "lex2876354_2882555",
+      "rasmiy": "Bojxona nazoratidagi yuklarni tashuvchi kompaniya boʻlish uchun qanday talablarga javob berish kerak?",
+      "sozlashuv": "tamojnya perevozchigi bolish uchun firmaga nimalar kerak boladi?",
+      "sozlashuv_kirill": "таможня перевозчиги бўлиш учун фирмага нималар керак бўлади?",
+      "revised": false
+    },
+    {
+      "id": "lex4674902_6813334",
+      "rasmiy": "Soliq inspeksiyasi ustidan yuqori organga bergan shikoyatim qanday sabablarga koʻra umuman koʻrib chiqilmasligi mumkin?",
+      "sozlashuv": "nalogovoy ustidan yozgan jalobani qaysi holatlarda korib chiqmay qoyishadi?",
+      "sozlashuv_kirill": "налоговой устидан ёзган жалобани қайси ҳолатларда кўриб чиқмай қўйишади?",
+      "revised": false
+    },
+    {
+      "id": "lex5013007_5013133",
+      "rasmiy": "Oʻzbekistonda doimiy yashaydigan, hech qaysi davlat fuqaroligiga ega boʻlmagan shaxslar taʼlim olishda qanday huquqlarga ega?",
+      "sozlashuv": "grajdanstvosi yoq odam Ozbekistonda yashasa oqishga qanaqa huquqi bor?",
+      "sozlashuv_kirill": "гражданствоси йўқ одам Ўзбекистонда яшаса ўқишга қанақа ҳуқуқи бор?",
+      "revised": false
+    },
+    {
+      "id": "lex6257288_6267746",
+      "rasmiy": "Iqlim sababli yilning maʼlum faslidagina bajariladigan dala ishlari odatda eng koʻpi bilan qancha davom etadi?",
+      "sozlashuv": "sezonniy ishga olishsa maksimum necha oyga olishadi?",
+      "sozlashuv_kirill": "сезонный ишга олишса максимум неча ойга олишади?",
+      "revised": false
+    },
+    {
+      "id": "lex6445145_6446193",
+      "rasmiy": "Oʻzbekistonda yangi pul kupyuralarini chiqarish va eskilarini muomaladan olish huquqi kimga tegishli?",
+      "sozlashuv": "bizda yangi kupyuralarni chiqarishga kimning haqqi bor?",
+      "sozlashuv_kirill": "бизда янги купюраларни чиқаришга кимнинг ҳаққи бор?",
+      "revised": false
+    },
+    {
+      "id": "lex97664_3540800",
+      "rasmiy": "Maʼmuriy huquqbuzarlik ishi boshqa idoraning vakolatiga tegishli boʻlib chiqsa, ish hujjatlari kimga qaytariladi?",
+      "sozlashuv": "administrativ ish notogri organga borib qolsa materiallarni kimga qaytarishadi?",
+      "sozlashuv_kirill": "административ иш нотўғри органга бориб қолса материалларни кимга қайтаришади?",
+      "revised": false
+    },
+    {
+      "id": "lex104720_159419",
+      "rasmiy": "Aliment toʻlashi kerak boʻlgan shaxs ishlamagan davr uchun aliment qarzi qanday hisoblanadi?",
+      "sozlashuv": "erim ishlamagan payti alimentni tolamagan, qarzi qanaqa hisoblanadi?",
+      "sozlashuv_kirill": "эрим ишламаган пайти алиментни тўламаган, қарзи қанақа ҳисобланади?",
+      "revised": false
+    },
+    {
+      "id": "lex106136_149030",
+      "rasmiy": "Davlat uyidagi ijaraga olingan xonani boshqa odamga qayta ijaraga berganda undan qancha haq olish mumkin?",
+      "sozlashuv": "ijaradagi uyni subarendaga bersam ijara puli qancha bolishi mumkin?",
+      "sozlashuv_kirill": "ижарадаги уйни субарендага берсам ижара пули қанча бўлиши мумкин?",
+      "revised": false
+    },
+    {
+      "id": "lex111189_151096",
+      "rasmiy": "Faoliyat yuritmay qoʻygan yakka tadbirkor bir yildan keyin ham ishni qayta boshlamasa, unga nima boʻladi?",
+      "sozlashuv": "YaTT ochib bir yil hech ish qilmasam nima boladi?",
+      "sozlashuv_kirill": "ЯТТ очиб бир йил ҳеч иш қилмасам нима бўлади?",
+      "revised": false
+    },
+    {
+      "id": "lex111453_184322",
+      "rasmiy": "Kasbiy faoliyatda tavakkal qilib zarar yetkazgan shaxs qanday shartlar bajarilganda jinoiy javobgarlikka tortilmaydi?",
+      "sozlashuv": "vrach yoki injener ishda risk qilib zarar qilsa qachon qamalmaydi?",
+      "sozlashuv_kirill": "врач ёки инженер ишда риск қилиб зарар қилса қачон қамалмайди?",
+      "revised": false
+    },
+    {
+      "id": "lex152653_6646382",
+      "rasmiy": "Yer ijarasi shartnomasini uzaytirmoqchi boʻlsam, yer egasini qachon va qanday shaklda ogohlantirishim kerak?",
+      "sozlashuv": "arendadagi yerni prodlit qilmoqchiman, egasiga qachon va qanaqa qilib xabar beraman?",
+      "sozlashuv_kirill": "арендадаги ерни продлит қилмоқчиман, эгасига қачон ва қанақа қилиб хабар бераман?",
+      "revised": false
+    },
+    {
+      "id": "lex180552_195552",
+      "rasmiy": "Mulkni boshqarishga olgan shaxs koʻchmas mulkni garovga qoʻyish yoki boshqaga berish huquqiga qachon ega boʻladi?",
+      "sozlashuv": "boshqaruvga bergan uyimni upravlyayushiy qachon zalogga qoyishi yoki sotib yuborishi mumkin?",
+      "sozlashuv_kirill": "бошқарувга берган уйимни управляющий қачон залогга қўйиши ёки сотиб юбориши мумкин?",
+      "revised": true,
+      "draft": {
+        "rasmiy": "Mulkni boshqarishga olgan shaxs koʻchmas mulkni garovga qoʻyish yoki boshqaga berish huquqiga qachon ega boʻladi?",
+        "sozlashuv": "boshqaruvga bergan uyimni upravlyayushiy zalogga qoyolishi qachon mumkin?",
+        "sozlashuv_kirill": "бошқарувга берган уйимни управляющий залогга қўёлиши қачон мумкин?"
+      },
+      "note": "sozlashuv had clumsy double modal 'qoyolishi ... mumkin' and dropped the transfer half of rasmiy's need"
+    },
+    {
+      "id": "lex2876354_2877648",
+      "rasmiy": "Oldin olib kirilgan tovarni qayta chet elga chiqarishga deklaratsiya qilingach, uni necha oy ichida olib chiqish kerak?",
+      "sozlashuv": "reeksportga oformit qilgan tovarni necha oy ichida chiqarib ketish kerak?",
+      "sozlashuv_kirill": "реэкспортга оформит қилган товарни неча ой ичида чиқариб кетиш керак?",
+      "revised": false
+    },
+    {
+      "id": "lex4674902_4680230",
+      "rasmiy": "Transfer narxlashda shartlari farq qiladigan boshqa bitimni solishtirish uchun qaysi hollarda hisobga olish mumkin?",
+      "sozlashuv": "transfer narxda sharti boshqacha sdelkani qachon solishtirishga olsa boladi?",
+      "sozlashuv_kirill": "трансфер нархда шарти бошқача сделкани қачон солиштиришга олса бўлади?",
+      "revised": true,
+      "draft": {
+        "rasmiy": "Transfer narxlashda shartlari farq qiladigan boshqa bitimni solishtirish uchun qaysi hollarda hisobga olish mumkin?",
+        "sozlashuv": "transfer narxda shartlari farq qiladigan sdelkani solishtirishga olsa boladimi, qachon?",
+        "sozlashuv_kirill": "трансфер нархда шартлари фарқ қиладиган сделкани солиштиришга олса бўладими, қачон?"
+      },
+      "note": "sozlashuv reused rasmiy wording ('shartlari farq qiladigan') with a yes/no tag; rephrased"
+    },
+    {
+      "id": "lex5013007_5014033",
+      "rasmiy": "Xususiy maktab yoki universitet ochishda beriladigan litsenziya qancha muddatga amal qiladi?",
+      "sozlashuv": "chastniy maktab litsenziyasi necha yilga beriladi?",
+      "sozlashuv_kirill": "частный мактаб лицензияси неча йилга берилади?",
+      "revised": false
+    },
+    {
+      "id": "lex6257288_6268593",
+      "rasmiy": "Ish joyida xodimlar hayotiga xavf tugʻilsa, kasaba uyushmasi ish beruvchidan nimani talab qilishi mumkin?",
+      "sozlashuv": "zavodda xavfli sharoit bolsa profsoyuz rahbariyatga nima taklif qila oladi?",
+      "sozlashuv_kirill": "заводда хавфли шароит бўлса профсоюз раҳбариятга нима таклиф қила олади?",
+      "revised": false
+    },
+    {
+      "id": "lex6445145_6445696",
+      "rasmiy": "Oʻzbekistonda fuqarolik jamiyatining tayanchi hisoblangan tuzilmalarga qaysi tashkilotlar kiradi?",
+      "sozlashuv": "fuqarolik jamiyatiga qanaqa tashkilotlar kiradi ozi?",
+      "sozlashuv_kirill": "фуқаролик жамиятига қанақа ташкилотлар киради ўзи?",
+      "revised": false
+    },
+    {
+      "id": "lex97664_7330927",
+      "rasmiy": "Shaharda itini qoidaga zid boqib, qoʻshnisiga jarohat yetkazgan egasiga qancha jarima solinadi?",
+      "sozlashuv": "itim qoshnini tishlab olsa qancha shtraf tolayman?",
+      "sozlashuv_kirill": "итим қўшнини тишлаб олса қанча штраф тўлайман?",
+      "revised": false
+    }
+  ]
+}

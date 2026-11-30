@@ -1,0 +1,206 @@
+{
+ "model": "claude-opus-5-5",
+ "stage": "draft+critic",
+ "batch_in": "data/uzrag/claude/wiki/batch_009.json",
+ "items": [
+  {
+   "id": "wiki836185_1",
+   "rasmiy": "«Qazaqsha biznes Amerikada» filmida Yerkosh kuylagan, zal ham jo'r bo'lgan qo'shiq qaysi?",
+   "sozlashuv": "Qazaqsha biznes Amerikada kinosida Yerkosh aytgan pesnya qaysi edi?",
+   "sozlashuv_kirill": "Қазақша бизнес Америкада киносида Еркош айтган песня қайси эди?",
+   "revised": false
+  },
+  {
+   "id": "wiki838527_3",
+   "rasmiy": "Qarabaliq tumanida tug'ilgan yoki yashagan qaysi kishilar Sovet Ittifoqi Qahramoni unvonini olgan?",
+   "sozlashuv": "Qarabaliq tumanidan Sovet Soyuzi qahramoni bolganlar kim-kim?",
+   "sozlashuv_kirill": "Қарабалиқ туманидан Совет Союзи қаҳрамони бўлганлар ким-ким?",
+   "revised": false
+  },
+  {
+   "id": "wiki841723_0",
+   "rasmiy": "Shvetsiyaning bosh epidemiologi Anders Tegnell koronavirus pandemiyasi paytida nega ko'pchilikning tanqidiga uchragan?",
+   "sozlashuv": "Anders Tegnell kovidda nimaga qarshi chiqib, gap-sozga qolgan?",
+   "sozlashuv_kirill": "Андерс Тегнелл ковидда нимага қарши чиқиб, гап-сўзга қолган?",
+   "revised": true,
+   "draft": {
+    "rasmiy": "Shvetsiya davlat epidemiologi Anders Tegnell koronavirus pandemiyasi paytida nega ko'pchilikning tanqidiga uchragan?",
+    "sozlashuv": "Anders Tegnell kovidda nimaga qarshi chiqib, gap-sozga qolgan?",
+    "sozlashuv_kirill": "Андерс Тегнелл ковидда нимага қарши чиқиб, гап-сўзга қолган?"
+   },
+   "note": "rasmiy copied the 3-word span 'Shvetsiya davlat epidemiologi' from the passage; paraphrased the title"
+  },
+  {
+   "id": "wiki848029_2",
+   "rasmiy": "2020-yilgi aholi ro'yxatiga ko'ra Huizhou shahrida necha kishi doimiy yashaydi?",
+   "sozlashuv": "Huizhouda 2020 perepis boyicha qancha odam yashaydi?",
+   "sozlashuv_kirill": "Хуэйчжоуда 2020 перепис бўйича қанча одам яшайди?",
+   "revised": false
+  },
+  {
+   "id": "wiki850919_1",
+   "rasmiy": "Buyuk Farruxon qal'ada qamalda qolganida dushmanni qanday hiyla bilan chekinishga majbur qilgan?",
+   "sozlashuv": "Farruxon qamalda qolganda qanaqa xitrost ishlatib qutulgan?",
+   "sozlashuv_kirill": "Фаррухон қамалда қолганда қанақа хитрость ишлатиб қутулган?",
+   "revised": false
+  },
+  {
+   "id": "wiki857769_0",
+   "rasmiy": "Daniya bilan Indoneziya o'rtasida diplomatik aloqalar qaysi yilda yo'lga qo'yilgan?",
+   "sozlashuv": "Daniya bilan Indoneziya qachondan beri ofitsialno aloqada ekan?",
+   "sozlashuv_kirill": "Дания билан Индонезия қачондан бери официально алоқада экан?",
+   "revised": false
+  },
+  {
+   "id": "wiki861353_2",
+   "rasmiy": "Gretsiya prezidenti Konstantinos Stefanopulos Latviyaga qachon rasmiy safar bilan borgan?",
+   "sozlashuv": "Grek prezidenti Stefanopulos Latviyaga qachon borgan ekan?",
+   "sozlashuv_kirill": "Грек президенти Стефанопулос Латвияга қачон борган экан?",
+   "revised": false
+  },
+  {
+   "id": "wiki862133_0",
+   "rasmiy": "Futbolchi Milan Rodić Zenitda bir necha o'yin o'tkazgach, qaysi jamoaga vaqtincha o'tkazilgan?",
+   "sozlashuv": "Rodić Zenitdan qaysi komandaga arendaga ketgan?",
+   "sozlashuv_kirill": "Родич Зенитдан қайси командага арендага кетган?",
+   "revised": false
+  },
+  {
+   "id": "wiki864170_2",
+   "rasmiy": "Bosh vazir Yoshida mamlakatning barcha imkoniyatlarini asosan qaysi sohani tiklashga qaratgan?",
+   "sozlashuv": "Yoshida Yaponiyada hamma kuchni qaysi sohaga tashlagan?",
+   "sozlashuv_kirill": "Ёшида Японияда ҳамма кучни қайси соҳага ташлаган?",
+   "revised": false
+  },
+  {
+   "id": "wiki864431_0",
+   "rasmiy": "Tempo jurnali Afrizal Malnaning qaysi she'rlar kitobini yilning eng sara asari deb atagan?",
+   "sozlashuv": "Afrizal Malnaning qaysi sher kitobiga Tempo eng zor deb baho bergan?",
+   "sozlashuv_kirill": "Афризал Малнанинг қайси шеър китобига Темпо энг зўр деб баҳо берган?",
+   "revised": true,
+   "draft": {
+    "rasmiy": "Afrizal Malnaning qaysi she'rlar kitobi Tempo jurnali tomonidan yilning eng yaxshi adabiy asari deb tanlangan?",
+    "sozlashuv": "Afrizal Malnaning qaysi sher kitobiga Tempo eng zor deb baho bergan?",
+    "sozlashuv_kirill": "Афризал Малнанинг қайси шеър китобига Темпо энг зўр деб баҳо берган?"
+   },
+   "note": "rasmiy copied 'jurnali tomonidan ... yilning eng yaxshi adabiy asari' from the passage; paraphrased"
+  },
+  {
+   "id": "wiki864593_1",
+   "rasmiy": "Pandit Deendayal Upadhyay qachon va qaysi qishloqda dunyoga kelgan?",
+   "sozlashuv": "Deendayal Upadhyay asli qaysi qishloqdan, nechanchi yili tugilgan?",
+   "sozlashuv_kirill": "Диндаял Упадхяй асли қайси қишлоқдан, нечанчи йили туғилган?",
+   "revised": false
+  },
+  {
+   "id": "wiki866595_2",
+   "rasmiy": "Mekong deltasidagi Long Xuyên shahri orqali o'tadigan mahsulotlardan qaysilari eng mashhur?",
+   "sozlashuv": "Long Xuyen tomonda qanaqa produktlar mashhur ekan?",
+   "sozlashuv_kirill": "Лонг Сюен томонда қанақа продуктлар машҳур экан?",
+   "revised": false
+  },
+  {
+   "id": "wiki867853_4",
+   "rasmiy": "Martinsson Ngouali Gabon terma jamoasidagi birinchi o'yinini qaysi davlatga qarshi o'tkazgan?",
+   "sozlashuv": "Ngouali Gabon sbornoysida birinchi marta kimga qarshi oynagan?",
+   "sozlashuv_kirill": "Нгуали Габон сборнойсида биринчи марта кимга қарши ўйнаган?",
+   "revised": false
+  },
+  {
+   "id": "wiki868785_4",
+   "rasmiy": "Mithun Chakraborti Bharatiya Janata partiyasi safiga qachon o'tgan?",
+   "sozlashuv": "Mithun Chakraborti BJPga qachon otgan ekan?",
+   "sozlashuv_kirill": "Митхун Чакраборти БЖПга қачон ўтган экан?",
+   "revised": false
+  },
+  {
+   "id": "wiki870110_3",
+   "rasmiy": "Nodir Nuriddinovning fors tilidagi taqlid so'zlar takroriga bag'ishlangan maqolasi qaysi jurnalda chop etilgan?",
+   "sozlashuv": "Nuriddinovning forscha taqlid sozlar haqidagi statyasi qaysi jurnalda chiqqan?",
+   "sozlashuv_kirill": "Нуриддиновнинг форсча тақлид сўзлар ҳақидаги статьяси қайси журналда чиққан?",
+   "revised": false
+  },
+  {
+   "id": "wiki870535_3",
+   "rasmiy": "Aktyor Narain qaysi filmdagi yovuz qahramon roli uchun mukofotga nomzod bo'lgan?",
+   "sozlashuv": "Narain qaysi kinoda yomon odam roli uchun nominatsiyaga tushgan?",
+   "sozlashuv_kirill": "Нараин қайси кинода ёмон одам роли учун номинацияга тушган?",
+   "revised": false
+  },
+  {
+   "id": "wiki874519_1",
+   "rasmiy": "«Ozodlikning yarmi» romanida qaysi shaharning o'sha yillardagi jamiyat va siyosat manzarasi tasvirlangan?",
+   "sozlashuv": "Ozodlikning yarmi romani qaysi shahar haqida, voqealar qayerda boladi?",
+   "sozlashuv_kirill": "Озодликнинг ярми романи қайси шаҳар ҳақида, воқеалар қаерда бўлади?",
+   "revised": true,
+   "draft": {
+    "rasmiy": "«Ozodlikning yarmi» romanida qaysi shahardagi o'sha davr siyosiy va ijtimoiy hayoti aks ettirilgan?",
+    "sozlashuv": "Ozodlikning yarmi romani qaysi shahar haqida, voqealar qayerda boladi?",
+    "sozlashuv_kirill": "Озодликнинг ярми романи қайси шаҳар ҳақида, воқеалар қаерда бўлади?"
+   },
+   "note": "rasmiy mirrored the passage span 'o'sha davr ... siyosiy va ijtimoiy hayot'; paraphrased"
+  },
+  {
+   "id": "wiki875320_2",
+   "rasmiy": "Bokschi Marty Jakubowski professional ringdagi ilk mag'lubiyatiga kimga qarshi jangda uchragan?",
+   "sozlashuv": "Jakubowski birinchi marta kimga yutqazgan, profi boksda?",
+   "sozlashuv_kirill": "Якубовски биринчи марта кимга ютқазган, профи боксда?",
+   "revised": false
+  },
+  {
+   "id": "wiki875330_0",
+   "rasmiy": "Hind aktyori Ravi Teja birinchi marta bosh rolni qaysi filmda ijro etgan?",
+   "sozlashuv": "Ravi Teja glavniy rolni birinchi qaysi kinoda oynagan?",
+   "sozlashuv_kirill": "Рави Теджа главный ролни биринчи қайси кинода ўйнаган?",
+   "revised": false
+  },
+  {
+   "id": "wiki875341_1",
+   "rasmiy": "IVE guruhi musiqiy shoularda birinchi marta qachon va qaysi dasturda g'olib bo'lgan?",
+   "sozlashuv": "IVE birinchi marta qaysi shouda yutgan, debyutdan qancha otib?",
+   "sozlashuv_kirill": "IVE биринчи марта қайси шоуда ютган, дебютдан қанча ўтиб?",
+   "revised": true,
+   "draft": {
+    "rasmiy": "IVE qizlar guruhi o'zining ilk musiqiy shou g'alabasini qaysi ko'rsatuvda va qachon qo'lga kiritgan?",
+    "sozlashuv": "IVE birinchi marta qaysi shouda yutgan, debyutdan qancha otib?",
+    "sozlashuv_kirill": "IVE биринчи марта қайси шоуда ютган, дебютдан қанча ўтиб?"
+   },
+   "note": "rasmiy copied 'musiqiy shou g'alabasini qo'lga kiritdi' from the passage; paraphrased"
+  },
+  {
+   "id": "wiki876987_2",
+   "rasmiy": "Olim Shahboz Yershin rahbarligida qancha fan nomzodi va fan doktori yetishib chiqqan?",
+   "sozlashuv": "Shahboz Yershin nechta kandidat va doktor tayyorlagan?",
+   "sozlashuv_kirill": "Шаҳбоз Ершин нечта кандидат ва доктор тайёрлаган?",
+   "revised": false
+  },
+  {
+   "id": "wiki878071_1",
+   "rasmiy": "Filippinlik musulmon ayollar boshiga o'raydigan hijob mahalliy tilda qanday nomlanadi?",
+   "sozlashuv": "Filippinda musulmon ayollar taqadigan platokni nima deyishadi?",
+   "sozlashuv_kirill": "Филиппинда мусулмон аёллар тақадиган платокни нима дейишади?",
+   "revised": false
+  },
+  {
+   "id": "wiki880598_3",
+   "rasmiy": "Rossiya bilan Daniya o'rtasida vizalar bo'yicha kelishuv qaysi sanada imzolangan?",
+   "sozlashuv": "Rossiya bilan Daniya viza boyicha dogovorni qachon imzolagan?",
+   "sozlashuv_kirill": "Россия билан Дания виза бўйича договорни қачон имзолаган?",
+   "revised": false
+  },
+  {
+   "id": "wiki881323_6",
+   "rasmiy": "Xitoy va Rossiya o'rtasidagi energetika hamkorligi rivojlanishiga qanday omillar to'sqinlik qilgan?",
+   "sozlashuv": "Xitoy bilan Rossiya neft-gaz boyicha nimaga yaxshi kelisholmaydi?",
+   "sozlashuv_kirill": "Хитой билан Россия нефть-газ бўйича нимага яхши келишолмайди?",
+   "revised": false
+  },
+  {
+   "id": "wiki881874_0",
+   "rasmiy": "Pramoedya Ananta Toer nima sababdan familiyasini Mastoerdan Toerga o'zgartirgan?",
+   "sozlashuv": "Pramoedya nimaga familiyasidan Mas degan qismini olib tashlagan?",
+   "sozlashuv_kirill": "Прамудья нимага фамилиясидан Мас деган қисмини олиб ташлаган?",
+   "revised": false
+  }
+ ]
+}

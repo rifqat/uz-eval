@@ -1,0 +1,7 @@
+Eski .venv (Python 3.9.6) o'chirilib, qayta yaratiladi
+  × Failed to download `transformers==5.22.1`
+  ├─▶ Failed to extract archive: transformers-5.22.1-py3-none-any.whl
+  ├─▶ I/O operation failed during extraction
+  ╰─▶ Failed to download distribution due to network timeout. Try increasing
+      UV_HTTP_TIMEOUT (current value: 30s).
+EXIT: 1

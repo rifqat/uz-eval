@@ -1,0 +1,31 @@
+
+=== ollama-bench konteyneri: GPU2, 127.0.0.1:11435, modellar /raid/Projects/embedding_reranker_rag/ollama_models, ollama/ollama:0.33.3
+Unable to find image 'ollama/ollama:0.33.3' locally
+0.33.3: Pulling from ollama/ollama
+0926a8eb0e60: Pulling fs layer
+f1413ea002f1: Pulling fs layer
+f750184dbf24: Pulling fs layer
+243048af1972: Pulling fs layer
+243048af1972: Waiting
+f750184dbf24: Verifying Checksum
+f750184dbf24: Download complete
+0926a8eb0e60: Verifying Checksum
+0926a8eb0e60: Download complete
+0926a8eb0e60: Pull complete
+f1413ea002f1: Verifying Checksum
+f1413ea002f1: Download complete
+f1413ea002f1: Pull complete
+f750184dbf24: Pull complete
+243048af1972: Verifying Checksum
+243048af1972: Download complete
+243048af1972: Pull complete
+Digest: sha256:32931b46719f673c05fdbaa81ccb26da18ea4a1c57590a754874ab28ba269eb2
+Status: Downloaded newer image for ollama/ollama:0.33.3
+{"version":"0.33.3"}
+gemma4:26b yo'q. Registrdan olish:  docker exec ollama-bench ollama pull gemma4:26b   (keyin ./dgx_sozla.sh ollama ni
+  qayta ishga tushiring - digest Mac bilan solishtiriladi). Registr Mac'dagidan boshqa build berishi mumkin;
+  Mac build'ini o'tkazish yo'li DGX_KOCHIRISH.md 4-bosqichida.
+gemma4:e4b yo'q. Registrdan olish:  docker exec ollama-bench ollama pull gemma4:e4b   (keyin ./dgx_sozla.sh ollama ni
+  qayta ishga tushiring - digest Mac bilan solishtiriladi). Registr Mac'dagidan boshqa build berishi mumkin;
+  Mac build'ini o'tkazish yo'li DGX_KOCHIRISH.md 4-bosqichida.
+exit: 0

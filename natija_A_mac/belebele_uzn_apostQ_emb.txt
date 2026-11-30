@@ -1,0 +1,146 @@
+Hujjatlar: 488, savollar: 900, qurilma: mps
+
+> tfidf 
+  => nDCG@10=0.736  R@1=0.643  R@10=0.832  MRR@10=0.706  vaqt=0.2s
+
+> bm25 
+  => nDCG@10=0.718  R@1=0.618  R@10=0.823  MRR@10=0.684  vaqt=0.1s
+
+> bm25_stem 
+  => nDCG@10=0.855  R@1=0.776  R@10=0.936  MRR@10=0.829  vaqt=0.1s
+
+> arctic Snowflake/snowflake-arctic-embed-l-v2.0
+W1106 08:33:21.439000 97303 .venv/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+  dtype: torch.float32
+  => nDCG@10=0.876  R@1=0.813  R@10=0.936  MRR@10=0.857  vaqt=6.3s
+
+> e5_instruct intfloat/multilingual-e5-large-instruct
+  dtype: torch.float32
+  => nDCG@10=0.907  R@1=0.849  R@10=0.961  MRR@10=0.890  vaqt=7.1s
+
+> qwen3_4b Qwen/Qwen3-Embedding-4B
+  dtype: torch.float32
+  => nDCG@10=0.862  R@1=0.784  R@10=0.934  MRR@10=0.838  vaqt=109.4s
+
+> qwen3_0.6b Qwen/Qwen3-Embedding-0.6B
+  dtype: torch.float32
+  => nDCG@10=0.733  R@1=0.650  R@10=0.821  MRR@10=0.706  vaqt=16.9s
+
+> e5_small_uz sukhrobnurali/uzbek-e5-small
+  dtype: torch.float32
+  => nDCG@10=0.803  R@1=0.721  R@10=0.882  MRR@10=0.777  vaqt=0.9s
+
+> gemma2 google/embeddinggemma-2
+  dtype: torch.float32
+  => nDCG@10=0.733  R@1=0.650  R@10=0.816  MRR@10=0.706  vaqt=6.9s
+
+> bge_m3 BAAI/bge-m3
+  dtype: torch.float32
+  => nDCG@10=0.908  R@1=0.849  R@10=0.962  MRR@10=0.890  vaqt=6.2s
+
+> labse sentence-transformers/LaBSE
+  dtype: torch.float32
+  => nDCG@10=0.699  R@1=0.592  R@10=0.813  MRR@10=0.663  vaqt=2.0s
+
+> me5_large intfloat/multilingual-e5-large
+  dtype: torch.float32
+  => nDCG@10=0.866  R@1=0.792  R@10=0.937  MRR@10=0.843  vaqt=6.3s
+
+> me5_base intfloat/multilingual-e5-base
+  dtype: torch.float32
+  => nDCG@10=0.793  R@1=0.696  R@10=0.892  MRR@10=0.761  vaqt=2.2s
+
+> gte_ml_base Alibaba-NLP/gte-multilingual-base
+[transformers] [1mGteModel LOAD REPORT[0m from: Alibaba-NLP/gte-multilingual-base
+Key               | Status     |  | 
+------------------+------------+--+-
+classifier.weight | UNEXPECTED |  | 
+classifier.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+  dtype: torch.float32
+  => nDCG@10=0.759  R@1=0.663  R@10=0.854  MRR@10=0.728  vaqt=2.9s
+
+> granite_278m ibm-granite/granite-embedding-278m-multilingual
+  dtype: torch.float32
+  => nDCG@10=0.656  R@1=0.537  R@10=0.776  MRR@10=0.618  vaqt=2.1s
+
+> jina_v3 jinaai/jina-embeddings-v3
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+[transformers] The tokenizer you are loading from 'jinaai/jina-embeddings-v3' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.
+[transformers] The tokenizer you are loading from 'jinaai/jina-embeddings-v3' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.
+  dtype: torch.float32
+  => nDCG@10=0.869  R@1=0.807  R@10=0.933  MRR@10=0.848  vaqt=19.8s
+
+> gemma_300m unsloth/embeddinggemma-300m
+  dtype: torch.float32
+  => nDCG@10=0.683  R@1=0.596  R@10=0.776  MRR@10=0.654  vaqt=5.3s
+
+> minilm_uz sukhrobnurali/uzbek-minilm
+  dtype: torch.float32
+  => nDCG@10=0.492  R@1=0.363  R@10=0.633  MRR@10=0.448  vaqt=0.9s
+
+> nomic_v2_moe nomic-ai/nomic-embed-text-v2-moe
+  dtype: torch.float32
+  => nDCG@10=0.889  R@1=0.824  R@10=0.949  MRR@10=0.869  vaqt=11.4s
+
+> arctic_m Snowflake/snowflake-arctic-embed-m-v2.0
+  dtype: torch.float32
+  => nDCG@10=0.634  R@1=0.531  R@10=0.746  MRR@10=0.598  vaqt=2.9s
+
+> e5_small_uz_512 sukhrobnurali/uzbek-e5-small
+  dtype: torch.float32
+  => nDCG@10=0.810  R@1=0.728  R@10=0.891  MRR@10=0.784  vaqt=0.9s
+
+> minilm_uz_512 sukhrobnurali/uzbek-minilm
+  dtype: torch.float32
+  => nDCG@10=0.488  R@1=0.356  R@10=0.634  MRR@10=0.442  vaqt=0.9s
+
+> qwen3_4b_off Qwen/Qwen3-Embedding-4B
+  dtype: torch.float32
+  => nDCG@10=0.874  R@1=0.793  R@10=0.946  MRR@10=0.850  vaqt=106.5s
+
+> qwen3_0.6b_off Qwen/Qwen3-Embedding-0.6B
+  dtype: torch.float32
+  => nDCG@10=0.740  R@1=0.652  R@10=0.831  MRR@10=0.711  vaqt=16.5s
+
+> gemma2_ret google/embeddinggemma-2
+  dtype: torch.float32
+  => nDCG@10=0.742  R@1=0.661  R@10=0.826  MRR@10=0.715  vaqt=6.8s
+
+> e5_instruct_web intfloat/multilingual-e5-large-instruct
+  dtype: torch.float32
+  => nDCG@10=0.906  R@1=0.849  R@10=0.957  MRR@10=0.889  vaqt=7.3s
+
+=== Embedding modellar ===
+Model                   R@1       R@5      R@10   nDCG@10    MRR@10   vaqt(s)
+-----------------------------------------------------------------------------
+bge_m3                0.849     0.941     0.962     0.908     0.890       6.2
+e5_instruct           0.849     0.938     0.961     0.907     0.890       7.1
+e5_instruct_web       0.849     0.941     0.957     0.906     0.889       7.3
+nomic_v2_moe          0.824     0.936     0.949     0.889     0.869      11.4
+arctic                0.813     0.910     0.936     0.876     0.857       6.3
+qwen3_4b_off          0.793     0.922     0.946     0.874     0.850     106.5
+jina_v3               0.807     0.908     0.933     0.869     0.848      19.8
+me5_large             0.792     0.914     0.937     0.866     0.843       6.3
+qwen3_4b              0.784     0.906     0.934     0.862     0.838     109.4
+bm25_stem             0.776     0.901     0.936     0.855     0.829       0.1
+e5_small_uz_512       0.728     0.859     0.891     0.810     0.784       0.9
+e5_small_uz           0.721     0.851     0.882     0.803     0.777       0.9
+me5_base              0.696     0.848     0.892     0.793     0.761       2.2
+gte_ml_base           0.663     0.810     0.854     0.759     0.728       2.9
+gemma2_ret            0.661     0.784     0.826     0.742     0.715       6.8
+qwen3_0.6b_off        0.652     0.790     0.831     0.740     0.711      16.5
+tfidf                 0.643     0.788     0.832     0.736     0.706       0.2
+qwen3_0.6b            0.650     0.777     0.821     0.733     0.706      16.9
+gemma2                0.650     0.779     0.816     0.733     0.706       6.9
+bm25                  0.618     0.773     0.823     0.718     0.684       0.1
+labse                 0.592     0.754     0.813     0.699     0.663       2.0
+gemma_300m            0.596     0.737     0.776     0.683     0.654       5.3
+granite_278m          0.537     0.722     0.776     0.656     0.618       2.1
+arctic_m              0.531     0.699     0.746     0.634     0.598       2.9
+minilm_uz             0.363     0.558     0.633     0.492     0.448       0.9
+minilm_uz_512         0.356     0.548     0.634     0.488     0.442       0.9
+
+Natijalar saqlandi: natija_A/belebele_uzn_apostQ_emb.json

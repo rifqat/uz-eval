@@ -1,0 +1,54 @@
+/Users/roma/loyihalar/uz-eval/.venv/lib/python3.9/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+/Users/roma/loyihalar/uz-eval/compare_uz_retrieval.py:181: RuntimeWarning: divide by zero encountered in matmul
+  scores = q @ d.T
+/Users/roma/loyihalar/uz-eval/compare_uz_retrieval.py:181: RuntimeWarning: overflow encountered in matmul
+  scores = q @ d.T
+/Users/roma/loyihalar/uz-eval/compare_uz_retrieval.py:181: RuntimeWarning: invalid value encountered in matmul
+  scores = q @ d.T
+You are trying to use a model that was created with Sentence Transformers version 5.5.1, but you're currently using version 5.1.2. This might cause unexpected behavior or errors. In that case, try to update to the latest version.
+You are trying to use a model that was created with Sentence Transformers version 6.1.0, but you're currently using version 5.1.2. This might cause unexpected behavior or errors. In that case, try to update to the latest version.
+Hujjatlar: 30, savollar: 20, qurilma: mps
+
+> tfidf 
+  ✗ q01 'Yillik dam olish necha kun bo'ladi?' -> top3: ['d14', 'd07', 'd26'] (to'g'ri: ['d01'])
+  ✗ q03 'Meni ishdan bo'shatishsa, oldindan aytishlari kerakmi?' -> top3: ['d01', 'd28', 'd27'] (to'g'ri: ['d03'])
+  ✗ q04 'Декретда пул тўланадими?' -> top3: ['d01', 'd28', 'd27'] (to'g'ri: ['d04'])
+  ✗ q05 'Daromad haqida hisobotni qachongacha berish kerak?' -> top3: ['d06', 'd23', 'd08'] (to'g'ri: ['d05'])
+  ✗ q06 'Chet elga chiqish uchun yangi pasportni qayerdan olaman?' -> top3: ['d20', 'd07', 'd21'] (to'g'ri: ['d07'])
+  ✗ q07 'Mashina haydashga ruxsatnoma qanday olinadi?' -> top3: ['d28', 'd01', 'd27'] (to'g'ri: ['d08'])
+  ✗ q08 'Metroda naqd pulsiz qanday to'lasa bo'ladi?' -> top3: ['d01', 'd28', 'd27'] (to'g'ri: ['d10'])
+  ✗ q09 'Samarqandga eng tez qanday borsa bo'ladi?' -> top3: ['d13', 'd11', 'd01'] (to'g'ri: ['d11'])
+  ✗ q11 'Osh qanday pishiriladi?' -> top3: ['d15', 'd28', 'd27'] (to'g'ri: ['d14'])
+  ✗ q12 'Isitmam chiqdi, boshim og'riyapti, bu nima kasallik bo'lishi mumkin?' -> top3: ['d27', 'd20', 'd24'] (to'g'ri: ['d16'])
+  ✗ q13 'Bosimim baland, nima qilishim kerak?' -> top3: ['d23', 'd08', 'd01'] (to'g'ri: ['d17'])
+  ✗ q14 'Universitetga kirish qanday bo'ladi?' -> top3: ['d20', 'd01', 'd28'] (to'g'ri: ['d19'])
+  ✗ q15 'O'qish pulini to'lash uchun qarz olsa bo'ladimi?' -> top3: ['d10', 'd21', 'd20'] (to'g'ri: ['d21'])
+  ✗ q17 'Kartam o'g'irlandi, nima qilay?' -> top3: ['d01', 'd28', 'd27'] (to'g'ri: ['d23'])
+  ✗ q18 'Model o'quv ma'lumotlarini yodlab olmasligi uchun nima qilinadi?' -> top3: ['d09', 'd07', 'd21'] (to'g'ri: ['d26'])
+  ✗ q19 'Matnlarni ma'nosi bo'yicha qidirish qanday ishlaydi?' -> top3: ['d06', 'd19', 'd01'] (to'g'ri: ['d27'])
+  ✗ q20 'Sumalak qaysi bayramda pishiriladi?' -> top3: ['d15', 'd30', 'd03'] (to'g'ri: ['d30'])
+
+> arctic Snowflake/snowflake-arctic-embed-l-v2.0
+  ✗ q04 'Декретда пул тўланадими?' -> top3: ['d18', 'd09', 'd04'] (to'g'ri: ['d04'])
+  ✗ q11 'Osh qanday pishiriladi?' -> top3: ['d15', 'd14', 'd30'] (to'g'ri: ['d14'])
+
+> e5_instruct intfloat/multilingual-e5-large-instruct
+  ✗ q04 'Декретда пул тўланадими?' -> top3: ['d18', 'd04', 'd21'] (to'g'ri: ['d04'])
+  ✗ q11 'Osh qanday pishiriladi?' -> top3: ['d15', 'd14', 'd28'] (to'g'ri: ['d14'])
+  ✗ q14 'Universitetga kirish qanday bo'ladi?' -> top3: ['d20', 'd19', 'd08'] (to'g'ri: ['d19'])
+
+> e5_small_uz sukhrobnurali/uzbek-e5-small
+  XATO: ModuleNotFoundError: No module named 'sentence_transformers.base'
+
+> gemma2 google/embeddinggemma-2
+  XATO: ModuleNotFoundError: No module named 'sentence_transformers.base'
+
+=== Embedding modellar ===
+Model               R@1       R@5      R@10   nDCG@10    MRR@10   vaqt(s)
+-------------------------------------------------------------------------
+arctic            0.900     1.000     1.000     0.957     0.942       2.3
+e5_instruct       0.850     1.000     1.000     0.945     0.925       0.4
+tfidf             0.150     0.400     0.550     0.347     0.283       0.0
+
+Natijalar saqlandi: natija_embedding.json

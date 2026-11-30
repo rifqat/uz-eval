@@ -1,0 +1,37 @@
+Hujjatlar: 1263, savollar: 1263, qurilma: cuda
+
+> arctic Snowflake/snowflake-arctic-embed-l-v2.0
+  dtype: torch.float32
+  => nDCG@10=0.887  R@1=0.813  R@10=0.959  MRR@10=0.864  vaqt=9.2s
+
+=== Embedding modellar ===
+Model          R@1       R@5      R@10   nDCG@10    MRR@10   vaqt(s)
+--------------------------------------------------------------------
+arctic       0.813     0.933     0.959     0.887     0.864       9.2
+
+> reranker mxbai_large mixedbread-ai/mxbai-rerank-large-v2
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+  dtype: torch.float32
+  => nDCG@10=0.825  R@1=0.709  R@10=0.936  MRR@10=0.789  vaqt=1870.3s  batch=20  xotira~16.9GB
+
+> reranker bge_gemma BAAI/bge-reranker-v2-gemma
+[transformers] We found `hidden_act="gelu"` in this Gemma config. This is a legacy value of the official releases but it is meant to target the tanh approximation. Setting `hidden_act="gelu_pytorch_tanh"` instead.
+  dtype: torch.float32
+  => nDCG@10=0.860  R@1=0.773  R@10=0.949  MRR@10=0.831  vaqt=2084.3s  batch=20  xotira~26.0GB
+
+> reranker qwen3_4b Qwen/Qwen3-Reranker-4B
+  dtype: torch.float32
+[W1107 18:34:44.807130022 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1124073472 bytes (free: 405274624, total: 34070134784).
+[W1107 18:36:12.639548123 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1132462080 bytes (free: 757596160, total: 34070134784).
+[W1107 18:39:34.863485277 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1119879168 bytes (free: 294125568, total: 34070134784).
+[W1107 18:39:43.420358039 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1119879168 bytes (free: 877133824, total: 34070134784).
+  XATO: OutOfMemoryError: CUDA out of memory. Tried to allocate 1.04 GiB. GPU 0 has a total capacity of 31.73 GiB of which 836.50 MiB is free. Including non-PyTorch memory, this process has 30.90 GiB memory in use. Of the allocated memory 26.21 GiB is allocated by PyTorch, and 4.33 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+
+=== Rerankerlar (arctic top-20 ustida) ===
+Model                        R@1       R@5      R@10   nDCG@10    MRR@10   vaqt(s)
+----------------------------------------------------------------------------------
+arctic (rerankersiz)       0.813     0.933     0.959     0.887     0.864       0.0
+arctic + bge_gemma         0.773     0.905     0.949     0.860     0.831    2084.3
+arctic + mxbai_large       0.709     0.886     0.936     0.825     0.789    1870.3
+
+Natijalar saqlandi: natija_A/webfaq_uzb_rr_slow.json

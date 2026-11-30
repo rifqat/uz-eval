@@ -1,0 +1,16 @@
+{
+ "n": 12,
+ "agreement": {
+  "with_a": 6,
+  "with_b": 4,
+  "neither": 2,
+  "failed": 0
+ },
+ "usage_total": {
+  "input_tokens": 16891,
+  "output_tokens": 741,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0
+ },
+ "cost_usd": 0.206
+}

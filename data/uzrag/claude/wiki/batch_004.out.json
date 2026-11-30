@@ -1,0 +1,206 @@
+{
+ "model": "claude-opus-5-5",
+ "stage": "draft+critic",
+ "batch_in": "data/uzrag/claude/wiki/batch_004.json",
+ "items": [
+  {
+   "id": "wiki745952_14",
+   "rasmiy": "Tomas Myuller kimning rekordini ortda qoldirib, Germaniyada eng ko'p sovrin yutgan futbolchiga aylangan?",
+   "sozlashuv": "Myullerdan oldin Germaniyada eng kop kubok yutgan futbolchi kim edi?",
+   "sozlashuv_kirill": "Мюллердан олдин Германияда энг кўп кубок ютган футболчи ким эди?",
+   "revised": false
+  },
+  {
+   "id": "wiki745982_0",
+   "rasmiy": "Vyurtemberglik Sharlotta Mixail Pavlovichga turmushga chiqqach, nechta farzand ko'rgan?",
+   "sozlashuv": "Yelena Pavlovna bilan Mixailni nechta bolasi bor edi?",
+   "sozlashuv_kirill": "Елена Павловна билан Михаилни нечта боласи бор эди?",
+   "revised": false
+  },
+  {
+   "id": "wiki745987_4",
+   "rasmiy": "Nima uchun Luvr saroyi ko'p asrlar davomida qurilgan bo'lsa ham, yagona uslubda ko'rinadi?",
+   "sozlashuv": "Luvr har xil davrda qurilgan-ku, nega binolari bir xil korinadi?",
+   "sozlashuv_kirill": "Лувр ҳар хил даврда қурилган-ку, нега бинолари бир хил кўринади?",
+   "revised": false
+  },
+  {
+   "id": "wiki745993_0",
+   "rasmiy": "Ingliz hakami Bobbi Madlining oilasida yana kim futbol hakami bo'lib ishlaydi?",
+   "sozlashuv": "Bobbi Madlini qarindoshlaridan kim hakamlik qiladi?",
+   "sozlashuv_kirill": "Бобби Мадлини қариндошларидан ким ҳакамлик қилади?",
+   "revised": false
+  },
+  {
+   "id": "wiki746293_3",
+   "rasmiy": "Havo necha darajagacha soviganda Papilio troilus kapalagi yaxshi ucha olmay qoladi?",
+   "sozlashuv": "Papilio troilus qancha sovuqda uchmay qoladi?",
+   "sozlashuv_kirill": "Папилио троилус қанча совуқда учмай қолади?",
+   "revised": true,
+   "draft": {
+    "rasmiy": "Papilio troilus kapalagi havo necha darajagacha soviganda faol ucha olmaydi?",
+    "sozlashuv": "Papilio troilus qancha sovuqda uchmay qoladi?",
+    "sozlashuv_kirill": "Папилио троилус қанча совуқда учмай қолади?"
+   },
+   "note": "rasmiy near-verbatim 'faol ucha olma-' from passage; paraphrased"
+  },
+  {
+   "id": "wiki747155_4",
+   "rasmiy": "Rossiya kiberjinoyatlarga qarshi kurash bo'yicha xalqaro hujjat loyihasini BMTga qachon yuborgan?",
+   "sozlashuv": "Rossiya BMTga kiberjinoyat boyicha konvensiya taklifini qachon kiritgandi?",
+   "sozlashuv_kirill": "Россия БМТга кибержиноят бўйича конвенция таклифини қачон киритганди?",
+   "revised": false
+  },
+  {
+   "id": "wiki747225_6",
+   "rasmiy": "Niharika Singh bilan janjaldan keyin Navazuddin Siddiqiy bu voqea haqida nima degan?",
+   "sozlashuv": "Navazuddin Niharika bilan skandaldan keyin nima degandi?",
+   "sozlashuv_kirill": "Навазуддин Ниҳарика билан скандалдан кейин нима деганди?",
+   "revised": false
+  },
+  {
+   "id": "wiki747359_0",
+   "rasmiy": "Pol Makkartnining Wings guruhi nomi qizi Stellaning tug'ilishi bilan qanday bog'liq?",
+   "sozlashuv": "Wings degan nom Stella tugilganda qanaqa voqeadan kelib chiqqan?",
+   "sozlashuv_kirill": "Wings деган ном Стелла туғилганда қанақа воқеадан келиб чиққан?",
+   "revised": false
+  },
+  {
+   "id": "wiki747866_2",
+   "rasmiy": "O'zsanoatqurilishbank aksiyalarining asosiy egalari qaysi vazirlik va tashkilotlar?",
+   "sozlashuv": "Uzpromstroybank kimga qarashli, aksiyalari kimlarda?",
+   "sozlashuv_kirill": "Узпромстройбанк кимга қарашли, акциялари кимларда?",
+   "revised": false
+  },
+  {
+   "id": "wiki749114_3",
+   "rasmiy": "Avrangzeb Roshanara Begimni hokimiyatdan chetlatgach, uni qayerga jo'natgan?",
+   "sozlashuv": "Roshanarani saroydan haydashgandan keyin qayerda yashagan?",
+   "sozlashuv_kirill": "Рошанарани саройдан ҳайдашгандан кейин қаерда яшаган?",
+   "revised": false
+  },
+  {
+   "id": "wiki749549_0",
+   "rasmiy": "Disney World majmuasi nomiga Uolt ismini qo'shishni kim talab qilgan?",
+   "sozlashuv": "Disney Worldga Uolt degan sozni kim qoshtirgan?",
+   "sozlashuv_kirill": "Дисней Уорлдга Уолт деган сўзни ким қўштирган?",
+   "revised": true,
+   "draft": {
+    "rasmiy": "Disney World majmuasining nomini Walt Disney World deb o'zgartirishni kim talab qilgan?",
+    "sozlashuv": "Disney Worldga Uolt degan sozni kim qoshtirgan?",
+    "sozlashuv_kirill": "Дисней Уорлдга Уолт деган сўзни ким қўштирган?"
+   },
+   "note": "rasmiy mirrored passage sentence ('nomini ... o'zgartirishni talab qilgan'); paraphrased"
+  },
+  {
+   "id": "wiki750361_0",
+   "rasmiy": "Amerikalik aktrisa Enn Archer teatr sahnasida ilk bor qaysi spektaklda va qanday rolda chiqqan?",
+   "sozlashuv": "Enn Archer teatrda birinchi marta qanaqa rol oynagan?",
+   "sozlashuv_kirill": "Энн Арчер театрда биринчи марта қанақа рол ўйнаган?",
+   "revised": false
+  },
+  {
+   "id": "wiki750416_1",
+   "rasmiy": "Eronlik futbolchi Sardor Azmun futboldan tashqari yana qaysi sport turi bilan shug'ullangan?",
+   "sozlashuv": "Azmun yoshligida futboldan boshqa nima oynagan?",
+   "sozlashuv_kirill": "Азмун ёшлигида футболдан бошқа нима ўйнаган?",
+   "revised": false
+  },
+  {
+   "id": "wiki750730_0",
+   "rasmiy": "Fyodor Kudryashovning iqtidorini Moskva «Spartak»i uchun birinchi bo'lib kim payqagan?",
+   "sozlashuv": "Kudryashovni Spartakka qaysi skaut topgan?",
+   "sozlashuv_kirill": "Кудряшовни Спартакка қайси скаут топган?",
+   "revised": false
+  },
+  {
+   "id": "wiki750808_6",
+   "rasmiy": "«A Cure for Wellness» filmi Rotten Tomatoes saytida qancha reyting olgan?",
+   "sozlashuv": "A Cure for Wellness kinosiga Rotten Tomatoesda nechchi foiz qoyishgan?",
+   "sozlashuv_kirill": "Э Кьюр фор Уэллнесс киносига Роттен Томатосда неччи фоиз қўйишган?",
+   "revised": true,
+   "draft": {
+    "rasmiy": "«A Cure for Wellness» filmi Rotten Tomatoes saytida qancha reyting olgan?",
+    "sozlashuv": "A Cure for Wellness kinosiga Rotten Tomatoesda nechchi foiz qoyishgan?",
+    "sozlashuv_kirill": "A Cure for Wellness киносига Rotten Tomatoesда неччи фоиз қўйишган?"
+   },
+   "note": "kirill was under 70% Cyrillic letters (Latin titles); titles written in Cyrillic"
+  },
+  {
+   "id": "wiki751298_0",
+   "rasmiy": "Chantelle Anderson oilasi bilan Vankuverga ko'chgach, qaysi maktabda o'qigan?",
+   "sozlashuv": "Chantelle Anderson Vashingtonda qaysi shkolaga borgan?",
+   "sozlashuv_kirill": "Шантель Андерсон Вашингтонда қайси школага борган?",
+   "revised": false
+  },
+  {
+   "id": "wiki751486_2",
+   "rasmiy": "Anil Kapurning nechta farzandi bor va ular qanday kasb bilan shug'ullanadi?",
+   "sozlashuv": "Anil Kapurni nechta bolasi bor, nima ish qilishadi?",
+   "sozlashuv_kirill": "Анил Капурни нечта боласи бор, нима иш қилишади?",
+   "revised": false
+  },
+  {
+   "id": "wiki751888_1",
+   "rasmiy": "Karlos Alkaras 18 yoshga to'lgan kunida kim bilan o'ynab, qanday hisobda yutqazgan?",
+   "sozlashuv": "Alkaras tugilgan kuni kim bilan oynagan, hisob nechchi bolgan?",
+   "sozlashuv_kirill": "Алкарас туғилган куни ким билан ўйнаган, ҳисоб неччи бўлган?",
+   "revised": false
+  },
+  {
+   "id": "wiki752065_5",
+   "rasmiy": "Skyworth kompaniyasi tarkibiga yana qanday filial va sho'ba firmalar kiradi?",
+   "sozlashuv": "Skyworthga qarashli dochka firmalar qaysilar?",
+   "sozlashuv_kirill": "Скайвортга қарашли дочка фирмалар қайсилар?",
+   "revised": false
+  },
+  {
+   "id": "wiki753096_1",
+   "rasmiy": "Mishel Edvards o'rta maktabda basketbol o'ynab, Massachusets tarixida qanday natijaga erishgan?",
+   "sozlashuv": "Mishel Edvards maktabda basketbolda qanaqa rekord qoygan?",
+   "sozlashuv_kirill": "Мишел Эдвардс мактабда баскетболда қанақа рекорд қўйган?",
+   "revised": false
+  },
+  {
+   "id": "wiki754131_4",
+   "rasmiy": "Kiyev malikasi Olga o'ziga kelgan drevlyan sovchilarini qanday jazolagan?",
+   "sozlashuv": "Olga malika drevlyan sovchilarni qanaqa qilib oldirgan?",
+   "sozlashuv_kirill": "Ольга малика древлян совчиларни қанақа қилиб ўлдирган?",
+   "revised": false
+  },
+  {
+   "id": "wiki754187_2",
+   "rasmiy": "Murod V ning qizi Xadicha Sulton birinchi marta kimga turmushga chiqqan?",
+   "sozlashuv": "Xadicha Sultonni birinchi eri kim bolgan?",
+   "sozlashuv_kirill": "Хадича Султонни биринчи эри ким бўлган?",
+   "revised": false
+  },
+  {
+   "id": "wiki754241_2",
+   "rasmiy": "Yozuvchi Abdulrazzoq Gurnah nafaqaga chiqishidan oldin qaysi universitetda adabiyotdan dars bergan?",
+   "sozlashuv": "Gurnah pensiyagacha qaysi universitetda ishlagan?",
+   "sozlashuv_kirill": "Гурнаҳ пенсиягача қайси университетда ишлаган?",
+   "revised": false
+  },
+  {
+   "id": "wiki754420_0",
+   "rasmiy": "Aktrisa Sonali Kulkarni hind tilidagi kinoda ilk marta qaysi filmda suratga tushgan?",
+   "sozlashuv": "Sonali Kulkarni Bollivudga qaysi kino bilan kirib kelgan?",
+   "sozlashuv_kirill": "Сонали Кулкарни Болливудга қайси кино билан кириб келган?",
+   "revised": false
+  },
+  {
+   "id": "wiki755253_2",
+   "rasmiy": "Nima uchun Edgar Po «The Tell-Tale Heart» hikoyasining keyingi nashrida Longfello misralarini qoldirmagan?",
+   "sozlashuv": "Po Tell-Tale Heart ichidagi Longfello misralarini nega ochirib yuborgan?",
+   "sozlashuv_kirill": "По Tell-Tale Heart ичидаги Лонгфелло мисраларини нега ўчириб юборган?",
+   "revised": true,
+   "draft": {
+    "rasmiy": "Nima uchun Edgar Po «The Tell-Tale Heart» hikoyasini qayta nashr etishda Longfello she'rini olib tashlagan?",
+    "sozlashuv": "Po Tell-Tale Heart ichidagi Longfello misralarini nega ochirib yuborgan?",
+    "sozlashuv_kirill": "По Tell-Tale Heart ичидаги Лонгфелло мисраларини нега ўчириб юборган?"
+   },
+   "note": "rasmiy copied 'qayta nashr et-' and 'she'rini olib tashla-' from passage; paraphrased"
+  }
+ ]
+}

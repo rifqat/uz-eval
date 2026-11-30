@@ -1,0 +1,60 @@
+{
+ "config": {
+  "qlang": "uzn_Latn",
+  "id_lang": "uzn_Latn",
+  "mode": "retrieval",
+  "model": "gemma4:26b",
+  "prompt": "v1",
+  "dataset": "belebele_uzn.json",
+  "results": "belebele_uzn_emb.json",
+  "entry": "embedders/me5_large",
+  "k": 3,
+  "num_ctx": 8192,
+  "num_predict": 16,
+  "backend": "ollama",
+  "reasoning": null
+ },
+ "n": 900,
+ "correct": 705,
+ "accuracy": 0.7833333333333333,
+ "ci95": [
+  0.7555555555555555,
+  0.81
+ ],
+ "ci_method": "persentil bootstrap, 10000 qayta tanlash, seed 0",
+ "unparseable": 71,
+ "non_strict": 75,
+ "pred_counts": {
+  "1": 203,
+  "2": 219,
+  "3": 212,
+  "4": 195,
+  "None": 71
+ },
+ "mean_sec_per_q": 2.8997722222222224,
+ "mean_sec_per_q_note": "mean_sec_per_q - so'rov yuborilgandan javobgacha o'rtacha vaqt; --workers > 1 da server navbatida kutish ham kiradi, shuning uchun bitta savol kechikishi EMAS. mean_server_sec_per_q - Ollama'ning o'zi o'lchagan hisoblash vaqti (prompt_eval + eval); throughput_sec_per_q - shu ishga tushirishdagi devor vaqti / shu ishga tushirishda javob olingan savollar soni.",
+ "mean_server_sec_per_q": 0.5722244444444444,
+ "mean_prompt_tokens": 798.22,
+ "total_cost_usd": null,
+ "n_target": 900,
+ "missing": 0,
+ "wall_seconds_this_run": 653.8,
+ "n_done_this_run": 900,
+ "throughput_sec_per_q": 0.726396713786655,
+ "finish_reason_counts": {
+  "length": 75,
+  "stop": 825
+ },
+ "gold_in_context_rate": 0.8744444444444445,
+ "acc_gold_in_context": {
+  "n": 787,
+  "accuracy": 0.8716645489199492
+ },
+ "acc_gold_not_in_context": {
+  "n": 113,
+  "accuracy": 0.168141592920354
+ },
+ "errors_this_run": 0,
+ "stale_requeried_this_run": 0,
+ "workers": 4
+}

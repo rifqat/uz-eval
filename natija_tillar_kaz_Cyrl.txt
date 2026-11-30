@@ -1,0 +1,19 @@
+Hujjatlar: 488, savollar: 900, qurilma: mps
+
+> arctic Snowflake/snowflake-arctic-embed-l-v2.0
+  dtype: torch.float32
+
+=== Embedding modellar ===
+Model          R@1       R@5      R@10   nDCG@10    MRR@10   vaqt(s)
+--------------------------------------------------------------------
+arctic       0.828     0.932     0.949     0.892     0.873       5.8
+
+> reranker bge BAAI/bge-reranker-v2-m3
+
+=== Rerankerlar (arctic top-20 ustida) ===
+Model                        R@1       R@5      R@10   nDCG@10    MRR@10   vaqt(s)
+----------------------------------------------------------------------------------
+arctic + bge               0.907     0.957     0.960     0.936     0.928     248.6
+arctic (rerankersiz)       0.828     0.932     0.949     0.892     0.873       0.0
+
+Natijalar saqlandi: natija_tillar_kaz_Cyrl.json

@@ -1,0 +1,43 @@
+{
+  "embedders": {
+    "arctic": {
+      "hf": "Snowflake/snowflake-arctic-embed-l-v2.0",
+      "metrics": {
+        "R@1": 0.9,
+        "R@5": 1.0,
+        "R@10": 1.0,
+        "nDCG@10": 0.9565464876785729,
+        "MRR@10": 0.9416666666666667
+      },
+      "seconds": 0.26517295837402344
+    }
+  },
+  "rerankers": {
+    "bge": {
+      "hf": "BAAI/bge-reranker-v2-m3",
+      "base": "arctic",
+      "top_k": 20,
+      "metrics": {
+        "R@1": 0.95,
+        "R@5": 1.0,
+        "R@10": 1.0,
+        "nDCG@10": 0.9815464876785729,
+        "MRR@10": 0.975
+      },
+      "seconds": 1.6150529384613037
+    },
+    "qwen3_0.6b": {
+      "hf": "Qwen/Qwen3-Reranker-0.6B",
+      "base": "arctic",
+      "top_k": 20,
+      "metrics": {
+        "R@1": 0.9,
+        "R@5": 1.0,
+        "R@10": 1.0,
+        "nDCG@10": 0.9565464876785729,
+        "MRR@10": 0.9416666666666667
+      },
+      "seconds": 10.581835746765137
+    }
+  }
+}

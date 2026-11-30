@@ -1,0 +1,23 @@
+=== muhit: dgx-DGX-Station | 2026-11-07 20:43:14 | GPU=1 | HF_HOME=/raid/Projects/embedding_reranker_rag/hf_cache | OLLAMA_URL=http://127.0.0.1:11435
+1, Tesla V100-DGXS-32GB, 580.173.02, 32768 MiB, 10 MiB
+torch 2.14.1+cu126 | cuda 12.6 | transformers 5.22.1 | sentence-transformers 6.2.0
+=== 20:43:22 UzRAG pool: uzrag_v1_lat, bm25_stem bge_m3 e5_instruct arctic, k=5
+> bm25_stem
+  manba top-10 da: 0.754
+> bge_m3
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/BAAI/bge-m3: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'BAAI/bge-m3'.
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 15834.59it/s]
+  dtype: torch.float32
+  manba top-10 da: 0.877
+> e5_instruct
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/intfloat/multilingual-e5-large-instruct: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'intfloat/multilingual-e5-large-instruct'.
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights:  67%|██████▋   | 261/391 [00:00<00:00, 2594.71it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 2882.41it/s]
+  dtype: torch.float32
+  manba top-10 da: 0.873
+> arctic
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/Snowflake/snowflake-arctic-embed-l-v2.0: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'Snowflake/snowflake-arctic-embed-l-v2.0'.
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights:  96%|█████████▌| 374/391 [00:00<00:00, 3735.82it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 3728.04it/s]
+  dtype: torch.float32
+  manba top-10 da: 0.886
+-> data/uzrag/pool.jsonl: 13408 juftlik (11.2 / savol)
+=== 20:50:21 TAYYOR (exit 0)

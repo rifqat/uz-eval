@@ -1,0 +1,218 @@
+{
+ "model": "claude-opus-5-5",
+ "stage": "draft+critic",
+ "batch_in": "data/uzrag/claude/wiki/batch_002.json",
+ "items": [
+  {
+   "id": "wiki682549_1",
+   "rasmiy": "Dumbo multfilmida fil bolaning onasini nima sababdan qafasga solib qo'yishgan?",
+   "sozlashuv": "Dumboning oyisini nega qamab qoyishdi multikda?",
+   "sozlashuv_kirill": "Думбонинг ойисини нега қамаб қўйишди мультикда?",
+   "revised": true,
+   "draft": {
+    "rasmiy": "Dumbo multfilmida fil bolaning onasini nima sababdan qafasga qamab qo'yishgan?",
+    "sozlashuv": "Dumboning oyisini nega qamab qoyishdi multikda?",
+    "sozlashuv_kirill": "Думбонинг ойисини нега қамаб қўйишди мультикда?"
+   },
+   "note": "rasmiy repeated the passage span 'qafasga qamab qo'y-'; paraphrased"
+  },
+  {
+   "id": "wiki693280_1",
+   "rasmiy": "Avliyo Pyotrning tug'ilgandagi asl ismi qanday bo'lgan?",
+   "sozlashuv": "Pyotr apostolning oldingi ismi nima edi?",
+   "sozlashuv_kirill": "Пётр апостолнинг олдинги исми нима эди?",
+   "revised": false
+  },
+  {
+   "id": "wiki693662_1",
+   "rasmiy": "Braziliyada birinchi avtomobil qaysi yili va qaysi markada ishlab chiqarilgan?",
+   "sozlashuv": "Braziliyada eng birinchi mashinani qachon chiqarishgan, qaysi marka edi?",
+   "sozlashuv_kirill": "Бразилияда энг биринчи машинани қачон чиқаришган, қайси марка эди?",
+   "revised": false
+  },
+  {
+   "id": "wiki693824_2",
+   "rasmiy": "SEAT kompaniyasi FIAT ko'magisiz o'zi yaratgan ilk avtomobil modeli qaysi?",
+   "sozlashuv": "SEAT fiatsiz ozi chiqargan birinchi mashinasi qaysi model?",
+   "sozlashuv_kirill": "SEAT фиатсиз ўзи чиқарган биринчи машинаси қайси модель?",
+   "revised": false
+  },
+  {
+   "id": "wiki699029_1",
+   "rasmiy": "Minsk traktor zavodi millioninchi traktorini tayyorlashga qachon kirishgan?",
+   "sozlashuv": "MTZ qachon millionta traktorga yetgan ekan?",
+   "sozlashuv_kirill": "МТЗ қачон миллионта тракторга етган экан?",
+   "revised": true,
+   "draft": {
+    "rasmiy": "Minsk traktor zavodida millioninchi traktorni yig'ish qachon boshlangan?",
+    "sozlashuv": "MTZ bir millionta traktor chiqarishga qachon yetib kelgan?",
+    "sozlashuv_kirill": "МТЗ бир миллионта трактор чиқаришга қачон етиб келган?"
+   },
+   "note": "rasmiy copied 'millioninchi traktorni yig'ish boshlandi'; sozlashuv 'chiqarishga yetib kelgan' unnatural"
+  },
+  {
+   "id": "wiki699644_1",
+   "rasmiy": "Temuriylar davridagi madaniy uyg'onish keyinchalik qaysi davlatlarga katta ta'sir ko'rsatgan?",
+   "sozlashuv": "Temuriylar renessansining tasiri qaysi imperiyalarda sezilgan?",
+   "sozlashuv_kirill": "Темурийлар ренессансининг таъсири қайси империяларда сезилган?",
+   "revised": false
+  },
+  {
+   "id": "wiki700377_0",
+   "rasmiy": "Ozarbayjon arxitektura va qurilish universiteti qaysi yili institutdan universitetga aylantirilgan?",
+   "sozlashuv": "Ozarbayjon qurilish institutini qachon universitet qilishgan?",
+   "sozlashuv_kirill": "Озарбайжон қурилиш институтини қачон университет қилишган?",
+   "revised": false
+  },
+  {
+   "id": "wiki700404_2",
+   "rasmiy": "Shoh masjidi binosida nima uchun zinapoya, to'siq va kimgadir atalgan maxsus o'rinlar yo'q?",
+   "sozlashuv": "Shoh masjidida nega zinalar, ajratilgan joylar umuman yoq?",
+   "sozlashuv_kirill": "Шоҳ масжидида нега зиналар, ажратилган жойлар умуман йўқ?",
+   "revised": true,
+   "draft": {
+    "rasmiy": "Shoh masjidi binosida nima uchun zinapoya, to'siq va alohida imtiyozli joylar yo'q?",
+    "sozlashuv": "Shoh masjidida nega zinalar, ajratilgan joylar umuman yoq?",
+    "sozlashuv_kirill": "Шоҳ масжидида нега зиналар, ажратилган жойлар умуман йўқ?"
+   },
+   "note": "rasmiy copied passage span 'imtiyozli joy yo'q'; paraphrased"
+  },
+  {
+   "id": "wiki701955_6",
+   "rasmiy": "Harorat ko'tarilganda va bosim oshganda suyuqlikning qovushoqligi qanday o'zgaradi?",
+   "sozlashuv": "Suyuqlik qizisa qovushoqligi nima boladi, bosim oshsa-chi?",
+   "sozlashuv_kirill": "Суюқлик қизиса қовушоқлиги нима бўлади, босим ошса-чи?",
+   "revised": false
+  },
+  {
+   "id": "wiki711838_0",
+   "rasmiy": "Asia-Invest Bank xalqaro SWIFT to'lov tizimiga qachon a'zo bo'lgan?",
+   "sozlashuv": "Asia-Invest bank SWIFTga qachon qoshilgan?",
+   "sozlashuv_kirill": "Азия-Инвест банк SWIFTга қачон қўшилган?",
+   "revised": true,
+   "draft": {
+    "rasmiy": "Asia-Invest Bank xalqaro SWIFT hisob-kitob tizimiga qachon ulangan?",
+    "sozlashuv": "Asia-Invest bank SWIFTga qachon qoshilgan?",
+    "sozlashuv_kirill": "Азия-Инвест банк SWIFTга қачон қўшилган?"
+   },
+   "note": "rasmiy closely copied 'xalqaro hisob-kitob tizimiga ulandi'; paraphrased"
+  },
+  {
+   "id": "wiki713759_1",
+   "rasmiy": "Qoraunaslar keyinchalik qaysi xalqlar tarkibiga singib ketgan?",
+   "sozlashuv": "Qoraunaslarning avlodlari hozir qaysi xalqlar orasida?",
+   "sozlashuv_kirill": "Қораунасларнинг авлодлари ҳозир қайси халқлар орасида?",
+   "revised": false
+  },
+  {
+   "id": "wiki720585_2",
+   "rasmiy": "BMD-4M desant jangovar mashinasi qanday asosiy qurollar bilan jihozlangan?",
+   "sozlashuv": "BMD-4da qanaqa pushka va pulemyotlar bor?",
+   "sozlashuv_kirill": "БМД-4да қанақа пушка ва пулемётлар бор?",
+   "revised": false
+  },
+  {
+   "id": "wiki723891_0",
+   "rasmiy": "Baytugan daryosining uzunligi necha kilometrni tashkil etadi?",
+   "sozlashuv": "Baytugan degan daryo necha km?",
+   "sozlashuv_kirill": "Байтуган деган дарё неча км?",
+   "revised": false
+  },
+  {
+   "id": "wiki724047_2",
+   "rasmiy": "Datch bebi quymog'i dastlab qaysi shahar va restoranda paydo bo'lgan?",
+   "sozlashuv": "Datch bebi blinini birinchi qayerda pishirishgan?",
+   "sozlashuv_kirill": "Датч беби блинини биринчи қаерда пиширишган?",
+   "revised": false
+  },
+  {
+   "id": "wiki724171_0",
+   "rasmiy": "PewDiePie kanali YouTube'da birinchi marta eng ko'p obunachili kanalga qachon aylangan?",
+   "sozlashuv": "Pyudipay qachon YouTubeda obunachi boyicha birinchi bolgan?",
+   "sozlashuv_kirill": "Пьюдипай қачон Ютубда обуначи бўйича биринчи бўлган?",
+   "revised": false
+  },
+  {
+   "id": "wiki725827_3",
+   "rasmiy": "AQSh armiyasi Afg'onistonda harbiy mashinalar qayerda yurganini qanday mitti qurilmalar orqali kuzatgan?",
+   "sozlashuv": "Amerikaliklar Afgonda texnikani kuzatishga qanaqa mikrodatchik ishlatgan?",
+   "sozlashuv_kirill": "Америкаликлар Афғонда техникани кузатишга қанақа микродатчик ишлатган?",
+   "revised": true,
+   "draft": {
+    "rasmiy": "AQSh armiyasi Afg'onistonda harbiy texnika harakatini kuzatish uchun qanday mayda qurilmalardan foydalangan?",
+    "sozlashuv": "Amerikaliklar Afgonda texnikani kuzatishga qanaqa mikrodatchik ishlatgan?",
+    "sozlashuv_kirill": "Америкаликлар Афғонда техникани кузатишга қанақа микродатчик ишлатган?"
+   },
+   "note": "rasmiy copied 'harbiy texnika harakatini kuzatish uchun ... foydalangan' verbatim; paraphrased"
+  },
+  {
+   "id": "wiki727642_0",
+   "rasmiy": "Tentak Ivan qaysi xalqlar ertaklarining qahramoni hisoblanadi?",
+   "sozlashuv": "Ivan durak qaysi millat ertagidan?",
+   "sozlashuv_kirill": "Иван дурак қайси миллат эртагидан?",
+   "revised": false
+  },
+  {
+   "id": "wiki727652_2",
+   "rasmiy": "Yorkand xoni Muhammad Amin qachon va kimlar tomonidan o'ldirilgan?",
+   "sozlashuv": "Muhammad Amin xonni kim oldirgan, qaysi yili?",
+   "sozlashuv_kirill": "Муҳаммад Амин хонни ким ўлдирган, қайси йили?",
+   "revised": false
+  },
+  {
+   "id": "wiki728173_0",
+   "rasmiy": "Yukagirlarning Shoromba qabilasi qanday sabablarga ko'ra yo'q bo'lib ketgan?",
+   "sozlashuv": "Shoromba qabilasi nimadan qirilib ketgan?",
+   "sozlashuv_kirill": "Шоромба қабиласи нимадан қирилиб кетган?",
+   "revised": false
+  },
+  {
+   "id": "wiki728790_0",
+   "rasmiy": "Sud tilshunosligida shaxsning o'ziga xos nutq uslubi qanday maqsadda qo'llaniladi?",
+   "sozlashuv": "Kriminalistlar odamning gapirish uslubiga qarab nimani aniqlay oladi?",
+   "sozlashuv_kirill": "Криминалистлар одамнинг гапириш услубига қараб нимани аниқлай олади?",
+   "revised": false
+  },
+  {
+   "id": "wiki729691_0",
+   "rasmiy": "Hozirgi kunda bir hujayrali sodda hayvonlarning qancha turi aniqlangan?",
+   "sozlashuv": "Sodda hayvonlarning necha xil turi bor ekan?",
+   "sozlashuv_kirill": "Содда ҳайвонларнинг неча хил тури бор экан?",
+   "revised": false
+  },
+  {
+   "id": "wiki729914_1",
+   "rasmiy": "Abu-Dabi investitsiya agentligining Citigroup bankiga kiritgan sarmoyasi qanday natija bergan?",
+   "sozlashuv": "ADIA Citigroupga tikkan pulidan qancha yoqotgan?",
+   "sozlashuv_kirill": "ADIA Ситигрупга тиккан пулидан қанча йўқотган?",
+   "revised": false
+  },
+  {
+   "id": "wiki730744_1",
+   "rasmiy": "Nima uchun Charmander pokemonining nomi odamlar orasida norozilik keltirib chiqargan?",
+   "sozlashuv": "Charmander degan ismda qanaqa yomon mano bor ekan?",
+   "sozlashuv_kirill": "Чармандер деган исмда қанақа ёмон маъно бор экан?",
+   "revised": true,
+   "draft": {
+    "rasmiy": "Nima uchun Charmander pokemonining nomi odamlar orasida norozilik keltirib chiqargan?",
+    "sozlashuv": "Charmander degan ismda nima yomon manosi bor ekan?",
+    "sozlashuv_kirill": "Чармандер деган исмда нима ёмон маъноси бор экан?"
+   },
+   "note": "sozlashuv grammar: 'ismda ... ma'nosi bor' mismatched possessive; fixed in both scripts"
+  },
+  {
+   "id": "wiki730767_3",
+   "rasmiy": "Hello Moto iborasi qaysi telefon brendi bilan bog'liq?",
+   "sozlashuv": "Hello Moto degani qaysi telefonniki edi?",
+   "sozlashuv_kirill": "Хелло Мото дегани қайси телефонники эди?",
+   "revised": false
+  },
+  {
+   "id": "wiki732138_2",
+   "rasmiy": "Virtual davlatlar tashkil topganda odatda birinchi bo'lib qanday hujjat qabul qilinadi?",
+   "sozlashuv": "Virtual davlat ochishda eng avval qanaqa hujjat yoziladi?",
+   "sozlashuv_kirill": "Виртуал давлат очишда энг аввал қанақа ҳужжат ёзилади?",
+   "revised": false
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "mode": "guruh",
+ "model": "claude-sonnet-5-5",
+ "n_questions": 20,
+ "n_requests": 20,
+ "status": {
+  "ok": 20
+ },
+ "sinov_cost_usd": 0.544,
+ "mean_output_tokens_per_request": 76.2,
+ "max_output_tokens": 99,
+ "scores": {
+  "0": 199,
+  "1": 24,
+  "2": 21
+ },
+ "est_full_batch_cost_usd": 13.62
+}

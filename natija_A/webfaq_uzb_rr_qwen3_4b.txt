@@ -1,0 +1,22 @@
+Hujjatlar: 1263, savollar: 1263, qurilma: cuda
+
+> arctic Snowflake/snowflake-arctic-embed-l-v2.0
+  dtype: torch.float32
+  => nDCG@10=0.887  R@1=0.813  R@10=0.959  MRR@10=0.864  vaqt=9.1s
+
+=== Embedding modellar ===
+Model          R@1       R@5      R@10   nDCG@10    MRR@10   vaqt(s)
+--------------------------------------------------------------------
+arctic       0.813     0.933     0.959     0.887     0.864       9.1
+
+> reranker qwen3_4b Qwen/Qwen3-Reranker-4B
+  dtype: torch.float32
+  => nDCG@10=0.901  R@1=0.821  R@10=0.975  MRR@10=0.877  vaqt=4813.5s  batch=20  xotira~28.3GB
+
+=== Rerankerlar (arctic top-20 ustida) ===
+Model                        R@1       R@5      R@10   nDCG@10    MRR@10   vaqt(s)
+----------------------------------------------------------------------------------
+arctic + qwen3_4b          0.821     0.951     0.975     0.901     0.877    4813.5
+arctic (rerankersiz)       0.813     0.933     0.959     0.887     0.864       0.0
+
+Natijalar saqlandi: natija_A/webfaq_uzb_rr_qwen3_4b.json

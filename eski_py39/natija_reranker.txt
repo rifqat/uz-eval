@@ -1,0 +1,30 @@
+/Users/roma/loyihalar/uz-eval/.venv/lib/python3.9/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+/Users/roma/loyihalar/uz-eval/compare_uz_retrieval.py:181: RuntimeWarning: divide by zero encountered in matmul
+  scores = q @ d.T
+/Users/roma/loyihalar/uz-eval/compare_uz_retrieval.py:181: RuntimeWarning: overflow encountered in matmul
+  scores = q @ d.T
+/Users/roma/loyihalar/uz-eval/compare_uz_retrieval.py:181: RuntimeWarning: invalid value encountered in matmul
+  scores = q @ d.T
+`torch_dtype` is deprecated! Use `dtype` instead!
+Hujjatlar: 30, savollar: 20, qurilma: mps
+
+> arctic Snowflake/snowflake-arctic-embed-l-v2.0
+
+=== Embedding modellar ===
+Model          R@1       R@5      R@10   nDCG@10    MRR@10   vaqt(s)
+--------------------------------------------------------------------
+arctic       0.900     1.000     1.000     0.957     0.942       0.3
+
+> reranker bge BAAI/bge-reranker-v2-m3
+
+> reranker qwen3_0.6b Qwen/Qwen3-Reranker-0.6B
+
+=== Rerankerlar (arctic top-20 ustida) ===
+Model                        R@1       R@5      R@10   nDCG@10    MRR@10   vaqt(s)
+----------------------------------------------------------------------------------
+arctic + bge               0.950     1.000     1.000     0.982     0.975       1.6
+arctic (rerankersiz)       0.900     1.000     1.000     0.957     0.942       0.0
+arctic + qwen3_0.6b        0.900     1.000     1.000     0.957     0.942      10.6
+
+Natijalar saqlandi: natija_reranker.json

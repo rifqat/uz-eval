@@ -1,0 +1,22 @@
+Hujjatlar: 488, savollar: 900, qurilma: cuda
+
+> arctic Snowflake/snowflake-arctic-embed-l-v2.0
+  dtype: torch.float32
+  => nDCG@10=0.825  R@1=0.746  R@10=0.901  MRR@10=0.800  vaqt=8.6s
+
+=== Embedding modellar ===
+Model          R@1       R@5      R@10   nDCG@10    MRR@10   vaqt(s)
+--------------------------------------------------------------------
+arctic       0.746     0.869     0.901     0.825     0.800       8.6
+
+> reranker bge BAAI/bge-reranker-v2-m3
+  dtype: torch.float32
+  => nDCG@10=0.906  R@1=0.874  R@10=0.932  MRR@10=0.898  vaqt=398.1s  batch=20  xotira~3.6GB
+
+=== Rerankerlar (arctic top-20 ustida) ===
+Model                        R@1       R@5      R@10   nDCG@10    MRR@10   vaqt(s)
+----------------------------------------------------------------------------------
+arctic + bge               0.874     0.927     0.932     0.906     0.898     398.1
+arctic (rerankersiz)       0.746     0.869     0.901     0.825     0.800       0.0
+
+Natijalar saqlandi: natija_A/belebele_uzn_cyr_rr_bge.json

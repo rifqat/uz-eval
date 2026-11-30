@@ -1,0 +1,218 @@
+{
+ "model": "claude-opus-5-5",
+ "stage": "draft+critic",
+ "batch_in": "data/uzrag/claude/lex/batch_008.json",
+ "items": [
+  {
+   "id": "lex4674902_4677811",
+   "rasmiy": "Soliq qarzi sababli mulkimga qoʻyilgan xatlovni qanday boshqa taʼminot bilan almashtirib olsam boʻladi?",
+   "sozlashuv": "soliqdan qarzim uchun mulkimni arest qilishdi, buni nimaga almashtirsa boladi?",
+   "sozlashuv_kirill": "солиқдан қарзим учун мулкимни арест қилишди, буни нимага алмаштирса бўлади?",
+   "revised": false
+  },
+  {
+   "id": "lex5013007_5013370",
+   "rasmiy": "Farzandim uyda oʻqisa, unga davlat namunasidagi taʼlim hujjati qanday tartibda beriladi?",
+   "sozlashuv": "bola uyda oqisa attestatni qanaqa qilib olsa boladi?",
+   "sozlashuv_kirill": "бола уйда ўқиса аттестатни қанақа қилиб олса бўлади?",
+   "revised": false
+  },
+  {
+   "id": "lex6257288_6265778",
+   "rasmiy": "Zararli sharoitda ishlaydigan xodimlarga ish beruvchi bepul nimalar berishi shart?",
+   "sozlashuv": "zararli ishda ishlasam ishxona tekinga nimalar berishi kerak?",
+   "sozlashuv_kirill": "зарарли ишда ишласам ишхона текинга нималар бериши керак?",
+   "revised": false
+  },
+  {
+   "id": "lex6445145_6445434",
+   "rasmiy": "Huquqni muhofaza qiluvchi organlar odamni sud qarorisiz necha soatgacha ushlab turishi mumkin?",
+   "sozlashuv": "militsiya sudsiz odamni qancha vaqt ushlab tura oladi?",
+   "sozlashuv_kirill": "милиция судсиз одамни қанча вақт ушлаб тура олади?",
+   "revised": false
+  },
+  {
+   "id": "lex97664_7400359",
+   "rasmiy": "Ruxsat etilgan tezlikni soatiga 30 kilometrga oshirgan haydovchiga qancha jarima solinadi?",
+   "sozlashuv": "skorostni 30 taga oshirsam shtraf qancha boladi?",
+   "sozlashuv_kirill": "скоростни 30 тага оширсам штраф қанча бўлади?",
+   "revised": false
+  },
+  {
+   "id": "lex104720_159014",
+   "rasmiy": "Sud bolaga oid masalani koʻrayotganda kichik yoshdagi bolaning fikriga qanday munosabatda boʻlishi kerak?",
+   "sozlashuv": "bola hali yosh bolsa sudda uning gapiga qanaqa qarashadi?",
+   "sozlashuv_kirill": "бола ҳали ёш бўлса судда унинг гапига қанақа қарашади?",
+   "revised": true,
+   "draft": {
+    "rasmiy": "Sud bolaga oid masalani koʻrayotganda kichik yoshdagi bolaning fikriga qanday munosabatda boʻlishi kerak?",
+    "sozlashuv": "sudda bolaga oid ish korilganda kichkina bolaning fikriga qanaqa qarashadi?",
+    "sozlashuv_kirill": "судда болага оид иш кўрилганда кичкина боланинг фикрига қанақа қарашади?"
+   },
+   "note": "sozlashuv mirrored rasmiy word by word; rephrased in genuinely spoken style (both scripts)"
+  },
+  {
+   "id": "lex106136_149363",
+   "rasmiy": "Ijaraga olgan kvartiramni egasining roziligi bilan taʼmirlasam, sarflagan pulimni kim qoplaydi?",
+   "sozlashuv": "arendadagi kvartirani xozyainning ruxsati bilan remont qildim, pulini kim qaytaradi?",
+   "sozlashuv_kirill": "арендадаги квартирани хозяиннинг рухсати билан ремонт қилдим, пулини ким қайтаради?",
+   "revised": false
+  },
+  {
+   "id": "lex111189_154090",
+   "rasmiy": "Qanday asoslar boʻlganda shaxsning mulkini uning xohishisiz tortib olishga ruxsat beriladi?",
+   "sozlashuv": "qachon odamni mulkini majburan tortib olishlari mumkin?",
+   "sozlashuv_kirill": "қачон одамни мулкини мажбуран тортиб олишлари мумкин?",
+   "revised": false
+  },
+  {
+   "id": "lex111453_234149",
+   "rasmiy": "Bexosdan boshqa odamga ogʻir tan jarohati yetkazgan shaxsga qanday jazo tayinlanadi?",
+   "sozlashuv": "bilmasdan odamni qattiq jarohatlab qoysang qanaqa jazo beriladi?",
+   "sozlashuv_kirill": "билмасдан одамни қаттиқ жароҳатлаб қўйсанг қанақа жазо берилади?",
+   "revised": false
+  },
+  {
+   "id": "lex152653_153235",
+   "rasmiy": "Bir nechta egasi boʻlgan yer maydonini qismlarga ajratib boʻlmasa, u qanday hisoblanadi?",
+   "sozlashuv": "bir nechta egasi bor uchastkani bolishni iloji bolmasa nima boladi?",
+   "sozlashuv_kirill": "бир нечта эгаси бор участкани бўлишни иложи бўлмаса нима бўлади?",
+   "revised": false
+  },
+  {
+   "id": "lex180552_186440",
+   "rasmiy": "Lizingga olingan uskuna kelishilgan vaqtda topshirilmasa, lizing oluvchi nimani talab qilishi mumkin?",
+   "sozlashuv": "lizingga olgan texnikani vaqtida bermasa nima qilsa boladi?",
+   "sozlashuv_kirill": "лизингга олган техникани вақтида бермаса нима қилса бўлади?",
+   "revised": false
+  },
+  {
+   "id": "lex2876354_2877808",
+   "rasmiy": "Chet elga taʼmirga yuborilgan tovar oʻrniga boshqasi qaytarilsa, bunga qanday shartlarda ruxsat etiladi?",
+   "sozlashuv": "chet elga remontga jonatilgan narsani boshqasiga almashtirib berishsa qachon mumkin?",
+   "sozlashuv_kirill": "чет элга ремонтга жўнатилган нарсани бошқасига алмаштириб беришса қачон мумкин?",
+   "revised": false
+  },
+  {
+   "id": "lex4674902_4679537",
+   "rasmiy": "Soliq tekshiruvida kim tarjimon boʻlib qatnasha oladi va unga qanday talablar qoʻyiladi?",
+   "sozlashuv": "soliq proverkasida kim perevodchik bola oladi?",
+   "sozlashuv_kirill": "солиқ проверкасида ким переводчик бўла олади?",
+   "revised": false
+  },
+  {
+   "id": "lex5013007_5013541",
+   "rasmiy": "Xususiy maktab qaysi kundan boshlab oʻquvchilarga dars bera oladi?",
+   "sozlashuv": "chastniy maktab qachondan dars otishni boshlasa boladi?",
+   "sozlashuv_kirill": "частный мактаб қачондан дарс ўтишни бошласа бўлади?",
+   "revised": true,
+   "draft": {
+    "rasmiy": "Xususiy maktab qaysi paytdan boshlab oʻquvchilarni oʻqitishni boshlashi mumkin?",
+    "sozlashuv": "chastniy maktab qachondan dars otishni boshlasa boladi?",
+    "sozlashuv_kirill": "частный мактаб қачондан дарс ўтишни бошласа бўлади?"
+   },
+   "note": "rasmiy had tautology 'boshlab ... boshlashi'; reworded for correct literary style"
+  },
+  {
+   "id": "lex6257288_6267355",
+   "rasmiy": "Uzoq joyga vaxta asosida ishga borgan xodimlar qayerda turadi va yotoqxona haqini kim toʻlaydi?",
+   "sozlashuv": "vaxtada ishlasam qayerda yashayman, obshejitiyaga kim pul tolaydi?",
+   "sozlashuv_kirill": "вахтада ишласам қаерда яшайман, общежитияга ким пул тўлайди?",
+   "revised": true,
+   "draft": {
+    "rasmiy": "Uzoq joyga smenali ishga borgan xodimlar qayerda turadi va yotoqxona haqini kim toʻlaydi?",
+    "sozlashuv": "vaxtada ishlasam qayerda yashayman, obshejitiyaga kim pul tolaydi?",
+    "sozlashuv_kirill": "вахтада ишласам қаерда яшайман, общежитияга ким пул тўлайди?"
+   },
+   "note": "'smenali ish' means shift work, not rotational (vaxta) work; rasmiy now matches the passage and sozlashuv"
+  },
+  {
+   "id": "lex6445145_6445608",
+   "rasmiy": "Har bir fuqaro atrof-muhit va uning ahvoli haqidagi maʼlumotga nisbatan qanday huquqlarga ega?",
+   "sozlashuv": "ekologiya boyicha oddiy odamning qanaqa huquqlari bor?",
+   "sozlashuv_kirill": "экология бўйича оддий одамнинг қанақа ҳуқуқлари бор?",
+   "revised": false
+  },
+  {
+   "id": "lex97664_1736881",
+   "rasmiy": "Tashkilot ishlayotgan xodimlarning haqiqiy sonini koʻrsatmasa, unga qancha jarima solinadi?",
+   "sozlashuv": "ishchilar sonini kam korsatsa firmaga qancha shtraf bor?",
+   "sozlashuv_kirill": "ишчилар сонини кам кўрсатса фирмага қанча штраф бор?",
+   "revised": false
+  },
+  {
+   "id": "lex104720_159839",
+   "rasmiy": "Ajrashish rasmiylashtirilgandan keyin er va xotinga qanday hujjat beriladi?",
+   "sozlashuv": "razvoddan keyin qolga qanaqa hujjat berishadi?",
+   "sozlashuv_kirill": "разводдан кейин қўлга қанақа ҳужжат беришади?",
+   "revised": false
+  },
+  {
+   "id": "lex106136_148730",
+   "rasmiy": "Davlat uyidagi kvartirani ijaraga olish shartnomasi yozma tuzilmasa, qanday oqibat kelib chiqadi?",
+   "sozlashuv": "davlat uyini ijaraga olganda dogovor yozilmasa nima boladi?",
+   "sozlashuv_kirill": "давлат уйини ижарага олганда договор ёзилмаса нима бўлади?",
+   "revised": false
+  },
+  {
+   "id": "lex111189_153580",
+   "rasmiy": "Qamoqda oʻtirgan odam ishonchnomani notariusga bormasdan qanday rasmiylashtirishi mumkin?",
+   "sozlashuv": "turmadagi odam doverennostni notariusga bormasdan kimga tasdiqlatsa boladi?",
+   "sozlashuv_kirill": "турмадаги одам доверенностни нотариусга бормасдан кимга тасдиқлатса бўлади?",
+   "revised": false
+  },
+  {
+   "id": "lex111453_184598",
+   "rasmiy": "Muddatli harbiy xizmatchini intizomiy batalonga qancha muddatga yuborish mumkin?",
+   "sozlashuv": "armiyada disbatga necha oyga jonatishadi?",
+   "sozlashuv_kirill": "армияда дисбатга неча ойга жўнатишади?",
+   "revised": false
+  },
+  {
+   "id": "lex152653_6065638",
+   "rasmiy": "Uy sotib olinganda uning ostidagi yer uchastkasiga qanday huquq yangi egaga oʻtadi?",
+   "sozlashuv": "uy olsam tagidagi yerga qanaqa huquq menga otadi?",
+   "sozlashuv_kirill": "уй олсам тагидаги ерга қанақа ҳуқуқ менга ўтади?",
+   "revised": true,
+   "draft": {
+    "rasmiy": "Hovli sotib olinganda uning ostidagi yer uchastkasiga qanday huquq yangi egaga oʻtadi?",
+    "sozlashuv": "uy olsam tagidagi yerga qanaqa huquq menga otadi?",
+    "sozlashuv_kirill": "уй олсам тагидаги ерга қанақа ҳуқуқ менга ўтади?"
+   },
+   "note": "'hovli ostidagi yer' is unnatural (hovli is itself the yard); changed to 'uy'"
+  },
+  {
+   "id": "lex180552_183545",
+   "rasmiy": "Yetkazib beruvchi firma davlat bilan shartnoma tuzishga qachon majbur boʻladi?",
+   "sozlashuv": "postavshik davlat zakazi boyicha dogovorni qachon majburan tuzishi kerak?",
+   "sozlashuv_kirill": "поставщик давлат закази бўйича договорни қачон мажбуран тузиши керак?",
+   "revised": true,
+   "draft": {
+    "rasmiy": "Mahsulot yetkazib beruvchi uchun davlat bilan shartnoma tuzish qachon majburiy hisoblanadi?",
+    "sozlashuv": "postavshik davlat zakazi boyicha dogovorni qachon majburan tuzishi kerak?",
+    "sozlashuv_kirill": "поставщик давлат закази бўйича договорни қачон мажбуран тузиши керак?"
+   },
+   "note": "rasmiy copied 'mahsulot yetkazib beruvchi ... uchun majburiy hisoblanadi' from the passage; paraphrased"
+  },
+  {
+   "id": "lex2876354_2881597",
+   "rasmiy": "Chegaradan oʻtganda qaysi yuqori lavozimli shaxslarning yuklari bojxonada tekshirilmaydi?",
+   "sozlashuv": "tamojnyada kimlarning chemodanini tekshirishmaydi?",
+   "sozlashuv_kirill": "таможняда кимларнинг чемоданини текширишмайди?",
+   "revised": true,
+   "draft": {
+    "rasmiy": "Qaysi mansabdor shaxslarning shaxsiy yuklari bojxonada koʻrikdan oʻtkazilmaydi?",
+    "sozlashuv": "tamojnyada kimlarning chemodanini tekshirishmaydi?",
+    "sozlashuv_kirill": "таможняда кимларнинг чемоданини текширишмайди?"
+   },
+   "note": "rasmiy copied 'mansabdor shaxslarning shaxsiy' and 'bojxona koʻrigidan oʻtkazilmaydi' nearly verbatim; paraphrased"
+  },
+  {
+   "id": "lex4674902_5464767",
+   "rasmiy": "Soliq qonunlari Oʻzbekiston imzolagan xalqaro shartnomaga zid kelsa, qaysi qoida amal qiladi?",
+   "sozlashuv": "nalog qonuni bilan xalqaro dogovor togri kelmasa qaysi biri ustun?",
+   "sozlashuv_kirill": "налог қонуни билан халқаро договор тўғри келмаса қайси бири устун?",
+   "revised": false
+  }
+ ]
+}

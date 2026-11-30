@@ -1,0 +1,14 @@
+Hujjatlar: 30, savollar: 20, qurilma: mps
+
+> qwen3_4b Qwen/Qwen3-Embedding-4B
+  dtype: torch.float32
+  ✗ q01 'Yillik dam olish necha kun bo'ladi?' -> top3: ['d18', 'd30', 'd01'] (to'g'ri: ['d01'])
+  ✗ q05 'Daromad haqida hisobotni qachongacha berish kerak?' -> top3: ['d06', 'd05', 'd03'] (to'g'ri: ['d05'])
+  ✗ q11 'Osh qanday pishiriladi?' -> top3: ['d15', 'd14', 'd28'] (to'g'ri: ['d14'])
+
+=== Embedding modellar ===
+Model            R@1       R@5      R@10   nDCG@10    MRR@10   vaqt(s)
+----------------------------------------------------------------------
+qwen3_4b       0.850     1.000     1.000     0.938     0.917       1.5
+
+Natijalar saqlandi: natija_qwen4b.json

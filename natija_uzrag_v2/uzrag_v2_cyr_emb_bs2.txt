@@ -1,0 +1,25 @@
+Hujjatlar: 5885, savollar: 1200, qurilma: cuda
+
+> qwen3_4b Qwen/Qwen3-Embedding-4B
+  dtype: torch.float32 | emb batch: 2
+  => nDCG@10=0.734  R@1=0.482  R@10=0.832  MRR@10=0.749  vaqt=2550.0s
+
+> qwen3_4b_off Qwen/Qwen3-Embedding-4B
+  dtype: torch.float32 | emb batch: 2
+  => nDCG@10=0.740  R@1=0.490  R@10=0.838  MRR@10=0.755  vaqt=2545.9s
+
+> jina_v3 jinaai/jina-embeddings-v3
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+[transformers] The tokenizer you are loading from 'jinaai/jina-embeddings-v3' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.
+[transformers] The tokenizer you are loading from 'jinaai/jina-embeddings-v3' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.
+  dtype: torch.float32 | emb batch: 2
+  => nDCG@10=0.454  R@1=0.274  R@10=0.560  MRR@10=0.453  vaqt=494.9s
+
+=== Embedding modellar ===
+Model                R@1       R@5      R@10   nDCG@10    MRR@10   vaqt(s)
+--------------------------------------------------------------------------
+qwen3_4b_off       0.490     0.772     0.838     0.740     0.755    2545.9
+qwen3_4b           0.482     0.766     0.832     0.734     0.749    2550.0
+jina_v3            0.274     0.507     0.560     0.454     0.453     494.9
+
+Natijalar saqlandi: natija_uzrag_v2/uzrag_v2_cyr_emb_bs2.json

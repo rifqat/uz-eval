@@ -1,0 +1,118 @@
+{
+ "annotator": "A",
+ "model": "claude-opus-5",
+ "mode": "juftlik",
+ "status_requests": {
+  "ok": 11605
+ },
+ "missing_requests": 0,
+ "resubmitted_ids": 0,
+ "pairs": {
+  "n": 11255,
+  "n_scored": 11255,
+  "dist": {
+   "0": 10605,
+   "1": 600,
+   "2": 50
+  },
+  "share_2": 0.00444247001332741,
+  "share_ge1": 0.05775211017325633,
+  "share_0": 0.9422478898267437
+ },
+ "positive_control_source_docs": {
+  "n": 0,
+  "n_scored": 0,
+  "dist": {
+   "0": 0,
+   "1": 0,
+   "2": 0
+  },
+  "share_2": null,
+  "share_ge1": null,
+  "share_0": null,
+  "expected": "2 (kamida 1)"
+ },
+ "negative_control_random_docs": {
+  "n": 200,
+  "n_scored": 200,
+  "dist": {
+   "0": 200,
+   "1": 0,
+   "2": 0
+  },
+  "share_2": 0.0,
+  "share_ge1": 0.0,
+  "share_0": 1.0,
+  "expected": "0"
+ },
+ "retest_previous_round": {
+  "n": 150,
+  "n_scored": 150,
+  "dist": {
+   "0": 50,
+   "1": 43,
+   "2": 57
+  },
+  "share_2": 0.38,
+  "share_ge1": 0.6666666666666666,
+  "share_0": 0.3333333333333333,
+  "vs_own_previous": {
+   "n": 150,
+   "exact": 0.9666666666666667,
+   "within_1": 1.0,
+   "mean_shift": -0.006666666666666667
+  },
+  "vs_final_qrels": {
+   "n": 150,
+   "exact": 0.9266666666666666,
+   "within_1": 1.0,
+   "mean_shift": 0.04666666666666667
+  },
+  "by_final_grade": {
+   "0": {
+    "n": 50,
+    "n_scored": 50,
+    "dist": {
+     "0": 48,
+     "1": 2,
+     "2": 0
+    },
+    "share_2": 0.0,
+    "share_ge1": 0.04,
+    "share_0": 0.96
+   },
+   "1": {
+    "n": 50,
+    "n_scored": 50,
+    "dist": {
+     "0": 2,
+     "1": 41,
+     "2": 7
+    },
+    "share_2": 0.14,
+    "share_ge1": 0.96,
+    "share_0": 0.04
+   },
+   "2": {
+    "n": 50,
+    "n_scored": 50,
+    "dist": {
+     "0": 0,
+     "1": 0,
+     "2": 50
+    },
+    "share_2": 1.0,
+    "share_ge1": 1.0,
+    "share_0": 0.0
+   }
+  }
+ },
+ "usage_total": {
+  "input_tokens": 17396809,
+  "output_tokens": 153536,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0
+ },
+ "cost_usd_batch": 45.41,
+ "prices_date": "2026-10-06"
+}

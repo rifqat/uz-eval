@@ -1,0 +1,25 @@
+# Maxfiy
+.env
+*.env.local
+
+# Muhit va keshlar
+.venv/
+__pycache__/
+*.pyc
+hf_cache/
+ollama_models/
+
+# Arxivlar (ko'chirish uchun)
+*.tar.gz
+*.tar.gz.sha256
+
+# Qayta yaratiladigan katta fayllar
+izoh_llm/**/requests.jsonl
+izoh_llm/_eski_*/
+data/raw_lex/
+data/raw_belebele/
+loglar/ollama_pull.log
+
+# Ishlatilmaydigan / eskirgan natijalar
+natija_rag_cpu/
+natija_uzrag/

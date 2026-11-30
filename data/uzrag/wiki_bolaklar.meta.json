@@ -1,0 +1,18 @@
+{
+ "source": "wikimedia/wikipedia 20231101.uz",
+ "parquet": "uzwiki_20231101.parquet",
+ "seed": 0,
+ "n_articles": 300,
+ "n_chunks": 1440,
+ "min_chars": 3000,
+ "min_words": 40,
+ "max_words": 250,
+ "articles_without_chunks_skipped": 1,
+ "rejected_chunks": {
+  "short": 534,
+  "listy": 56,
+  "near_duplicate": 2,
+  "bibliography": 3,
+  "nonlatin": 1
+ }
+}

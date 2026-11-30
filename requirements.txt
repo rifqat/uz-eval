@@ -1,0 +1,28 @@
+# uz-eval Python muhiti (Python 3.12). Versiyalar Mac'dagi .venv bilan bir xil (2026-11-06).
+#
+# torch BU FAYLDA YO'Q: u qurilmaga qarab alohida o'rnatiladi (dgx_sozla.sh muhit buni qiladi):
+#   DGX (Tesla V100 = sm_70, drayver CUDA 13.0): cu126 build, chunki cu128/cu130 build'larda sm_70 yo'q va cu126 uchun
+#   eng yangi versiya 2.14.1 (Mac'da 2.15.0 - bu farq maqolaning takrorlanuvchanlik izohida qayd etiladi):
+#     pip install torch==2.14.1 torchvision==0.29.1 --index-url https://download.pytorch.org/whl/cu126
+#   Mac (MPS): torch==2.15.0 torchvision==0.29.2 (PyPI)
+#
+# O'RNATMANG: flash-attn, xformers, megablocks, kernels - ular jina/gte/nomic/mxbai kodida hisoblash yo'lini jimgina
+# o'zgartiradi (Mac'da yo'q). sentencepiece, protobuf, tiktoken, rank_bm25 ham kerak emas.
+#
+# Aniq versiyaga bog'liqlar (o'zgartirmang): transformers 5.22.1 (v5 API shim'lari), sentence-transformers 6.2.0,
+# mxbai-rerank 0.1.6 (compare_uz_retrieval.patch_mxbai_forward versiyani assert qiladi).
+transformers==5.22.1
+sentence-transformers==6.2.0
+mxbai-rerank==0.1.6
+tokenizers==0.23.3
+safetensors==0.8.0
+huggingface-hub==2.4.0
+hf-xet==1.8.0
+accelerate==1.15.0
+batched==0.1.5
+einops==0.8.2
+numpy==2.5.4
+scipy==1.18.1
+scikit-learn==1.9.1
+pillow==13.0.0
+pyarrow==26.0.1

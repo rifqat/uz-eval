@@ -1,0 +1,19 @@
+  qayta urinish (HTTP Error 429: Too Many Requests)
+  qayta urinish (HTTP Error 429: Too Many Requests)
+  qayta urinish (HTTP Error 429: Too Many Requests)
+  qayta urinish (HTTP Error 429: Too Many Requests)
+  so'rov 1: maqolalar 6/300, bo'laklar 24
+  qayta urinish (HTTP Error 429: Too Many Requests)
+  qayta urinish (HTTP Error 429: Too Many Requests)
+  qayta urinish (HTTP Error 429: Too Many Requests)
+  qayta urinish (HTTP Error 429: Too Many Requests)
+  qayta urinish (HTTP Error 429: Too Many Requests)
+Traceback (most recent call last):
+  File "/Users/roma/loyihalar/uz-eval/uzrag_wiki.py", line 123, in <module>
+    main()
+  File "/Users/roma/loyihalar/uz-eval/uzrag_wiki.py", line 101, in main
+    e = api({"action": "query", "pageids": str(p["pageid"]), "prop": "extracts", "explaintext": "1",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/roma/loyihalar/uz-eval/uzrag_wiki.py", line 44, in api
+    raise RuntimeError("API javob bermadi")
+RuntimeError: API javob bermadi

@@ -1,0 +1,212 @@
+{
+  "model": "claude-opus-5-5",
+  "stage": "draft+critic",
+  "batch_in": "data/uzrag/claude/lex/batch_001.json",
+  "items": [
+    {
+      "id": "lex104720_158998",
+      "rasmiy": "Ota-onasiz qolgan bolaning oilada tarbiya olish huquqini qaysi davlat idorasi himoya qiladi?",
+      "sozlashuv": "ota-onasiz qolgan bolani oilada osishi bilan kim shugullanadi?",
+      "sozlashuv_kirill": "ота-онасиз қолган болани оилада ўсиши билан ким шуғулланади?",
+      "revised": false
+    },
+    {
+      "id": "lex106136_148332",
+      "rasmiy": "Uy-joy fondi tarkibiga qanday turdagi uylar va turar joylar kiritiladi?",
+      "sozlashuv": "uy-joy fondiga qanaqa joylar kiradi, obshejitiya ham hisobmi?",
+      "sozlashuv_kirill": "уй-жой фондига қанақа жойлар киради, общежития ҳам ҳисобми?",
+      "revised": false
+    },
+    {
+      "id": "lex111189_153376",
+      "rasmiy": "Kelishuv qogʻozda yozilmay ogʻzaki tuzilgan boʻlsa, kelishmovchilik chiqqanda uni qanday dalillar bilan isbotlash mumkin?",
+      "sozlashuv": "qogozga yozmasdan kelishgan edik, endi tortishuv chiqsa nima bilan isbotlasa boladi?",
+      "sozlashuv_kirill": "қоғозга ёзмасдан келишган эдик, энди тортишув чиқса нима билан исботласа бўлади?",
+      "revised": true,
+      "draft": {
+        "rasmiy": "Kelishuv qogʻozda yozilmay ogʻzaki tuzilgan boʻlsa, janjal chiqqanda uni qanday dalillar bilan isbotlash mumkin?",
+        "sozlashuv": "qogozga yozmasdan kelishgan edik, endi tortishuv chiqsa nima bilan isbotlasa boladi?",
+        "sozlashuv_kirill": "қоғозга ёзмасдан келишган эдик, энди тортишув чиқса нима билан исботласа бўлади?"
+      },
+      "note": "rasmiy: 'janjal' (quarrel) is the wrong register for a contract dispute in literary Uzbek; replaced with 'kelishmovchilik'"
+    },
+    {
+      "id": "lex111453_195710",
+      "rasmiy": "Voyaga yetmagan holda jinoyat qilgan oʻsmirga qanday jazo turlari tayinlanishi mumkin?",
+      "sozlashuv": "18ga tolmagan bola jinoyat qilsa qanaqa jazolar berilarkan?",
+      "sozlashuv_kirill": "18га тўлмаган бола жиноят қилса қанақа жазолар бериларкан?",
+      "revised": false
+    },
+    {
+      "id": "lex152653_5463186",
+      "rasmiy": "Yer masalalarida xalqaro shartnoma bilan milliy qonun bir-biriga zid kelsa, qaysi biri qoʻllaniladi?",
+      "sozlashuv": "yer boyicha xalqaro kelishuv bilan bizdagi qonun boshqacha bolsa qaysi biri ustun?",
+      "sozlashuv_kirill": "ер бўйича халқаро келишув билан биздаги қонун бошқача бўлса қайси бири устун?",
+      "revised": false
+    },
+    {
+      "id": "lex180552_186344",
+      "rasmiy": "Ijaraga olingan avtomobil avariyaga uchrasa, ijarachi qanday holatda egasiga zararni qoplashi kerak?",
+      "sozlashuv": "arendaga olgan mashinam avariya boldi, egasiga zararni qachon tolashim kerak?",
+      "sozlashuv_kirill": "арендага олган машинам авария бўлди, эгасига зарарни қачон тўлашим керак?",
+      "revised": false
+    },
+    {
+      "id": "lex2876354_2885408",
+      "rasmiy": "Bojxona statistikasi qanday turlarga ajratiladi va uni yuritish tartibini qaysi idora belgilaydi?",
+      "sozlashuv": "tamojnya statistikasi necha xil boladi, tartibini kim tuzadi?",
+      "sozlashuv_kirill": "таможня статистикаси неча хил бўлади, тартибини ким тузади?",
+      "revised": false
+    },
+    {
+      "id": "lex4674902_4676309",
+      "rasmiy": "Soliq solishda korxona qishloq xoʻjaligi ishlab chiqaruvchisi deb tan olinishi uchun daromadining qancha qismi oʻz mahsulotidan boʻlishi kerak?",
+      "sozlashuv": "soliqda selxoz ishlab chiqaruvchi bolish uchun daromadni necha foizi oz mahsulotidan bolishi kere?",
+      "sozlashuv_kirill": "солиқда сельхоз ишлаб чиқарувчи бўлиш учун даромадни неча фоизи ўз маҳсулотидан бўлиши кере?",
+      "revised": true,
+      "draft": {
+        "rasmiy": "Soliq maqsadida korxona qishloq xoʻjaligi ishlab chiqaruvchisi deb tan olinishi uchun daromadining qancha qismi oʻz mahsulotidan boʻlishi kerak?",
+        "sozlashuv": "soliqda selxoz ishlab chiqaruvchi bolish uchun daromadni necha foizi oz mahsulotidan bolishi kere?",
+        "sozlashuv_kirill": "солиқда сельхоз ишлаб чиқарувчи бўлиш учун даромадни неча фоизи ўз маҳсулотидан бўлиши кере?"
+      },
+      "note": "rasmiy: 'Soliq maqsadida' is a calque ('for tax purposes'); replaced with natural 'Soliq solishda'"
+    },
+    {
+      "id": "lex5013007_5013380",
+      "rasmiy": "Katta yoshdagi odamlar oʻqishining rasmiy, norasmiy va informal shakllari bir-biridan qanday farqlanadi?",
+      "sozlashuv": "kattalar uchun oqish formal, neformal, informal bolarkan, farqi nimada?",
+      "sozlashuv_kirill": "катталар учун ўқиш формал, неформал, информал бўларкан, фарқи нимада?",
+      "revised": false
+    },
+    {
+      "id": "lex6257288_6266405",
+      "rasmiy": "Muayyan toifadagi ishchilarning imtiyozlarini qisqartiruvchi yoki moddiy javobgarligini oshiruvchi qoidalarni qanday asosda joriy etish mumkin?",
+      "sozlashuv": "bazi xodimlarni huquqini kamaytirib, otvetstvennostini oshirish qanaqa asosda mumkin?",
+      "sozlashuv_kirill": "баъзи ходимларни ҳуқуқини камайтириб, ответственностини ошириш қанақа асосда мумкин?",
+      "revised": false
+    },
+    {
+      "id": "lex6445145_6446107",
+      "rasmiy": "Oddiy fuqaro qanday sharoitda oʻz ishida qoʻllanilgan qonun ustidan Konstitutsiyaviy sudga shikoyat qila oladi?",
+      "sozlashuv": "oddiy odam konstitutsiyaviy sudga qachon shikoyat yozsa boladi?",
+      "sozlashuv_kirill": "оддий одам конституциявий судга қачон шикоят ёзса бўлади?",
+      "revised": false
+    },
+    {
+      "id": "lex97664_3540734",
+      "rasmiy": "Maʼmuriy ish koʻrilayotganda mutaxassis sifatida chaqiriladigan shaxs qanday talablarga javob berishi kerak?",
+      "sozlashuv": "administrativka ishida kimni spetsialist qilib chaqirsa boladi?",
+      "sozlashuv_kirill": "административка ишида кимни специалист қилиб чақирса бўлади?",
+      "revised": false
+    },
+    {
+      "id": "lex104720_5462049",
+      "rasmiy": "Oilaviy munosabatlarni tartibga soluvchi qonunlar qanday maqsad va vazifalarni koʻzlaydi?",
+      "sozlashuv": "oila haqidagi qonunlarni maqsadi nima ozi, nimaga xizmat qiladi?",
+      "sozlashuv_kirill": "оила ҳақидаги қонунларни мақсади нима ўзи, нимага хизмат қилади?",
+      "revised": false
+    },
+    {
+      "id": "lex106136_149410",
+      "rasmiy": "Kooperativ uyidagi kvartiraga koʻchib kirish uchun order berilmasa, nima qilish mumkin?",
+      "sozlashuv": "kooperativ kvartirasiga order berishmayapti, qayerga shikoyat qilsa boladi?",
+      "sozlashuv_kirill": "кооператив квартирасига ордер беришмаяпти, қаерга шикоят қилса бўлади?",
+      "revised": false
+    },
+    {
+      "id": "lex111189_154222",
+      "rasmiy": "Yer, suv va oltin zaxirasi kabi davlat boyliklarini tasarruf qilish huquqi kimga tegishli?",
+      "sozlashuv": "yer, suv, oltin zapasi kabi davlat boyligini kim boshqaradi?",
+      "sozlashuv_kirill": "ер, сув, олтин запаси каби давлат бойлигини ким бошқаради?",
+      "revised": false
+    },
+    {
+      "id": "lex111453_240493",
+      "rasmiy": "Xavfli ahvoldagi odamga yordam bermaslik oqibatida u vafot etsa, aybdorga qanday jazo beriladi?",
+      "sozlashuv": "qiynalib yotgan odamga yordam bermasa, u olib qolsa qanaqa jazo beriladi?",
+      "sozlashuv_kirill": "қийналиб ётган одамга ёрдам бермаса, у ўлиб қолса қанақа жазо берилади?",
+      "revised": false
+    },
+    {
+      "id": "lex152653_6066258",
+      "rasmiy": "Ilmiy-tadqiqot institutiga berilgan ekin yerida bino qurish uchun avval nima qilish kerak?",
+      "sozlashuv": "institutning ekin yeriga stroyka qilmoqchimiz, oldin nima qilish kere?",
+      "sozlashuv_kirill": "институтнинг экин ерига стройка қилмоқчимиз, олдин нима қилиш кере?",
+      "revised": false
+    },
+    {
+      "id": "lex180552_182541",
+      "rasmiy": "Mahsulot sotish shartnomasida tovar boʻyicha qaysi maʼlumotlar aniq yozilgan boʻlishi shart?",
+      "sozlashuv": "oldi-sotdi dogovorida tovar haqida nimalarni yozish shart?",
+      "sozlashuv_kirill": "олди-сотди договорида товар ҳақида нималарни ёзиш шарт?",
+      "revised": false
+    },
+    {
+      "id": "lex2876354_2881342",
+      "rasmiy": "Chet eldan pochta orqali kelgan qancha qiymatgacha boʻlgan tovar uchun alohida bojxona deklaratsiyasi talab qilinmaydi?",
+      "sozlashuv": "chet eldan posilka kelsa qancha summagacha deklaratsiya toldirmasa boladi?",
+      "sozlashuv_kirill": "чет элдан посылка келса қанча суммагача декларация тўлдирмаса бўлади?",
+      "revised": false
+    },
+    {
+      "id": "lex4674902_4682401",
+      "rasmiy": "Soliq organida roʻyxatdan oʻtmagan xorijiy firmadan xizmat sotib olgan korxona qanday soliq majburiyatiga ega boʻladi?",
+      "sozlashuv": "chetdagi firmadan usluga sotib olsak soliqni kim hisoblab tolaydi?",
+      "sozlashuv_kirill": "четдаги фирмадан услуга сотиб олсак солиқни ким ҳисоблаб тўлайди?",
+      "revised": true,
+      "draft": {
+        "rasmiy": "Soliq organida roʻyxatda turmagan chet ellik firmadan xizmat sotib olgan korxona qanday soliq majburiyatiga ega boʻladi?",
+        "sozlashuv": "chetdagi firmadan usluga sotib olsak soliqni kim hisoblab tolaydi?",
+        "sozlashuv_kirill": "четдаги фирмадан услуга сотиб олсак солиқни ким ҳисоблаб тўлайди?"
+      },
+      "note": "rasmiy copied the passage span 'turmagan chet ellik'; paraphrased as 'roʻyxatdan oʻtmagan xorijiy'"
+    },
+    {
+      "id": "lex5013007_5014029",
+      "rasmiy": "Tarbiyasi ogʻir boʻlib, maxsus sharoitda oʻqishi kerak boʻlgan bolalar uchun qanday muassasalar tashkil qilinadi?",
+      "sozlashuv": "tarbiyasi ogir bolalarni qanaqa maktabga berishadi?",
+      "sozlashuv_kirill": "тарбияси оғир болаларни қанақа мактабга беришади?",
+      "revised": true,
+      "draft": {
+        "rasmiy": "Alohida sharoitda tarbiyaga muhtoj boʻlgan qiyin bolalar qanday muassasalarda oʻqitiladi?",
+        "sozlashuv": "tarbiyasi ogir bolalarni qanaqa maktabga berishadi?",
+        "sozlashuv_kirill": "тарбияси оғир болаларни қанақа мактабга беришади?"
+      },
+      "note": "rasmiy nearly copied the legal phrase 'Alohida sharoitlarda ... muhtoj boʻlgan bolalar'; rephrased in everyday words"
+    },
+    {
+      "id": "lex6257288_6259238",
+      "rasmiy": "Mamlakat miqyosida tuzilgan umumiy jamoa kelishuvi kimlarga nisbatan majburiy hisoblanadi?",
+      "sozlashuv": "bosh kelishuv kimlarga tegishli boladi, hamma ish joylarigami?",
+      "sozlashuv_kirill": "бош келишув кимларга тегишли бўлади, ҳамма иш жойларигами?",
+      "revised": false
+    },
+    {
+      "id": "lex6445145_6445710",
+      "rasmiy": "Siyosiy partiyalar oʻz pul manbalari haqida qaysi organga hisobot berishi shart?",
+      "sozlashuv": "partiyalar pulni qayerdan olganini kimga otchyot qiladi?",
+      "sozlashuv_kirill": "партиялар пулни қаердан олганини кимга отчёт қилади?",
+      "revised": false
+    },
+    {
+      "id": "lex97664_7235880",
+      "rasmiy": "Ruxsatnomasiz yoki taqiqlangan joyda baliq tutgan fuqaroga qancha miqdorda jarima solinadi?",
+      "sozlashuv": "ruxsatsiz baliq tutsang qancha shtraf soladi?",
+      "sozlashuv_kirill": "рухсатсиз балиқ тутсанг қанча штраф солади?",
+      "revised": false
+    },
+    {
+      "id": "lex104720_159514",
+      "rasmiy": "Bolani asrab olishda necha yoshdan boshlab uning oʻz roziligi soʻralishi kerak?",
+      "sozlashuv": "asrab olinadigan boladan ham sorashadimi, nechchi yoshdan?",
+      "sozlashuv_kirill": "асраб олинадиган боладан ҳам сўрашадими, неччи ёшдан?",
+      "revised": true,
+      "draft": {
+        "rasmiy": "Bolani asrab olishda necha yoshdan boshlab uning oʻz roziligi soʻralishi kerak?",
+        "sozlashuv": "bolani asrab olsak, nechchi yoshdan uni ozidan roziligini sorash kere?",
+        "sozlashuv_kirill": "болани асраб олсак, неччи ёшдан уни ўзидан розилигини сўраш кере?"
+      },
+      "note": "sozlashuv mirrored rasmiy's structure with mostly ending changes; rephrased in its own spoken words (same need: age from which the child's consent is asked)"
+    }
+  ]
+}

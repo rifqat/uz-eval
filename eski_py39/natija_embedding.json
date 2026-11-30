@@ -1,0 +1,38 @@
+{
+  "embedders": {
+    "tfidf": {
+      "hf": null,
+      "metrics": {
+        "R@1": 0.15,
+        "R@5": 0.4,
+        "R@10": 0.55,
+        "nDCG@10": 0.346672283764753,
+        "MRR@10": 0.28261904761904766
+      },
+      "seconds": 0.0008280277252197266
+    },
+    "arctic": {
+      "hf": "Snowflake/snowflake-arctic-embed-l-v2.0",
+      "metrics": {
+        "R@1": 0.9,
+        "R@5": 1.0,
+        "R@10": 1.0,
+        "nDCG@10": 0.9565464876785729,
+        "MRR@10": 0.9416666666666667
+      },
+      "seconds": 2.254748821258545
+    },
+    "e5_instruct": {
+      "hf": "intfloat/multilingual-e5-large-instruct",
+      "metrics": {
+        "R@1": 0.85,
+        "R@5": 1.0,
+        "R@10": 1.0,
+        "nDCG@10": 0.9446394630357187,
+        "MRR@10": 0.925
+      },
+      "seconds": 0.37259602546691895
+    }
+  },
+  "rerankers": {}
+}

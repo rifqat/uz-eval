@@ -1,0 +1,693 @@
+=== muhit: dgx-DGX-Station | 2026-11-07 20:54:29 | GPU=1 | HF_HOME=/raid/Projects/embedding_reranker_rag/hf_cache | OLLAMA_URL=http://127.0.0.1:11435
+1, Tesla V100-DGXS-32GB, 580.173.02, 32768 MiB, 10 MiB
+torch 2.14.1+cu126 | cuda 12.6 | transformers 5.22.1 | sentence-transformers 6.2.0
+UzRAG DASTLABKI benchmark: relevant = faqat manba hujjat (izohlashsiz)
+=== 20:54:38 embedding: uzrag_v1_lat
+Hujjatlar: 5885, savollar: 1200, qurilma: cuda
+
+> tfidf 
+  => nDCG@10=0.456  R@1=0.306  R@10=0.617  MRR@10=0.405  vaqt=17.3s
+
+> bm25 
+  => nDCG@10=0.499  R@1=0.350  R@10=0.648  MRR@10=0.451  vaqt=5.2s
+
+> bm25_stem 
+  => nDCG@10=0.604  R@1=0.453  R@10=0.754  MRR@10=0.556  vaqt=5.7s
+
+> arctic Snowflake/snowflake-arctic-embed-l-v2.0
+  dtype: torch.float32
+  => nDCG@10=0.761  R@1=0.623  R@10=0.886  MRR@10=0.720  vaqt=141.8s
+
+> e5_instruct intfloat/multilingual-e5-large-instruct
+  dtype: torch.float32
+  => nDCG@10=0.741  R@1=0.599  R@10=0.873  MRR@10=0.699  vaqt=102.2s
+
+> qwen3_4b Qwen/Qwen3-Embedding-4B
+  dtype: torch.float32
+[W1107 21:00:24.577454048 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 4294967296 bytes (free: 1160249344, total: 34070134784).
+[W1107 21:00:25.199256376 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 4294967296 bytes (free: 3735552000, total: 34070134784).
+  XATO: OutOfMemoryError: CUDA out of memory. Tried to allocate 4.00 GiB. GPU 0 has a total capacity of 31.73 GiB of which 3.48 GiB is free. Including non-PyTorch memory, this process has 28.24 GiB memory in use. Of the allocated memory 25.61 GiB is allocated by PyTorch, and 2.27 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+
+> qwen3_0.6b Qwen/Qwen3-Embedding-0.6B
+  dtype: torch.float32
+  => nDCG@10=0.532  R@1=0.385  R@10=0.677  MRR@10=0.485  vaqt=353.7s
+
+> e5_small_uz sukhrobnurali/uzbek-e5-small
+  dtype: torch.float32
+  => nDCG@10=0.525  R@1=0.364  R@10=0.681  MRR@10=0.475  vaqt=9.8s
+
+> gemma2 google/embeddinggemma-2
+  dtype: torch.float32
+  => nDCG@10=0.515  R@1=0.371  R@10=0.652  MRR@10=0.470  vaqt=145.5s
+
+> bge_m3 BAAI/bge-m3
+  dtype: torch.float32
+  => nDCG@10=0.760  R@1=0.633  R@10=0.877  MRR@10=0.722  vaqt=141.2s
+
+> labse sentence-transformers/LaBSE
+  dtype: torch.float32
+  => nDCG@10=0.549  R@1=0.389  R@10=0.717  MRR@10=0.496  vaqt=32.0s
+
+> me5_large intfloat/multilingual-e5-large
+  dtype: torch.float32
+  => nDCG@10=0.694  R@1=0.562  R@10=0.818  MRR@10=0.654  vaqt=102.0s
+
+> me5_base intfloat/multilingual-e5-base
+  dtype: torch.float32
+  => nDCG@10=0.633  R@1=0.490  R@10=0.776  MRR@10=0.587  vaqt=33.7s
+
+> gte_ml_base Alibaba-NLP/gte-multilingual-base
+[transformers] [1mGteModel LOAD REPORT[0m from: Alibaba-NLP/gte-multilingual-base
+Key               | Status     |  | 
+------------------+------------+--+-
+classifier.weight | UNEXPECTED |  | 
+classifier.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+  dtype: torch.float32
+  => nDCG@10=0.525  R@1=0.377  R@10=0.672  MRR@10=0.478  vaqt=60.7s
+
+> granite_278m ibm-granite/granite-embedding-278m-multilingual
+  dtype: torch.float32
+  => nDCG@10=0.478  R@1=0.351  R@10=0.606  MRR@10=0.437  vaqt=33.3s
+
+> jina_v3 jinaai/jina-embeddings-v3
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+[transformers] The tokenizer you are loading from 'jinaai/jina-embeddings-v3' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.
+[transformers] The tokenizer you are loading from 'jinaai/jina-embeddings-v3' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.
+  dtype: torch.float32
+[W1107 21:16:33.620365828 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 68755128320 bytes (free: 21802516480, total: 34070134784).
+[W1107 21:16:33.781252843 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 68755128320 bytes (free: 24442830848, total: 34070134784).
+  XATO: OutOfMemoryError: CUDA out of memory. Tried to allocate 64.03 GiB. GPU 0 has a total capacity of 31.73 GiB of which 22.76 GiB is free. Including non-PyTorch memory, this process has 8.96 GiB memory in use. Of the allocated memory 7.65 GiB is allocated by PyTorch, and 960.32 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+
+> gemma_300m unsloth/embeddinggemma-300m
+  dtype: torch.float32
+  => nDCG@10=0.480  R@1=0.350  R@10=0.608  MRR@10=0.439  vaqt=94.7s
+
+> minilm_uz sukhrobnurali/uzbek-minilm
+  dtype: torch.float32
+  => nDCG@10=0.300  R@1=0.166  R@10=0.436  MRR@10=0.256  vaqt=9.9s
+
+> nomic_v2_moe nomic-ai/nomic-embed-text-v2-moe
+  dtype: torch.float32
+  => nDCG@10=0.680  R@1=0.530  R@10=0.818  MRR@10=0.635  vaqt=66.7s
+
+> arctic_m Snowflake/snowflake-arctic-embed-m-v2.0
+  dtype: torch.float32
+  => nDCG@10=0.467  R@1=0.332  R@10=0.597  MRR@10=0.425  vaqt=61.1s
+
+> e5_small_uz_512 sukhrobnurali/uzbek-e5-small
+  dtype: torch.float32
+  => nDCG@10=0.543  R@1=0.402  R@10=0.683  MRR@10=0.498  vaqt=15.2s
+
+> minilm_uz_512 sukhrobnurali/uzbek-minilm
+  dtype: torch.float32
+  => nDCG@10=0.257  R@1=0.153  R@10=0.378  MRR@10=0.219  vaqt=15.3s
+
+> qwen3_4b_off Qwen/Qwen3-Embedding-4B
+  dtype: torch.float32
+[W1107 21:22:10.199171130 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 4294967296 bytes (free: 1172832256, total: 34070134784).
+[W1107 21:22:10.814135256 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 4294967296 bytes (free: 3733454848, total: 34070134784).
+  XATO: OutOfMemoryError: CUDA out of memory. Tried to allocate 4.00 GiB. GPU 0 has a total capacity of 31.73 GiB of which 3.48 GiB is free. Including non-PyTorch memory, this process has 28.24 GiB memory in use. Of the allocated memory 25.61 GiB is allocated by PyTorch, and 2.27 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+
+> qwen3_0.6b_off Qwen/Qwen3-Embedding-0.6B
+  dtype: torch.float32
+  => nDCG@10=0.531  R@1=0.385  R@10=0.675  MRR@10=0.485  vaqt=353.4s
+
+> gemma2_ret google/embeddinggemma-2
+  dtype: torch.float32
+  => nDCG@10=0.534  R@1=0.395  R@10=0.669  MRR@10=0.490  vaqt=145.6s
+
+> e5_instruct_web intfloat/multilingual-e5-large-instruct
+  dtype: torch.float32
+  => nDCG@10=0.744  R@1=0.607  R@10=0.873  MRR@10=0.702  vaqt=102.8s
+
+=== Embedding modellar ===
+Model                   R@1       R@5      R@10   nDCG@10    MRR@10   vaqt(s)
+-----------------------------------------------------------------------------
+arctic                0.623     0.844     0.886     0.761     0.720     141.8
+bge_m3                0.633     0.840     0.877     0.760     0.722     141.2
+e5_instruct_web       0.607     0.831     0.873     0.744     0.702     102.8
+e5_instruct           0.599     0.835     0.873     0.741     0.699     102.2
+me5_large             0.562     0.778     0.818     0.694     0.654     102.0
+nomic_v2_moe          0.530     0.769     0.818     0.680     0.635      66.7
+me5_base              0.490     0.711     0.776     0.633     0.587      33.7
+bm25_stem             0.453     0.696     0.754     0.604     0.556       5.7
+labse                 0.389     0.650     0.717     0.549     0.496      32.0
+e5_small_uz_512       0.402     0.627     0.683     0.543     0.498      15.2
+gemma2_ret            0.395     0.615     0.669     0.534     0.490     145.6
+qwen3_0.6b            0.385     0.618     0.677     0.532     0.485     353.7
+qwen3_0.6b_off        0.385     0.618     0.675     0.531     0.485     353.4
+e5_small_uz           0.364     0.624     0.681     0.525     0.475       9.8
+gte_ml_base           0.377     0.608     0.672     0.525     0.478      60.7
+gemma2                0.371     0.605     0.652     0.515     0.470     145.5
+bm25                  0.350     0.585     0.648     0.499     0.451       5.2
+gemma_300m            0.350     0.557     0.608     0.480     0.439      94.7
+granite_278m          0.351     0.551     0.606     0.478     0.437      33.3
+arctic_m              0.332     0.553     0.597     0.467     0.425      61.1
+tfidf                 0.306     0.542     0.617     0.456     0.405      17.3
+minilm_uz             0.166     0.382     0.436     0.300     0.256       9.9
+minilm_uz_512         0.153     0.315     0.378     0.257     0.219      15.3
+
+Natijalar saqlandi: natija_uzrag/uzrag_v1_lat_emb.json
+=== 21:32:29 reranker (bge): uzrag_v1_lat
+Hujjatlar: 5885, savollar: 1200, qurilma: cuda
+
+> arctic Snowflake/snowflake-arctic-embed-l-v2.0
+  dtype: torch.float32
+  => nDCG@10=0.761  R@1=0.623  R@10=0.886  MRR@10=0.720  vaqt=142.6s
+
+=== Embedding modellar ===
+Model          R@1       R@5      R@10   nDCG@10    MRR@10   vaqt(s)
+--------------------------------------------------------------------
+arctic       0.623     0.844     0.886     0.761     0.720     142.6
+
+> reranker bge BAAI/bge-reranker-v2-m3
+  dtype: torch.float32
+  => nDCG@10=0.826  R@1=0.727  R@10=0.915  MRR@10=0.797  vaqt=632.7s  batch=20  xotira~3.1GB
+
+=== Rerankerlar (arctic top-20 ustida) ===
+Model                        R@1       R@5      R@10   nDCG@10    MRR@10   vaqt(s)
+----------------------------------------------------------------------------------
+arctic + bge               0.727     0.890     0.915     0.826     0.797     632.7
+arctic (rerankersiz)       0.623     0.844     0.886     0.761     0.720       0.0
+
+Natijalar saqlandi: natija_uzrag/uzrag_v1_lat_rr_bge.json
+=== 21:45:52 embedding: uzrag_v1_cyrQ
+Hujjatlar: 5885, savollar: 1200, qurilma: cuda
+
+> tfidf 
+  => nDCG@10=0.452  R@1=0.302  R@10=0.608  MRR@10=0.402  vaqt=17.3s
+
+> bm25 
+  => nDCG@10=0.503  R@1=0.353  R@10=0.653  MRR@10=0.455  vaqt=5.3s
+
+> bm25_stem 
+  => nDCG@10=0.609  R@1=0.454  R@10=0.760  MRR@10=0.560  vaqt=5.9s
+
+> arctic Snowflake/snowflake-arctic-embed-l-v2.0
+  dtype: torch.float32
+  => nDCG@10=0.712  R@1=0.554  R@10=0.853  MRR@10=0.666  vaqt=143.2s
+
+> e5_instruct intfloat/multilingual-e5-large-instruct
+  dtype: torch.float32
+  => nDCG@10=0.638  R@1=0.492  R@10=0.780  MRR@10=0.593  vaqt=103.1s
+
+> qwen3_4b Qwen/Qwen3-Embedding-4B
+  dtype: torch.float32
+[W1107 21:51:48.852558542 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 4294967296 bytes (free: 1109917696, total: 34070134784).
+[W1107 21:51:49.474516627 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 4294967296 bytes (free: 3733454848, total: 34070134784).
+  XATO: OutOfMemoryError: CUDA out of memory. Tried to allocate 4.00 GiB. GPU 0 has a total capacity of 31.73 GiB of which 3.48 GiB is free. Including non-PyTorch memory, this process has 28.24 GiB memory in use. Of the allocated memory 25.61 GiB is allocated by PyTorch, and 2.27 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+
+> qwen3_0.6b Qwen/Qwen3-Embedding-0.6B
+  dtype: torch.float32
+  => nDCG@10=0.440  R@1=0.292  R@10=0.587  MRR@10=0.393  vaqt=355.4s
+
+> e5_small_uz sukhrobnurali/uzbek-e5-small
+  dtype: torch.float32
+  => nDCG@10=0.417  R@1=0.269  R@10=0.574  MRR@10=0.367  vaqt=9.8s
+
+> gemma2 google/embeddinggemma-2
+  dtype: torch.float32
+  => nDCG@10=0.478  R@1=0.339  R@10=0.615  MRR@10=0.434  vaqt=145.6s
+
+> bge_m3 BAAI/bge-m3
+  dtype: torch.float32
+  => nDCG@10=0.732  R@1=0.576  R@10=0.876  MRR@10=0.686  vaqt=141.8s
+
+> labse sentence-transformers/LaBSE
+  dtype: torch.float32
+  => nDCG@10=0.526  R@1=0.347  R@10=0.718  MRR@10=0.465  vaqt=32.0s
+
+> me5_large intfloat/multilingual-e5-large
+  dtype: torch.float32
+  => nDCG@10=0.482  R@1=0.360  R@10=0.616  MRR@10=0.440  vaqt=102.7s
+
+> me5_base intfloat/multilingual-e5-base
+  dtype: torch.float32
+  => nDCG@10=0.372  R@1=0.247  R@10=0.509  MRR@10=0.328  vaqt=33.8s
+
+> gte_ml_base Alibaba-NLP/gte-multilingual-base
+[transformers] [1mGteModel LOAD REPORT[0m from: Alibaba-NLP/gte-multilingual-base
+Key               | Status     |  | 
+------------------+------------+--+-
+classifier.bias   | UNEXPECTED |  | 
+classifier.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+  dtype: torch.float32
+  => nDCG@10=0.503  R@1=0.349  R@10=0.652  MRR@10=0.455  vaqt=60.9s
+
+> granite_278m ibm-granite/granite-embedding-278m-multilingual
+  dtype: torch.float32
+  => nDCG@10=0.281  R@1=0.183  R@10=0.390  MRR@10=0.247  vaqt=33.4s
+
+> jina_v3 jinaai/jina-embeddings-v3
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+[transformers] The tokenizer you are loading from 'jinaai/jina-embeddings-v3' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.
+[transformers] The tokenizer you are loading from 'jinaai/jina-embeddings-v3' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.
+  dtype: torch.float32
+[W1107 22:08:02.169254838 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 68755128320 bytes (free: 21802516480, total: 34070134784).
+[W1107 22:08:02.328901737 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 68755128320 bytes (free: 24442830848, total: 34070134784).
+  XATO: OutOfMemoryError: CUDA out of memory. Tried to allocate 64.03 GiB. GPU 0 has a total capacity of 31.73 GiB of which 22.76 GiB is free. Including non-PyTorch memory, this process has 8.96 GiB memory in use. Of the allocated memory 7.65 GiB is allocated by PyTorch, and 960.27 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+
+> gemma_300m unsloth/embeddinggemma-300m
+  dtype: torch.float32
+  => nDCG@10=0.442  R@1=0.316  R@10=0.570  MRR@10=0.402  vaqt=94.7s
+
+> minilm_uz sukhrobnurali/uzbek-minilm
+  dtype: torch.float32
+  => nDCG@10=0.177  R@1=0.084  R@10=0.283  MRR@10=0.143  vaqt=9.9s
+
+> nomic_v2_moe nomic-ai/nomic-embed-text-v2-moe
+  dtype: torch.float32
+  => nDCG@10=0.522  R@1=0.380  R@10=0.663  MRR@10=0.477  vaqt=66.7s
+
+> arctic_m Snowflake/snowflake-arctic-embed-m-v2.0
+  dtype: torch.float32
+  => nDCG@10=0.285  R@1=0.171  R@10=0.400  MRR@10=0.248  vaqt=61.3s
+
+> e5_small_uz_512 sukhrobnurali/uzbek-e5-small
+  dtype: torch.float32
+  => nDCG@10=0.424  R@1=0.283  R@10=0.572  MRR@10=0.377  vaqt=15.3s
+
+> minilm_uz_512 sukhrobnurali/uzbek-minilm
+  dtype: torch.float32
+  => nDCG@10=0.145  R@1=0.072  R@10=0.232  MRR@10=0.118  vaqt=15.3s
+
+> qwen3_4b_off Qwen/Qwen3-Embedding-4B
+  dtype: torch.float32
+[W1107 22:13:46.863099461 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 4294967296 bytes (free: 1122500608, total: 34070134784).
+[W1107 22:13:47.491104135 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 4294967296 bytes (free: 3731357696, total: 34070134784).
+  XATO: OutOfMemoryError: CUDA out of memory. Tried to allocate 4.00 GiB. GPU 0 has a total capacity of 31.73 GiB of which 3.48 GiB is free. Including non-PyTorch memory, this process has 28.25 GiB memory in use. Of the allocated memory 25.61 GiB is allocated by PyTorch, and 2.27 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+
+> qwen3_0.6b_off Qwen/Qwen3-Embedding-0.6B
+  dtype: torch.float32
+  => nDCG@10=0.444  R@1=0.302  R@10=0.586  MRR@10=0.398  vaqt=354.9s
+
+> gemma2_ret google/embeddinggemma-2
+  dtype: torch.float32
+  => nDCG@10=0.495  R@1=0.366  R@10=0.625  MRR@10=0.453  vaqt=145.7s
+
+> e5_instruct_web intfloat/multilingual-e5-large-instruct
+  dtype: torch.float32
+  => nDCG@10=0.620  R@1=0.472  R@10=0.762  MRR@10=0.574  vaqt=103.5s
+
+=== Embedding modellar ===
+Model                   R@1       R@5      R@10   nDCG@10    MRR@10   vaqt(s)
+-----------------------------------------------------------------------------
+bge_m3                0.576     0.823     0.876     0.732     0.686     141.8
+arctic                0.554     0.806     0.853     0.712     0.666     143.2
+e5_instruct           0.492     0.724     0.780     0.638     0.593     103.1
+e5_instruct_web       0.472     0.716     0.762     0.620     0.574     103.5
+bm25_stem             0.454     0.702     0.760     0.609     0.560       5.9
+labse                 0.347     0.618     0.718     0.526     0.465      32.0
+nomic_v2_moe          0.380     0.609     0.663     0.522     0.477      66.7
+bm25                  0.353     0.592     0.653     0.503     0.455       5.3
+gte_ml_base           0.349     0.589     0.652     0.503     0.455      60.9
+gemma2_ret            0.366     0.570     0.625     0.495     0.453     145.7
+me5_large             0.360     0.547     0.616     0.482     0.440     102.7
+gemma2                0.339     0.559     0.615     0.478     0.434     145.6
+tfidf                 0.302     0.542     0.608     0.452     0.402      17.3
+qwen3_0.6b_off        0.302     0.540     0.586     0.444     0.398     354.9
+gemma_300m            0.316     0.516     0.570     0.442     0.402      94.7
+qwen3_0.6b            0.292     0.534     0.587     0.440     0.393     355.4
+e5_small_uz_512       0.283     0.501     0.572     0.424     0.377      15.3
+e5_small_uz           0.269     0.502     0.574     0.417     0.367       9.8
+me5_base              0.247     0.440     0.509     0.372     0.328      33.8
+arctic_m              0.171     0.352     0.400     0.285     0.248      61.3
+granite_278m          0.183     0.337     0.390     0.281     0.247      33.4
+minilm_uz             0.084     0.231     0.283     0.177     0.143       9.9
+minilm_uz_512         0.072     0.182     0.232     0.145     0.118      15.3
+
+Natijalar saqlandi: natija_uzrag/uzrag_v1_cyrQ_emb.json
+=== 22:24:08 reranker (bge): uzrag_v1_cyrQ
+Hujjatlar: 5885, savollar: 1200, qurilma: cuda
+
+> arctic Snowflake/snowflake-arctic-embed-l-v2.0
+  dtype: torch.float32
+  => nDCG@10=0.712  R@1=0.554  R@10=0.853  MRR@10=0.666  vaqt=143.3s
+
+=== Embedding modellar ===
+Model          R@1       R@5      R@10   nDCG@10    MRR@10   vaqt(s)
+--------------------------------------------------------------------
+arctic       0.554     0.806     0.853     0.712     0.666     143.3
+
+> reranker bge BAAI/bge-reranker-v2-m3
+  dtype: torch.float32
+  => nDCG@10=0.790  R@1=0.688  R@10=0.882  MRR@10=0.760  vaqt=634.1s  batch=20  xotira~2.9GB
+
+=== Rerankerlar (arctic top-20 ustida) ===
+Model                        R@1       R@5      R@10   nDCG@10    MRR@10   vaqt(s)
+----------------------------------------------------------------------------------
+arctic + bge               0.688     0.857     0.882     0.790     0.760     634.1
+arctic (rerankersiz)       0.554     0.806     0.853     0.712     0.666       0.0
+
+Natijalar saqlandi: natija_uzrag/uzrag_v1_cyrQ_rr_bge.json
+=== 22:37:33 embedding: uzrag_v1_cyrD
+Hujjatlar: 5885, savollar: 1200, qurilma: cuda
+
+> tfidf 
+  => nDCG@10=0.451  R@1=0.302  R@10=0.607  MRR@10=0.401  vaqt=18.6s
+
+> bm25 
+  => nDCG@10=0.497  R@1=0.347  R@10=0.647  MRR@10=0.449  vaqt=8.7s
+
+> bm25_stem 
+  => nDCG@10=0.601  R@1=0.449  R@10=0.752  MRR@10=0.552  vaqt=9.3s
+
+> arctic Snowflake/snowflake-arctic-embed-l-v2.0
+  dtype: torch.float32
+  => nDCG@10=0.698  R@1=0.549  R@10=0.834  MRR@10=0.653  vaqt=191.2s
+
+> e5_instruct intfloat/multilingual-e5-large-instruct
+  dtype: torch.float32
+  => nDCG@10=0.639  R@1=0.485  R@10=0.786  MRR@10=0.591  vaqt=122.4s
+
+> qwen3_4b Qwen/Qwen3-Embedding-4B
+  dtype: torch.float32
+[W1107 22:44:38.098670316 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 4294967296 bytes (free: 1158152192, total: 34070134784).
+[W1107 22:44:38.719331316 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 4294967296 bytes (free: 3735552000, total: 34070134784).
+  XATO: OutOfMemoryError: CUDA out of memory. Tried to allocate 4.00 GiB. GPU 0 has a total capacity of 31.73 GiB of which 3.48 GiB is free. Including non-PyTorch memory, this process has 28.24 GiB memory in use. Of the allocated memory 25.61 GiB is allocated by PyTorch, and 2.27 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+
+> qwen3_0.6b Qwen/Qwen3-Embedding-0.6B
+  dtype: torch.float32
+  => nDCG@10=0.445  R@1=0.293  R@10=0.595  MRR@10=0.396  vaqt=452.3s
+
+> e5_small_uz sukhrobnurali/uzbek-e5-small
+  dtype: torch.float32
+  => nDCG@10=0.432  R@1=0.287  R@10=0.583  MRR@10=0.384  vaqt=10.3s
+
+> gemma2 google/embeddinggemma-2
+  dtype: torch.float32
+  => nDCG@10=0.465  R@1=0.327  R@10=0.595  MRR@10=0.423  vaqt=155.0s
+
+> bge_m3 BAAI/bge-m3
+  dtype: torch.float32
+  => nDCG@10=0.679  R@1=0.542  R@10=0.808  MRR@10=0.637  vaqt=189.5s
+
+> labse sentence-transformers/LaBSE
+  dtype: torch.float32
+  => nDCG@10=0.505  R@1=0.343  R@10=0.674  MRR@10=0.451  vaqt=33.8s
+
+> me5_large intfloat/multilingual-e5-large
+  dtype: torch.float32
+  => nDCG@10=0.590  R@1=0.450  R@10=0.723  MRR@10=0.547  vaqt=121.9s
+
+> me5_base intfloat/multilingual-e5-base
+  dtype: torch.float32
+  => nDCG@10=0.458  R@1=0.339  R@10=0.582  MRR@10=0.419  vaqt=39.7s
+
+> gte_ml_base Alibaba-NLP/gte-multilingual-base
+[transformers] [1mGteModel LOAD REPORT[0m from: Alibaba-NLP/gte-multilingual-base
+Key               | Status     |  | 
+------------------+------------+--+-
+classifier.bias   | UNEXPECTED |  | 
+classifier.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+  dtype: torch.float32
+  => nDCG@10=0.458  R@1=0.318  R@10=0.603  MRR@10=0.412  vaqt=80.1s
+
+> granite_278m ibm-granite/granite-embedding-278m-multilingual
+  dtype: torch.float32
+  => nDCG@10=0.309  R@1=0.203  R@10=0.413  MRR@10=0.275  vaqt=39.4s
+
+> jina_v3 jinaai/jina-embeddings-v3
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+[transformers] The tokenizer you are loading from 'jinaai/jina-embeddings-v3' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.
+[transformers] The tokenizer you are loading from 'jinaai/jina-embeddings-v3' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.
+  dtype: torch.float32
+[W1107 23:04:17.910140007 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 68755128320 bytes (free: 21798322176, total: 34070134784).
+[W1107 23:04:18.081746517 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 68755128320 bytes (free: 24444928000, total: 34070134784).
+  XATO: OutOfMemoryError: CUDA out of memory. Tried to allocate 64.03 GiB. GPU 0 has a total capacity of 31.73 GiB of which 22.77 GiB is free. Including non-PyTorch memory, this process has 8.96 GiB memory in use. Of the allocated memory 7.65 GiB is allocated by PyTorch, and 958.16 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+
+> gemma_300m unsloth/embeddinggemma-300m
+  dtype: torch.float32
+  => nDCG@10=0.427  R@1=0.290  R@10=0.554  MRR@10=0.385  vaqt=100.4s
+
+> minilm_uz sukhrobnurali/uzbek-minilm
+  dtype: torch.float32
+  => nDCG@10=0.206  R@1=0.105  R@10=0.315  MRR@10=0.171  vaqt=10.3s
+
+> nomic_v2_moe nomic-ai/nomic-embed-text-v2-moe
+  dtype: torch.float32
+  => nDCG@10=0.496  R@1=0.360  R@10=0.627  MRR@10=0.453  vaqt=76.8s
+
+> arctic_m Snowflake/snowflake-arctic-embed-m-v2.0
+  dtype: torch.float32
+  => nDCG@10=0.319  R@1=0.190  R@10=0.445  MRR@10=0.279  vaqt=80.5s
+
+> e5_small_uz_512 sukhrobnurali/uzbek-e5-small
+  dtype: torch.float32
+  => nDCG@10=0.442  R@1=0.305  R@10=0.578  MRR@10=0.398  vaqt=17.6s
+
+> minilm_uz_512 sukhrobnurali/uzbek-minilm
+  dtype: torch.float32
+  => nDCG@10=0.138  R@1=0.079  R@10=0.205  MRR@10=0.117  vaqt=17.7s
+
+> qwen3_4b_off Qwen/Qwen3-Embedding-4B
+  dtype: torch.float32
+[W1107 23:10:34.981073671 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 4294967296 bytes (free: 1170735104, total: 34070134784).
+[W1107 23:10:35.602070569 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 4294967296 bytes (free: 3733454848, total: 34070134784).
+  XATO: OutOfMemoryError: CUDA out of memory. Tried to allocate 4.00 GiB. GPU 0 has a total capacity of 31.73 GiB of which 3.48 GiB is free. Including non-PyTorch memory, this process has 28.24 GiB memory in use. Of the allocated memory 25.61 GiB is allocated by PyTorch, and 2.27 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+
+> qwen3_0.6b_off Qwen/Qwen3-Embedding-0.6B
+  dtype: torch.float32
+  => nDCG@10=0.443  R@1=0.291  R@10=0.591  MRR@10=0.395  vaqt=451.4s
+
+> gemma2_ret google/embeddinggemma-2
+  dtype: torch.float32
+  => nDCG@10=0.486  R@1=0.350  R@10=0.612  MRR@10=0.445  vaqt=155.0s
+
+> e5_instruct_web intfloat/multilingual-e5-large-instruct
+  dtype: torch.float32
+  => nDCG@10=0.629  R@1=0.477  R@10=0.777  MRR@10=0.581  vaqt=122.6s
+
+=== Embedding modellar ===
+Model                   R@1       R@5      R@10   nDCG@10    MRR@10   vaqt(s)
+-----------------------------------------------------------------------------
+arctic                0.549     0.788     0.834     0.698     0.653     191.2
+bge_m3                0.542     0.767     0.808     0.679     0.637     189.5
+e5_instruct           0.485     0.732     0.786     0.639     0.591     122.4
+e5_instruct_web       0.477     0.723     0.777     0.629     0.581     122.6
+bm25_stem             0.449     0.691     0.752     0.601     0.552       9.3
+me5_large             0.450     0.685     0.723     0.590     0.547     121.9
+labse                 0.343     0.596     0.674     0.505     0.451      33.8
+bm25                  0.347     0.583     0.647     0.497     0.449       8.7
+nomic_v2_moe          0.360     0.583     0.627     0.496     0.453      76.8
+gemma2_ret            0.350     0.568     0.612     0.486     0.445     155.0
+gemma2                0.327     0.548     0.595     0.465     0.423     155.0
+gte_ml_base           0.318     0.546     0.603     0.458     0.412      80.1
+me5_base              0.339     0.525     0.582     0.458     0.419      39.7
+tfidf                 0.302     0.540     0.607     0.451     0.401      18.6
+qwen3_0.6b            0.293     0.537     0.595     0.445     0.396     452.3
+qwen3_0.6b_off        0.291     0.540     0.591     0.443     0.395     451.4
+e5_small_uz_512       0.305     0.526     0.578     0.442     0.398      17.6
+e5_small_uz           0.287     0.512     0.583     0.432     0.384      10.3
+gemma_300m            0.290     0.517     0.554     0.427     0.385     100.4
+arctic_m              0.190     0.395     0.445     0.319     0.279      80.5
+granite_278m          0.203     0.370     0.413     0.309     0.275      39.4
+minilm_uz             0.105     0.258     0.315     0.206     0.171      10.3
+minilm_uz_512         0.079     0.174     0.205     0.138     0.117      17.7
+
+Natijalar saqlandi: natija_uzrag/uzrag_v1_cyrD_emb.json
+=== 23:23:02 reranker (bge): uzrag_v1_cyrD
+Hujjatlar: 5885, savollar: 1200, qurilma: cuda
+
+> arctic Snowflake/snowflake-arctic-embed-l-v2.0
+  dtype: torch.float32
+  => nDCG@10=0.698  R@1=0.549  R@10=0.834  MRR@10=0.653  vaqt=191.1s
+
+=== Embedding modellar ===
+Model          R@1       R@5      R@10   nDCG@10    MRR@10   vaqt(s)
+--------------------------------------------------------------------
+arctic       0.549     0.788     0.834     0.698     0.653     191.1
+
+> reranker bge BAAI/bge-reranker-v2-m3
+  dtype: torch.float32
+  => nDCG@10=0.741  R@1=0.618  R@10=0.854  MRR@10=0.705  vaqt=637.8s  batch=20  xotira~2.8GB
+
+=== Rerankerlar (arctic top-20 ustida) ===
+Model                        R@1       R@5      R@10   nDCG@10    MRR@10   vaqt(s)
+----------------------------------------------------------------------------------
+arctic + bge               0.618     0.826     0.854     0.741     0.705     637.8
+arctic (rerankersiz)       0.549     0.788     0.834     0.698     0.653       0.0
+
+Natijalar saqlandi: natija_uzrag/uzrag_v1_cyrD_rr_bge.json
+=== 23:37:18 embedding: uzrag_v1_cyr
+Hujjatlar: 5885, savollar: 1200, qurilma: cuda
+
+> tfidf 
+  => nDCG@10=0.459  R@1=0.306  R@10=0.621  MRR@10=0.408  vaqt=17.5s
+
+> bm25 
+  => nDCG@10=0.503  R@1=0.353  R@10=0.653  MRR@10=0.455  vaqt=8.8s
+
+> bm25_stem 
+  => nDCG@10=0.609  R@1=0.455  R@10=0.760  MRR@10=0.561  vaqt=9.4s
+
+> arctic Snowflake/snowflake-arctic-embed-l-v2.0
+  dtype: torch.float32
+  => nDCG@10=0.715  R@1=0.566  R@10=0.855  MRR@10=0.670  vaqt=191.7s
+
+> e5_instruct intfloat/multilingual-e5-large-instruct
+  dtype: torch.float32
+  => nDCG@10=0.649  R@1=0.501  R@10=0.789  MRR@10=0.604  vaqt=123.0s
+
+> qwen3_4b Qwen/Qwen3-Embedding-4B
+  dtype: torch.float32
+[W1107 23:44:30.690290678 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 4294967296 bytes (free: 1107820544, total: 34070134784).
+[W1107 23:44:31.313297742 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 4294967296 bytes (free: 3733454848, total: 34070134784).
+  XATO: OutOfMemoryError: CUDA out of memory. Tried to allocate 4.00 GiB. GPU 0 has a total capacity of 31.73 GiB of which 3.48 GiB is free. Including non-PyTorch memory, this process has 28.24 GiB memory in use. Of the allocated memory 25.61 GiB is allocated by PyTorch, and 2.27 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+
+> qwen3_0.6b Qwen/Qwen3-Embedding-0.6B
+  dtype: torch.float32
+  => nDCG@10=0.485  R@1=0.331  R@10=0.637  MRR@10=0.436  vaqt=453.3s
+
+> e5_small_uz sukhrobnurali/uzbek-e5-small
+  dtype: torch.float32
+  => nDCG@10=0.422  R@1=0.262  R@10=0.584  MRR@10=0.370  vaqt=10.2s
+
+> gemma2 google/embeddinggemma-2
+  dtype: torch.float32
+  => nDCG@10=0.507  R@1=0.361  R@10=0.648  MRR@10=0.461  vaqt=154.9s
+
+> bge_m3 BAAI/bge-m3
+  dtype: torch.float32
+  => nDCG@10=0.717  R@1=0.569  R@10=0.852  MRR@10=0.673  vaqt=190.0s
+
+> labse sentence-transformers/LaBSE
+  dtype: torch.float32
+  => nDCG@10=0.530  R@1=0.358  R@10=0.710  MRR@10=0.472  vaqt=33.9s
+
+> me5_large intfloat/multilingual-e5-large
+  dtype: torch.float32
+  => nDCG@10=0.488  R@1=0.364  R@10=0.616  MRR@10=0.447  vaqt=122.2s
+
+> me5_base intfloat/multilingual-e5-base
+  dtype: torch.float32
+  => nDCG@10=0.413  R@1=0.295  R@10=0.536  MRR@10=0.374  vaqt=39.7s
+
+> gte_ml_base Alibaba-NLP/gte-multilingual-base
+[transformers] [1mGteModel LOAD REPORT[0m from: Alibaba-NLP/gte-multilingual-base
+Key               | Status     |  | 
+------------------+------------+--+-
+classifier.weight | UNEXPECTED |  | 
+classifier.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+  dtype: torch.float32
+  => nDCG@10=0.600  R@1=0.437  R@10=0.759  MRR@10=0.548  vaqt=80.1s
+
+> granite_278m ibm-granite/granite-embedding-278m-multilingual
+  dtype: torch.float32
+  => nDCG@10=0.345  R@1=0.224  R@10=0.465  MRR@10=0.307  vaqt=39.4s
+
+> jina_v3 jinaai/jina-embeddings-v3
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+[transformers] The tokenizer you are loading from 'jinaai/jina-embeddings-v3' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.
+[transformers] The tokenizer you are loading from 'jinaai/jina-embeddings-v3' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.
+  dtype: torch.float32
+[W1108 00:04:12.467142460 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 68755128320 bytes (free: 21800419328, total: 34070134784).
+[W1108 00:04:12.630176318 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 68755128320 bytes (free: 24442830848, total: 34070134784).
+  XATO: OutOfMemoryError: CUDA out of memory. Tried to allocate 64.03 GiB. GPU 0 has a total capacity of 31.73 GiB of which 22.76 GiB is free. Including non-PyTorch memory, this process has 8.96 GiB memory in use. Of the allocated memory 7.65 GiB is allocated by PyTorch, and 960.16 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+
+> gemma_300m unsloth/embeddinggemma-300m
+  dtype: torch.float32
+  => nDCG@10=0.486  R@1=0.351  R@10=0.613  MRR@10=0.445  vaqt=100.5s
+
+> minilm_uz sukhrobnurali/uzbek-minilm
+  dtype: torch.float32
+  => nDCG@10=0.287  R@1=0.168  R@10=0.421  MRR@10=0.245  vaqt=10.4s
+
+> nomic_v2_moe nomic-ai/nomic-embed-text-v2-moe
+  dtype: torch.float32
+  => nDCG@10=0.570  R@1=0.406  R@10=0.732  MRR@10=0.518  vaqt=76.5s
+
+> arctic_m Snowflake/snowflake-arctic-embed-m-v2.0
+  dtype: torch.float32
+  => nDCG@10=0.414  R@1=0.264  R@10=0.558  MRR@10=0.368  vaqt=80.7s
+
+> e5_small_uz_512 sukhrobnurali/uzbek-e5-small
+  dtype: torch.float32
+  => nDCG@10=0.428  R@1=0.277  R@10=0.577  MRR@10=0.380  vaqt=17.6s
+
+> minilm_uz_512 sukhrobnurali/uzbek-minilm
+  dtype: torch.float32
+  => nDCG@10=0.183  R@1=0.105  R@10=0.266  MRR@10=0.157  vaqt=17.7s
+
+> qwen3_4b_off Qwen/Qwen3-Embedding-4B
+  dtype: torch.float32
+[W1108 00:10:37.563589313 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 4294967296 bytes (free: 1120403456, total: 34070134784).
+[W1108 00:10:38.182243398 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 4294967296 bytes (free: 3731357696, total: 34070134784).
+  XATO: OutOfMemoryError: CUDA out of memory. Tried to allocate 4.00 GiB. GPU 0 has a total capacity of 31.73 GiB of which 3.48 GiB is free. Including non-PyTorch memory, this process has 28.25 GiB memory in use. Of the allocated memory 25.61 GiB is allocated by PyTorch, and 2.27 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+
+> qwen3_0.6b_off Qwen/Qwen3-Embedding-0.6B
+  dtype: torch.float32
+  => nDCG@10=0.489  R@1=0.333  R@10=0.646  MRR@10=0.439  vaqt=452.8s
+
+> gemma2_ret google/embeddinggemma-2
+  dtype: torch.float32
+  => nDCG@10=0.529  R@1=0.390  R@10=0.666  MRR@10=0.485  vaqt=155.3s
+
+> e5_instruct_web intfloat/multilingual-e5-large-instruct
+  dtype: torch.float32
+  => nDCG@10=0.636  R@1=0.483  R@10=0.782  MRR@10=0.589  vaqt=123.3s
+
+=== Embedding modellar ===
+Model                   R@1       R@5      R@10   nDCG@10    MRR@10   vaqt(s)
+-----------------------------------------------------------------------------
+bge_m3                0.569     0.804     0.852     0.717     0.673     190.0
+arctic                0.566     0.803     0.855     0.715     0.670     191.7
+e5_instruct           0.501     0.735     0.789     0.649     0.604     123.0
+e5_instruct_web       0.483     0.728     0.782     0.636     0.589     123.3
+bm25_stem             0.455     0.703     0.760     0.609     0.561       9.4
+gte_ml_base           0.437     0.693     0.759     0.600     0.548      80.1
+nomic_v2_moe          0.406     0.666     0.732     0.570     0.518      76.5
+labse                 0.358     0.629     0.710     0.530     0.472      33.9
+gemma2_ret            0.390     0.609     0.666     0.529     0.485     155.3
+gemma2                0.361     0.592     0.648     0.507     0.461     154.9
+bm25                  0.353     0.592     0.653     0.503     0.455       8.8
+qwen3_0.6b_off        0.333     0.587     0.646     0.489     0.439     452.8
+me5_large             0.364     0.563     0.616     0.488     0.447     122.2
+gemma_300m            0.351     0.572     0.613     0.486     0.445     100.5
+qwen3_0.6b            0.331     0.579     0.637     0.485     0.436     453.3
+tfidf                 0.306     0.549     0.621     0.459     0.408      17.5
+e5_small_uz_512       0.277     0.518     0.577     0.428     0.380      17.6
+e5_small_uz           0.262     0.519     0.584     0.422     0.370      10.2
+arctic_m              0.264     0.509     0.558     0.414     0.368      80.7
+me5_base              0.295     0.483     0.536     0.413     0.374      39.7
+granite_278m          0.224     0.414     0.465     0.345     0.307      39.4
+minilm_uz             0.168     0.356     0.421     0.287     0.245      10.4
+minilm_uz_512         0.105     0.224     0.266     0.183     0.157      17.7
+
+Natijalar saqlandi: natija_uzrag/uzrag_v1_cyr_emb.json
+=== 00:23:06 reranker (bge): uzrag_v1_cyr
+Hujjatlar: 5885, savollar: 1200, qurilma: cuda
+
+> arctic Snowflake/snowflake-arctic-embed-l-v2.0
+  dtype: torch.float32
+  => nDCG@10=0.715  R@1=0.566  R@10=0.855  MRR@10=0.670  vaqt=191.9s
+
+=== Embedding modellar ===
+Model          R@1       R@5      R@10   nDCG@10    MRR@10   vaqt(s)
+--------------------------------------------------------------------
+arctic       0.566     0.803     0.855     0.715     0.670     191.9
+
+> reranker bge BAAI/bge-reranker-v2-m3
+  dtype: torch.float32
+  => nDCG@10=0.771  R@1=0.662  R@10=0.869  MRR@10=0.738  vaqt=639.2s  batch=20  xotira~2.8GB
+
+=== Rerankerlar (arctic top-20 ustida) ===
+Model                        R@1       R@5      R@10   nDCG@10    MRR@10   vaqt(s)
+----------------------------------------------------------------------------------
+arctic + bge               0.662     0.838     0.869     0.771     0.738     639.2
+arctic (rerankersiz)       0.566     0.803     0.855     0.715     0.670       0.0
+
+Natijalar saqlandi: natija_uzrag/uzrag_v1_cyr_rr_bge.json
+=== 00:37:24 TAYYOR

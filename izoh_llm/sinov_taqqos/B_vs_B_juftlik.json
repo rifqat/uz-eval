@@ -1,0 +1,37 @@
+{
+ "a": "izoh_llm/B",
+ "b": "izoh_llm/B_juftlik",
+ "n_common": 244,
+ "n_only_a": 0,
+ "n_only_b": 0,
+ "exact_agreement": 0.9262,
+ "kappa_3_linear": 0.839,
+ "kappa_binary_ge1": 0.7548,
+ "dist_a": {
+  "1": 24,
+  "0": 199,
+  "2": 21
+ },
+ "dist_b": {
+  "1": 24,
+  "0": 199,
+  "2": 21
+ },
+ "confusion_a_rows_b_cols": [
+  [
+   190,
+   9,
+   0
+  ],
+  [
+   9,
+   15,
+   0
+  ],
+  [
+   0,
+   0,
+   21
+  ]
+ ]
+}

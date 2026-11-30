@@ -1,0 +1,510 @@
+=== muhit: dgx-DGX-Station | 2026-11-09 17:44:44 | GPU=1 | HF_HOME=/raid/Projects/embedding_reranker_rag/hf_cache | OLLAMA_URL=http://127.0.0.1:11435
+1, Tesla V100-DGXS-32GB, 580.173.02, 32768 MiB, 10 MiB
+torch 2.14.1+cu126 | cuda 12.6 | transformers 5.22.1 | sentence-transformers 6.2.0
+=== o'tkazildi: mxbai_large belebele_uzn_rr_slow.json da bor (run_A dayoq hisoblangan)
+=== o'tkazildi: mxbai_large webfaq_uzb_rr_slow.json da bor (run_A dayoq hisoblangan)
+=== o'tkazildi (bor): natija_A/tarjima_uzn2rus_nllb600m.json
+=== o'tkazildi (bor): natija_A/tarjima_uzn2rus_nllb13b.json
+=== o'tkazildi (bor): natija_A/tarjima_uzn2rus_nllb33b.json
+=== o'tkazildi (bor): natija_A/tarjima_uzn2eng_nllb33b.json
+=== o'tkazildi (bor): natija_A/ikki_tilli_rus_nllb33b.json
+=== o'tkazildi (bor): natija_A/ikki_tilli_rus_gemma26b.json
+=== o'tkazildi (bor): natija_A/ikki_tilli_eng_nllb33b.json
+=== o'tkazildi (bor): natija_A/ikki_tilli_rus_human_dmt.json
+=== o'tkazildi (bor): natija_A/ikki_tilli_eng_human_dmt.json
+
+=== 17:45:04 RAG gemma4:26b tutun sinovi (5 savol)
+[closed gemma4:26b q=uzn_Latn] 5 savol, keshda 0, so'raladi 5
+  5/5 (2s)
+aniqlik 0.8000  95% CI [0.4000, 1.0000]  n=5/5  tahlil qilinmadi=0  qat'iy emas=0
+-> natija_rag/tutun_g26.jsonl, natija_rag/tutun_g26_summary.json
+
+=== 17:45:06 RAG gemma4:26b closed
+[closed gemma4:26b q=uzn_Latn] 900 savol, keshda 0, so'raladi 900
+  50/900 (13s)
+  100/900 (25s)
+  150/900 (39s)
+  200/900 (52s)
+  250/900 (65s)
+  300/900 (78s)
+  350/900 (92s)
+  400/900 (104s)
+  450/900 (118s)
+  500/900 (131s)
+  550/900 (144s)
+  600/900 (157s)
+  650/900 (170s)
+  700/900 (182s)
+  750/900 (196s)
+  800/900 (208s)
+  850/900 (222s)
+  900/900 (235s)
+aniqlik 0.4744  95% CI [0.4411, 0.5067]  n=900/900  tahlil qilinmadi=40  qat'iy emas=40
+-> natija_rag/g26_closed.jsonl, natija_rag/g26_closed_summary.json
+
+=== 17:49:01 RAG gemma4:26b oracle
+  to'plam tekshiruvi: 900/900 savol matni uzn_Latn qatorlari bilan bir xil
+[oracle gemma4:26b q=uzn_Latn ds=belebele_uzn.json] 900 savol, keshda 0, so'raladi 900
+  50/900 (20s)
+  100/900 (38s)
+  150/900 (58s)
+  200/900 (77s)
+  250/900 (95s)
+  300/900 (114s)
+  350/900 (133s)
+  400/900 (152s)
+  450/900 (171s)
+  500/900 (190s)
+  550/900 (209s)
+  600/900 (230s)
+  650/900 (249s)
+  700/900 (268s)
+  750/900 (289s)
+  800/900 (309s)
+  850/900 (328s)
+  900/900 (349s)
+aniqlik 0.8744  95% CI [0.8522, 0.8956]  n=900/900  tahlil qilinmadi=0  qat'iy emas=0
+  to'g'ri matn kontekstda: 1.000; aniqlik: bor 0.8744 (n=900), yo'q - (n=0)
+-> natija_rag/g26_oracle.jsonl, natija_rag/g26_oracle_summary.json
+
+=== 17:54:51 RAG gemma4:26b retrieval bm25 k=3
+  to'plam tekshiruvi: 900/900 savol matni uzn_Latn qatorlari bilan bir xil
+  natija tekshiruvi: 900 savol, 0 ta nomuvofiqlik
+[retrieval gemma4:26b q=uzn_Latn belebele_uzn_emb.json:embedders/bm25 k=3 ds=belebele_uzn.json] 900 savol, keshda 0, so'raladi 900
+  50/900 (35s)
+  100/900 (69s)
+  150/900 (105s)
+  200/900 (141s)
+  250/900 (177s)
+  300/900 (212s)
+  350/900 (248s)
+  400/900 (282s)
+  450/900 (317s)
+  500/900 (354s)
+  550/900 (390s)
+  600/900 (428s)
+  650/900 (463s)
+  700/900 (499s)
+  750/900 (537s)
+  800/900 (572s)
+  850/900 (609s)
+  900/900 (644s)
+aniqlik 0.6833  95% CI [0.6522, 0.7133]  n=900/900  tahlil qilinmadi=130  qat'iy emas=133
+  to'g'ri matn kontekstda: 0.733; aniqlik: bor 0.8758 (n=660), yo'q 0.1542 (n=240)
+-> natija_rag/g26_bm25_k3.jsonl, natija_rag/g26_bm25_k3_summary.json
+
+=== 18:05:35 RAG gemma4:26b retrieval arctic k=3
+  to'plam tekshiruvi: 900/900 savol matni uzn_Latn qatorlari bilan bir xil
+  natija tekshiruvi: 900 savol, 0 ta nomuvofiqlik
+[retrieval gemma4:26b q=uzn_Latn belebele_uzn_emb.json:embedders/arctic k=3 ds=belebele_uzn.json] 900 savol, keshda 0, so'raladi 900
+  50/900 (35s)
+  100/900 (70s)
+  150/900 (103s)
+  200/900 (138s)
+  250/900 (172s)
+  300/900 (206s)
+  350/900 (240s)
+  400/900 (273s)
+  450/900 (308s)
+  500/900 (343s)
+  550/900 (379s)
+  600/900 (415s)
+  650/900 (450s)
+  700/900 (485s)
+  750/900 (523s)
+  800/900 (560s)
+  850/900 (595s)
+  900/900 (632s)
+aniqlik 0.8033  95% CI [0.7767, 0.8289]  n=900/900  tahlil qilinmadi=47  qat'iy emas=52
+  to'g'ri matn kontekstda: 0.891; aniqlik: bor 0.8703 (n=802), yo'q 0.2551 (n=98)
+-> natija_rag/g26_arctic_k3.jsonl, natija_rag/g26_arctic_k3_summary.json
+
+=== 18:16:08 RAG gemma4:26b retrieval me5_large k=3
+  to'plam tekshiruvi: 900/900 savol matni uzn_Latn qatorlari bilan bir xil
+  natija tekshiruvi: 900 savol, 0 ta nomuvofiqlik
+[retrieval gemma4:26b q=uzn_Latn belebele_uzn_emb.json:embedders/me5_large k=3 ds=belebele_uzn.json] 900 savol, keshda 0, so'raladi 900
+  50/900 (35s)
+  100/900 (71s)
+  150/900 (107s)
+  200/900 (142s)
+  250/900 (178s)
+  300/900 (214s)
+  350/900 (249s)
+  400/900 (284s)
+  450/900 (320s)
+  500/900 (356s)
+  550/900 (395s)
+  600/900 (432s)
+  650/900 (468s)
+  700/900 (504s)
+  750/900 (543s)
+  800/900 (579s)
+  850/900 (616s)
+  900/900 (654s)
+aniqlik 0.7833  95% CI [0.7556, 0.8100]  n=900/900  tahlil qilinmadi=71  qat'iy emas=75
+  to'g'ri matn kontekstda: 0.874; aniqlik: bor 0.8717 (n=787), yo'q 0.1681 (n=113)
+-> natija_rag/g26_me5_large_k3.jsonl, natija_rag/g26_me5_large_k3_summary.json
+
+=== 18:27:02 RAG gemma4:26b retrieval arctic+bge k=1
+  to'plam tekshiruvi: 900/900 savol matni uzn_Latn qatorlari bilan bir xil
+  natija tekshiruvi: 900 savol, 0 ta nomuvofiqlik
+[retrieval gemma4:26b q=uzn_Latn belebele_uzn_rr_fast.json:rerankers/bge k=1 ds=belebele_uzn.json] 900 savol, keshda 0, so'raladi 900
+  50/900 (19s)
+  100/900 (38s)
+  150/900 (58s)
+  200/900 (78s)
+  250/900 (97s)
+  300/900 (117s)
+  350/900 (136s)
+  400/900 (156s)
+  450/900 (177s)
+  500/900 (196s)
+  550/900 (217s)
+  600/900 (237s)
+  650/900 (257s)
+  700/900 (277s)
+  750/900 (298s)
+  800/900 (318s)
+  850/900 (338s)
+  900/900 (360s)
+aniqlik 0.8233  95% CI [0.7978, 0.8478]  n=900/900  tahlil qilinmadi=27  qat'iy emas=28
+  to'g'ri matn kontekstda: 0.913; aniqlik: bor 0.8820 (n=822), yo'q 0.2051 (n=78)
+-> natija_rag/g26_arctic_bge_k1.jsonl, natija_rag/g26_arctic_bge_k1_summary.json
+
+=== 18:33:02 RAG gemma4:26b retrieval arctic+bge k=3
+  to'plam tekshiruvi: 900/900 savol matni uzn_Latn qatorlari bilan bir xil
+  natija tekshiruvi: 900 savol, 0 ta nomuvofiqlik
+[retrieval gemma4:26b q=uzn_Latn belebele_uzn_rr_fast.json:rerankers/bge k=3 ds=belebele_uzn.json] 900 savol, keshda 0, so'raladi 900
+  50/900 (36s)
+  100/900 (73s)
+  150/900 (107s)
+  200/900 (143s)
+  250/900 (177s)
+  300/900 (212s)
+  350/900 (247s)
+  400/900 (281s)
+  450/900 (316s)
+  500/900 (354s)
+  550/900 (388s)
+  600/900 (425s)
+  650/900 (462s)
+  700/900 (497s)
+  750/900 (536s)
+  800/900 (573s)
+  850/900 (610s)
+  900/900 (647s)
+aniqlik 0.8222  95% CI [0.7956, 0.8467]  n=900/900  tahlil qilinmadi=25  qat'iy emas=28
+  to'g'ri matn kontekstda: 0.943; aniqlik: bor 0.8598 (n=849), yo'q 0.1961 (n=51)
+-> natija_rag/g26_arctic_bge_k3.jsonl, natija_rag/g26_arctic_bge_k3_summary.json
+
+=== 18:43:50 RAG gemma4:26b juftlab solishtirish (har biri arctic+bge k=3 bilan; Holm shu 6 taqqoslash bo'yicha)
+A = natija_rag/g26_arctic_bge_k3.jsonl  [retrieval gemma4:26b q=uzn_Latn belebele_uzn_rr_fast.json:rerankers/bge k=3 ds=belebele_uzn.json]
+B = natija_rag/g26_oracle.jsonl  [oracle gemma4:26b q=uzn_Latn ds=belebele_uzn.json]
+  n=900  aniqlik A=0.8222  B=0.8744  A-B=-0.0522  95% CI [-0.0722, -0.0333]  klaster [-0.0722, -0.0333]
+  A to'g'ri/B xato=18  A xato/B to'g'ri=65  McNemar aniq p=2.105e-07  Holm p=8.422e-07 (oila: 6)
+A = natija_rag/g26_arctic_bge_k3.jsonl  [retrieval gemma4:26b q=uzn_Latn belebele_uzn_rr_fast.json:rerankers/bge k=3 ds=belebele_uzn.json]
+B = natija_rag/g26_closed.jsonl  [closed gemma4:26b q=uzn_Latn]
+  n=900  aniqlik A=0.8222  B=0.4744  A-B=+0.3478  95% CI [+0.3089, +0.3856]  klaster [+0.3091, +0.3860]
+  A to'g'ri/B xato=364  A xato/B to'g'ri=51  McNemar aniq p=2.38e-59  Holm p=1.428e-58 (oila: 6)
+A = natija_rag/g26_arctic_bge_k3.jsonl  [retrieval gemma4:26b q=uzn_Latn belebele_uzn_rr_fast.json:rerankers/bge k=3 ds=belebele_uzn.json]
+B = natija_rag/g26_bm25_k3.jsonl  [retrieval gemma4:26b q=uzn_Latn belebele_uzn_emb.json:embedders/bm25 k=3 ds=belebele_uzn.json]
+  n=900  aniqlik A=0.8222  B=0.6833  A-B=+0.1389  95% CI [+0.1100, +0.1678]  klaster [+0.1094, +0.1687]
+  A to'g'ri/B xato=160  A xato/B to'g'ri=35  McNemar aniq p=2.7e-20  Holm p=1.35e-19 (oila: 6)
+A = natija_rag/g26_arctic_bge_k3.jsonl  [retrieval gemma4:26b q=uzn_Latn belebele_uzn_rr_fast.json:rerankers/bge k=3 ds=belebele_uzn.json]
+B = natija_rag/g26_arctic_k3.jsonl  [retrieval gemma4:26b q=uzn_Latn belebele_uzn_emb.json:embedders/arctic k=3 ds=belebele_uzn.json]
+  n=900  aniqlik A=0.8222  B=0.8033  A-B=+0.0189  95% CI [+0.0011, +0.0378]  klaster [+0.0011, +0.0369]
+  A to'g'ri/B xato=43  A xato/B to'g'ri=26  McNemar aniq p=0.05329  Holm p=0.1066 (oila: 6)
+A = natija_rag/g26_arctic_bge_k3.jsonl  [retrieval gemma4:26b q=uzn_Latn belebele_uzn_rr_fast.json:rerankers/bge k=3 ds=belebele_uzn.json]
+B = natija_rag/g26_me5_large_k3.jsonl  [retrieval gemma4:26b q=uzn_Latn belebele_uzn_emb.json:embedders/me5_large k=3 ds=belebele_uzn.json]
+  n=900  aniqlik A=0.8222  B=0.7833  A-B=+0.0389  95% CI [+0.0189, +0.0600]  klaster [+0.0179, +0.0595]
+  A to'g'ri/B xato=63  A xato/B to'g'ri=28  McNemar aniq p=0.0003128  Holm p=0.0009385 (oila: 6)
+A = natija_rag/g26_arctic_bge_k3.jsonl  [retrieval gemma4:26b q=uzn_Latn belebele_uzn_rr_fast.json:rerankers/bge k=3 ds=belebele_uzn.json]
+B = natija_rag/g26_arctic_bge_k1.jsonl  [retrieval gemma4:26b q=uzn_Latn belebele_uzn_rr_fast.json:rerankers/bge k=1 ds=belebele_uzn.json]
+  n=900  aniqlik A=0.8222  B=0.8233  A-B=-0.0011  95% CI [-0.0189, +0.0167]  klaster [-0.0201, +0.0177]
+  A to'g'ri/B xato=35  A xato/B to'g'ri=36  McNemar aniq p=1  Holm p=1 (oila: 6)
+-> natija_rag/g26_taqqos.json
+
+=== 18:44:09 RAG gemma4:e4b tutun sinovi (5 savol)
+[closed gemma4:e4b q=uzn_Latn] 5 savol, keshda 0, so'raladi 5
+  5/5 (1s)
+aniqlik 0.2000  95% CI [0.0000, 0.6000]  n=5/5  tahlil qilinmadi=0  qat'iy emas=0
+-> natija_rag/tutun_ge4.jsonl, natija_rag/tutun_ge4_summary.json
+
+=== 18:44:10 RAG gemma4:e4b closed
+[closed gemma4:e4b q=uzn_Latn] 900 savol, keshda 0, so'raladi 900
+  50/900 (7s)
+  100/900 (13s)
+  150/900 (20s)
+  200/900 (27s)
+  250/900 (34s)
+  300/900 (40s)
+  350/900 (47s)
+  400/900 (54s)
+  450/900 (61s)
+  500/900 (67s)
+  550/900 (74s)
+  600/900 (81s)
+  650/900 (88s)
+  700/900 (95s)
+  750/900 (102s)
+  800/900 (109s)
+  850/900 (116s)
+  900/900 (123s)
+aniqlik 0.4133  95% CI [0.3822, 0.4456]  n=900/900  tahlil qilinmadi=0  qat'iy emas=0
+-> natija_rag/ge4_closed.jsonl, natija_rag/ge4_closed_summary.json
+
+=== 18:46:14 RAG gemma4:e4b oracle
+  to'plam tekshiruvi: 900/900 savol matni uzn_Latn qatorlari bilan bir xil
+[oracle gemma4:e4b q=uzn_Latn ds=belebele_uzn.json] 900 savol, keshda 0, so'raladi 900
+  50/900 (9s)
+  100/900 (18s)
+  150/900 (27s)
+  200/900 (36s)
+  250/900 (45s)
+  300/900 (54s)
+  350/900 (62s)
+  400/900 (71s)
+  450/900 (79s)
+  500/900 (88s)
+  550/900 (97s)
+  600/900 (106s)
+  650/900 (115s)
+  700/900 (124s)
+  750/900 (133s)
+  800/900 (142s)
+  850/900 (151s)
+  900/900 (160s)
+aniqlik 0.7489  95% CI [0.7200, 0.7767]  n=900/900  tahlil qilinmadi=0  qat'iy emas=0
+  to'g'ri matn kontekstda: 1.000; aniqlik: bor 0.7489 (n=900), yo'q - (n=0)
+-> natija_rag/ge4_oracle.jsonl, natija_rag/ge4_oracle_summary.json
+
+=== 18:48:54 RAG gemma4:e4b retrieval bm25 k=3
+  to'plam tekshiruvi: 900/900 savol matni uzn_Latn qatorlari bilan bir xil
+  natija tekshiruvi: 900 savol, 0 ta nomuvofiqlik
+[retrieval gemma4:e4b q=uzn_Latn belebele_uzn_emb.json:embedders/bm25 k=3 ds=belebele_uzn.json] 900 savol, keshda 0, so'raladi 900
+  50/900 (14s)
+  100/900 (27s)
+  150/900 (41s)
+  200/900 (55s)
+  250/900 (69s)
+  300/900 (83s)
+  350/900 (97s)
+  400/900 (110s)
+  450/900 (124s)
+  500/900 (137s)
+  550/900 (151s)
+  600/900 (164s)
+  650/900 (178s)
+  700/900 (192s)
+  750/900 (206s)
+  800/900 (219s)
+  850/900 (233s)
+  900/900 (247s)
+aniqlik 0.6067  95% CI [0.5744, 0.6389]  n=900/900  tahlil qilinmadi=0  qat'iy emas=0
+  to'g'ri matn kontekstda: 0.733; aniqlik: bor 0.7091 (n=660), yo'q 0.3250 (n=240)
+-> natija_rag/ge4_bm25_k3.jsonl, natija_rag/ge4_bm25_k3_summary.json
+
+=== 18:53:02 RAG gemma4:e4b retrieval arctic k=3
+  to'plam tekshiruvi: 900/900 savol matni uzn_Latn qatorlari bilan bir xil
+  natija tekshiruvi: 900 savol, 0 ta nomuvofiqlik
+[retrieval gemma4:e4b q=uzn_Latn belebele_uzn_emb.json:embedders/arctic k=3 ds=belebele_uzn.json] 900 savol, keshda 0, so'raladi 900
+  50/900 (13s)
+  100/900 (26s)
+  150/900 (39s)
+  200/900 (52s)
+  250/900 (65s)
+  300/900 (78s)
+  350/900 (91s)
+  400/900 (103s)
+  450/900 (117s)
+  500/900 (130s)
+  550/900 (144s)
+  600/900 (157s)
+  650/900 (171s)
+  700/900 (184s)
+  750/900 (199s)
+  800/900 (213s)
+  850/900 (226s)
+  900/900 (241s)
+aniqlik 0.6611  95% CI [0.6300, 0.6922]  n=900/900  tahlil qilinmadi=0  qat'iy emas=0
+  to'g'ri matn kontekstda: 0.891; aniqlik: bor 0.7070 (n=802), yo'q 0.2857 (n=98)
+-> natija_rag/ge4_arctic_k3.jsonl, natija_rag/ge4_arctic_k3_summary.json
+
+=== 18:57:03 RAG gemma4:e4b retrieval me5_large k=3
+  to'plam tekshiruvi: 900/900 savol matni uzn_Latn qatorlari bilan bir xil
+  natija tekshiruvi: 900 savol, 0 ta nomuvofiqlik
+[retrieval gemma4:e4b q=uzn_Latn belebele_uzn_emb.json:embedders/me5_large k=3 ds=belebele_uzn.json] 900 savol, keshda 0, so'raladi 900
+  50/900 (13s)
+  100/900 (27s)
+  150/900 (40s)
+  200/900 (54s)
+  250/900 (67s)
+  300/900 (80s)
+  350/900 (93s)
+  400/900 (106s)
+  450/900 (120s)
+  500/900 (134s)
+  550/900 (148s)
+  600/900 (163s)
+  650/900 (176s)
+  700/900 (190s)
+  750/900 (204s)
+  800/900 (218s)
+  850/900 (232s)
+  900/900 (246s)
+aniqlik 0.6644  95% CI [0.6333, 0.6956]  n=900/900  tahlil qilinmadi=0  qat'iy emas=0
+  to'g'ri matn kontekstda: 0.874; aniqlik: bor 0.7128 (n=787), yo'q 0.3274 (n=113)
+-> natija_rag/ge4_me5_large_k3.jsonl, natija_rag/ge4_me5_large_k3_summary.json
+
+=== 19:01:09 RAG gemma4:e4b retrieval arctic+bge k=1
+  to'plam tekshiruvi: 900/900 savol matni uzn_Latn qatorlari bilan bir xil
+  natija tekshiruvi: 900 savol, 0 ta nomuvofiqlik
+[retrieval gemma4:e4b q=uzn_Latn belebele_uzn_rr_fast.json:rerankers/bge k=1 ds=belebele_uzn.json] 900 savol, keshda 0, so'raladi 900
+  50/900 (9s)
+  100/900 (18s)
+  150/900 (27s)
+  200/900 (36s)
+  250/900 (44s)
+  300/900 (53s)
+  350/900 (62s)
+  400/900 (70s)
+  450/900 (79s)
+  500/900 (88s)
+  550/900 (97s)
+  600/900 (106s)
+  650/900 (115s)
+  700/900 (124s)
+  750/900 (134s)
+  800/900 (143s)
+  850/900 (152s)
+  900/900 (161s)
+aniqlik 0.7233  95% CI [0.6933, 0.7522]  n=900/900  tahlil qilinmadi=0  qat'iy emas=0
+  to'g'ri matn kontekstda: 0.913; aniqlik: bor 0.7603 (n=822), yo'q 0.3333 (n=78)
+-> natija_rag/ge4_arctic_bge_k1.jsonl, natija_rag/ge4_arctic_bge_k1_summary.json
+
+=== 19:03:51 RAG gemma4:e4b retrieval arctic+bge k=3
+  to'plam tekshiruvi: 900/900 savol matni uzn_Latn qatorlari bilan bir xil
+  natija tekshiruvi: 900 savol, 0 ta nomuvofiqlik
+[retrieval gemma4:e4b q=uzn_Latn belebele_uzn_rr_fast.json:rerankers/bge k=3 ds=belebele_uzn.json] 900 savol, keshda 0, so'raladi 900
+  50/900 (13s)
+  100/900 (27s)
+  150/900 (40s)
+  200/900 (54s)
+  250/900 (66s)
+  300/900 (79s)
+  350/900 (92s)
+  400/900 (105s)
+  450/900 (118s)
+  500/900 (132s)
+  550/900 (145s)
+  600/900 (159s)
+  650/900 (172s)
+  700/900 (186s)
+  750/900 (200s)
+  800/900 (214s)
+  850/900 (229s)
+  900/900 (242s)
+aniqlik 0.6800  95% CI [0.6500, 0.7100]  n=900/900  tahlil qilinmadi=0  qat'iy emas=0
+  to'g'ri matn kontekstda: 0.943; aniqlik: bor 0.7020 (n=849), yo'q 0.3137 (n=51)
+-> natija_rag/ge4_arctic_bge_k3.jsonl, natija_rag/ge4_arctic_bge_k3_summary.json
+
+=== 19:07:54 RAG gemma4:e4b juftlab solishtirish (har biri arctic+bge k=3 bilan; Holm shu 6 taqqoslash bo'yicha)
+A = natija_rag/ge4_arctic_bge_k3.jsonl  [retrieval gemma4:e4b q=uzn_Latn belebele_uzn_rr_fast.json:rerankers/bge k=3 ds=belebele_uzn.json]
+B = natija_rag/ge4_oracle.jsonl  [oracle gemma4:e4b q=uzn_Latn ds=belebele_uzn.json]
+  n=900  aniqlik A=0.6800  B=0.7489  A-B=-0.0689  95% CI [-0.0911, -0.0467]  klaster [-0.0906, -0.0474]
+  A to'g'ri/B xato=23  A xato/B to'g'ri=85  McNemar aniq p=1.52e-09  Holm p=7.599e-09 (oila: 6)
+A = natija_rag/ge4_arctic_bge_k3.jsonl  [retrieval gemma4:e4b q=uzn_Latn belebele_uzn_rr_fast.json:rerankers/bge k=3 ds=belebele_uzn.json]
+B = natija_rag/ge4_closed.jsonl  [closed gemma4:e4b q=uzn_Latn]
+  n=900  aniqlik A=0.6800  B=0.4133  A-B=+0.2667  95% CI [+0.2267, +0.3067]  klaster [+0.2263, +0.3077]
+  A to'g'ri/B xato=318  A xato/B to'g'ri=78  McNemar aniq p=1.771e-35  Holm p=1.063e-34 (oila: 6)
+A = natija_rag/ge4_arctic_bge_k3.jsonl  [retrieval gemma4:e4b q=uzn_Latn belebele_uzn_rr_fast.json:rerankers/bge k=3 ds=belebele_uzn.json]
+B = natija_rag/ge4_bm25_k3.jsonl  [retrieval gemma4:e4b q=uzn_Latn belebele_uzn_emb.json:embedders/bm25 k=3 ds=belebele_uzn.json]
+  n=900  aniqlik A=0.6800  B=0.6067  A-B=+0.0733  95% CI [+0.0455, +0.1011]  klaster [+0.0454, +0.1007]
+  A to'g'ri/B xato=119  A xato/B to'g'ri=53  McNemar aniq p=5.278e-07  Holm p=2.111e-06 (oila: 6)
+A = natija_rag/ge4_arctic_bge_k3.jsonl  [retrieval gemma4:e4b q=uzn_Latn belebele_uzn_rr_fast.json:rerankers/bge k=3 ds=belebele_uzn.json]
+B = natija_rag/ge4_arctic_k3.jsonl  [retrieval gemma4:e4b q=uzn_Latn belebele_uzn_emb.json:embedders/arctic k=3 ds=belebele_uzn.json]
+  n=900  aniqlik A=0.6800  B=0.6611  A-B=+0.0189  95% CI [-0.0011, +0.0389]  klaster [+0.0000, +0.0379]
+  A to'g'ri/B xato=50  A xato/B to'g'ri=33  McNemar aniq p=0.07842  Holm p=0.1568 (oila: 6)
+A = natija_rag/ge4_arctic_bge_k3.jsonl  [retrieval gemma4:e4b q=uzn_Latn belebele_uzn_rr_fast.json:rerankers/bge k=3 ds=belebele_uzn.json]
+B = natija_rag/ge4_me5_large_k3.jsonl  [retrieval gemma4:e4b q=uzn_Latn belebele_uzn_emb.json:embedders/me5_large k=3 ds=belebele_uzn.json]
+  n=900  aniqlik A=0.6800  B=0.6644  A-B=+0.0156  95% CI [-0.0056, +0.0367]  klaster [-0.0066, +0.0378]
+  A to'g'ri/B xato=55  A xato/B to'g'ri=41  McNemar aniq p=0.1843  Holm p=0.1843 (oila: 6)
+A = natija_rag/ge4_arctic_bge_k3.jsonl  [retrieval gemma4:e4b q=uzn_Latn belebele_uzn_rr_fast.json:rerankers/bge k=3 ds=belebele_uzn.json]
+B = natija_rag/ge4_arctic_bge_k1.jsonl  [retrieval gemma4:e4b q=uzn_Latn belebele_uzn_rr_fast.json:rerankers/bge k=1 ds=belebele_uzn.json]
+  n=900  aniqlik A=0.6800  B=0.7233  A-B=-0.0433  95% CI [-0.0656, -0.0222]  klaster [-0.0650, -0.0212]
+  A to'g'ri/B xato=32  A xato/B to'g'ri=71  McNemar aniq p=0.0001532  Holm p=0.0004597 (oila: 6)
+-> natija_rag/ge4_taqqos.json
+
+=== 19:08:06 RAG generatorlar taqqosi: gemma4:26b - gemma4:e4b (7 sozlama, Holm)
+A = natija_rag/g26_closed.jsonl  [closed gemma4:26b q=uzn_Latn]
+B = natija_rag/ge4_closed.jsonl  [closed gemma4:e4b q=uzn_Latn]
+  n=900  aniqlik A=0.4744  B=0.4133  A-B=+0.0611  95% CI [+0.0244, +0.0989]  klaster [+0.0231, +0.0980]
+  A to'g'ri/B xato=175  A xato/B to'g'ri=120  McNemar aniq p=0.001622  Holm p=0.001622 (oila: 7)
+A = natija_rag/g26_oracle.jsonl  [oracle gemma4:26b q=uzn_Latn ds=belebele_uzn.json]
+B = natija_rag/ge4_oracle.jsonl  [oracle gemma4:e4b q=uzn_Latn ds=belebele_uzn.json]
+  n=900  aniqlik A=0.8744  B=0.7489  A-B=+0.1256  95% CI [+0.0978, +0.1533]  klaster [+0.0972, +0.1543]
+  A to'g'ri/B xato=145  A xato/B to'g'ri=32  McNemar aniq p=2.205e-18  Holm p=1.103e-17 (oila: 7)
+A = natija_rag/g26_bm25_k3.jsonl  [retrieval gemma4:26b q=uzn_Latn belebele_uzn_emb.json:embedders/bm25 k=3 ds=belebele_uzn.json]
+B = natija_rag/ge4_bm25_k3.jsonl  [retrieval gemma4:e4b q=uzn_Latn belebele_uzn_emb.json:embedders/bm25 k=3 ds=belebele_uzn.json]
+  n=900  aniqlik A=0.6833  B=0.6067  A-B=+0.0767  95% CI [+0.0433, +0.1100]  klaster [+0.0442, +0.1086]
+  A to'g'ri/B xato=154  A xato/B to'g'ri=85  McNemar aniq p=9.531e-06  Holm p=1.906e-05 (oila: 7)
+A = natija_rag/g26_arctic_k3.jsonl  [retrieval gemma4:26b q=uzn_Latn belebele_uzn_emb.json:embedders/arctic k=3 ds=belebele_uzn.json]
+B = natija_rag/ge4_arctic_k3.jsonl  [retrieval gemma4:e4b q=uzn_Latn belebele_uzn_emb.json:embedders/arctic k=3 ds=belebele_uzn.json]
+  n=900  aniqlik A=0.8033  B=0.6611  A-B=+0.1422  95% CI [+0.1111, +0.1733]  klaster [+0.1112, +0.1735]
+  A to'g'ri/B xato=173  A xato/B to'g'ri=45  McNemar aniq p=6.85e-19  Holm p=4.11e-18 (oila: 7)
+A = natija_rag/g26_me5_large_k3.jsonl  [retrieval gemma4:26b q=uzn_Latn belebele_uzn_emb.json:embedders/me5_large k=3 ds=belebele_uzn.json]
+B = natija_rag/ge4_me5_large_k3.jsonl  [retrieval gemma4:e4b q=uzn_Latn belebele_uzn_emb.json:embedders/me5_large k=3 ds=belebele_uzn.json]
+  n=900  aniqlik A=0.7833  B=0.6644  A-B=+0.1189  95% CI [+0.0878, +0.1500]  klaster [+0.0864, +0.1508]
+  A to'g'ri/B xato=160  A xato/B to'g'ri=53  McNemar aniq p=1.127e-13  Holm p=4.506e-13 (oila: 7)
+A = natija_rag/g26_arctic_bge_k1.jsonl  [retrieval gemma4:26b q=uzn_Latn belebele_uzn_rr_fast.json:rerankers/bge k=1 ds=belebele_uzn.json]
+B = natija_rag/ge4_arctic_bge_k1.jsonl  [retrieval gemma4:e4b q=uzn_Latn belebele_uzn_rr_fast.json:rerankers/bge k=1 ds=belebele_uzn.json]
+  n=900  aniqlik A=0.8233  B=0.7233  A-B=+0.1000  95% CI [+0.0711, +0.1289]  klaster [+0.0712, +0.1282]
+  A to'g'ri/B xato=135  A xato/B to'g'ri=45  McNemar aniq p=1.209e-11  Holm p=3.628e-11 (oila: 7)
+A = natija_rag/g26_arctic_bge_k3.jsonl  [retrieval gemma4:26b q=uzn_Latn belebele_uzn_rr_fast.json:rerankers/bge k=3 ds=belebele_uzn.json]
+B = natija_rag/ge4_arctic_bge_k3.jsonl  [retrieval gemma4:e4b q=uzn_Latn belebele_uzn_rr_fast.json:rerankers/bge k=3 ds=belebele_uzn.json]
+  n=900  aniqlik A=0.8222  B=0.6800  A-B=+0.1422  95% CI [+0.1122, +0.1722]  klaster [+0.1116, +0.1723]
+  A to'g'ri/B xato=168  A xato/B to'g'ri=40  McNemar aniq p=7.43e-20  Holm p=5.201e-19 (oila: 7)
+-> natija_rag/g26_minus_ge4.json
+
+=== 19:08:20 RAG farqlar farqi: (e4b foydasi) - (26b foydasi), 6 sozlama, Holm
+A = gemma4:26b, B = gemma4:e4b; DiD = (B1 - B0) - (A1 - A0), mutlaq aniqlik punktlari
+  bazaviy: A0 = natija_rag/g26_closed.jsonl [closed gemma4:26b q=uzn_Latn]
+           B0 = natija_rag/ge4_closed.jsonl
+- g26_oracle.jsonl | ge4_oracle.jsonl  n=900
+    aniqlik A1=0.8744 A0=0.4744 B1=0.7489 B0=0.4133
+    foyda A=+0.4000 [+0.3644, +0.4356]  B=+0.3356 [+0.2967, +0.3733]
+    DiD=-0.0644 [-0.1089, -0.0189] klaster [-0.1104, -0.0188]  p=0.005799  Holm p=0.0232
+    bo'sh joyga nisbatan foyda A=+0.761 B=+0.572 DiD=-0.189 [-0.2422, -0.1370]
+    o'tishlar: A tuzatdi 385/473 buzdi 25/427; B tuzatdi 355/528 buzdi 53/372
+- g26_bm25_k3.jsonl | ge4_bm25_k3.jsonl  n=900
+    aniqlik A1=0.6833 A0=0.4744 B1=0.6067 B0=0.4133
+    foyda A=+0.2089 [+0.1678, +0.2489]  B=+0.1933 [+0.1522, +0.2344]
+    DiD=-0.0156 [-0.0622, +0.0333] klaster [-0.0631, +0.0328]  p=0.5501  Holm p=0.5501
+    bo'sh joyga nisbatan foyda A=+0.397 B=+0.330 DiD=-0.068 [-0.1380, +0.0044]
+    o'tishlar: A tuzatdi 288/473 buzdi 100/427; B tuzatdi 280/528 buzdi 106/372
+- g26_arctic_k3.jsonl | ge4_arctic_k3.jsonl  n=900
+    aniqlik A1=0.8033 A0=0.4744 B1=0.6611 B0=0.4133
+    foyda A=+0.3289 [+0.2900, +0.3678]  B=+0.2478 [+0.2067, +0.2878]
+    DiD=-0.0811 [-0.1289, -0.0333] klaster [-0.1278, -0.0333]  p=0.0007999  Holm p=0.0048
+    bo'sh joyga nisbatan foyda A=+0.626 B=+0.422 DiD=-0.203 [-0.2678, -0.1402]
+    o'tishlar: A tuzatdi 354/473 buzdi 58/427; B tuzatdi 310/528 buzdi 87/372
+- g26_me5_large_k3.jsonl | ge4_me5_large_k3.jsonl  n=900
+    aniqlik A1=0.7833 A0=0.4744 B1=0.6644 B0=0.4133
+    foyda A=+0.3089 [+0.2700, +0.3478]  B=+0.2511 [+0.2111, +0.2911]
+    DiD=-0.0578 [-0.1056, -0.0100] klaster [-0.1061, -0.0078]  p=0.0168  Holm p=0.05039
+    bo'sh joyga nisbatan foyda A=+0.588 B=+0.428 DiD=-0.160 [-0.2238, -0.0960]
+    o'tishlar: A tuzatdi 344/473 buzdi 66/427; B tuzatdi 311/528 buzdi 85/372
+- g26_arctic_bge_k1.jsonl | ge4_arctic_bge_k1.jsonl  n=900
+    aniqlik A1=0.8233 A0=0.4744 B1=0.7233 B0=0.4133
+    foyda A=+0.3489 [+0.3122, +0.3856]  B=+0.3100 [+0.2711, +0.3478]
+    DiD=-0.0389 [-0.0844, +0.0067] klaster [-0.0839, +0.0067]  p=0.1011  Holm p=0.2022
+    bo'sh joyga nisbatan foyda A=+0.664 B=+0.528 DiD=-0.135 [-0.1910, -0.0798]
+    o'tishlar: A tuzatdi 360/473 buzdi 46/427; B tuzatdi 342/528 buzdi 63/372
+- g26_arctic_bge_k3.jsonl | ge4_arctic_bge_k3.jsonl  n=900
+    aniqlik A1=0.8222 A0=0.4744 B1=0.6800 B0=0.4133
+    foyda A=+0.3478 [+0.3089, +0.3856]  B=+0.2667 [+0.2267, +0.3067]
+    DiD=-0.0811 [-0.1289, -0.0333] klaster [-0.1294, -0.0315]  p=0.0011  Holm p=0.005499
+    bo'sh joyga nisbatan foyda A=+0.662 B=+0.455 DiD=-0.207 [-0.2695, -0.1466]
+    o'tishlar: A tuzatdi 364/473 buzdi 51/427; B tuzatdi 318/528 buzdi 78/372
+-> natija_rag/farq_ge4_minus_g26.json
+=== 19:08:35 TAYYOR

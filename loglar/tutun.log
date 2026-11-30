@@ -1,0 +1,275 @@
+
+=== Tutun sinovi: 26 embedder + 7 reranker, uz_eval_sample.json, GPU 1
+=== muhit: dgx-DGX-Station | 2026-11-07 08:53:37 | GPU=1 | HF_HOME=/raid/Projects/embedding_reranker_rag/hf_cache | OLLAMA_URL=http://127.0.0.1:11435
+1, Tesla V100-DGXS-32GB, 580.173.02, 32768 MiB, 10 MiB
+torch 2.14.1+cu126 | cuda 12.6 | transformers 5.22.1 | sentence-transformers 6.2.0
+Hujjatlar: 30, savollar: 20, qurilma: cuda
+
+> tfidf 
+  => nDCG@10=0.293  R@1=0.150  R@10=0.400  MRR@10=0.257  vaqt=0.0s
+
+> bm25 
+  => nDCG@10=0.292  R@1=0.150  R@10=0.400  MRR@10=0.256  vaqt=0.0s
+
+> bm25_stem 
+  => nDCG@10=0.660  R@1=0.500  R@10=0.800  MRR@10=0.614  vaqt=0.0s
+
+> arctic Snowflake/snowflake-arctic-embed-l-v2.0
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/Snowflake/snowflake-arctic-embed-l-v2.0: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'Snowflake/snowflake-arctic-embed-l-v2.0'.
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 4565.51it/s]
+  dtype: torch.float32
+  => nDCG@10=0.957  R@1=0.900  R@10=1.000  MRR@10=0.942  vaqt=0.1s
+
+> e5_instruct intfloat/multilingual-e5-large-instruct
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/intfloat/multilingual-e5-large-instruct: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'intfloat/multilingual-e5-large-instruct'.
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights:   1%|▏         | 5/391 [00:00<00:07, 48.57it/s]Loading weights:  86%|████████▌ | 337/391 [00:00<00:00, 1937.00it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 1674.33it/s]
+  dtype: torch.float32
+  => nDCG@10=0.945  R@1=0.850  R@10=1.000  MRR@10=0.925  vaqt=0.1s
+
+> qwen3_4b Qwen/Qwen3-Embedding-4B
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/Qwen/Qwen3-Embedding-4B: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'Qwen/Qwen3-Embedding-4B'.
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   9%|▉         | 36/398 [00:00<00:02, 179.30it/s]Loading weights:  17%|█▋        | 69/398 [00:00<00:01, 220.18it/s]Loading weights:  26%|██▌       | 104/398 [00:00<00:01, 263.56it/s]Loading weights:  37%|███▋      | 146/398 [00:00<00:00, 300.79it/s]Loading weights:  47%|████▋     | 189/398 [00:00<00:00, 340.01it/s]Loading weights:  57%|█████▋    | 225/398 [00:00<00:00, 275.29it/s]Loading weights:  67%|██████▋   | 267/398 [00:00<00:00, 304.48it/s]Loading weights:  76%|███████▌  | 302/398 [00:01<00:00, 309.20it/s]Loading weights:  86%|████████▋ | 344/398 [00:01<00:00, 331.91it/s]Loading weights:  97%|█████████▋| 385/398 [00:01<00:00, 343.97it/s]Loading weights: 100%|██████████| 398/398 [00:01<00:00, 311.32it/s]
+  dtype: torch.float32
+  => nDCG@10=0.938  R@1=0.850  R@10=1.000  MRR@10=0.917  vaqt=1.5s
+
+> qwen3_0.6b Qwen/Qwen3-Embedding-0.6B
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/Qwen/Qwen3-Embedding-0.6B: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'Qwen/Qwen3-Embedding-0.6B'.
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]Loading weights:  86%|████████▌ | 267/310 [00:00<00:00, 2669.67it/s]Loading weights: 100%|██████████| 310/310 [00:00<00:00, 2710.89it/s]
+  dtype: torch.float32
+  => nDCG@10=0.722  R@1=0.500  R@10=0.900  MRR@10=0.664  vaqt=0.3s
+
+> e5_small_uz sukhrobnurali/uzbek-e5-small
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/sukhrobnurali/uzbek-e5-small: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'sukhrobnurali/uzbek-e5-small'.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 3989.76it/s]
+  dtype: torch.float32
+  => nDCG@10=0.876  R@1=0.750  R@10=0.950  MRR@10=0.850  vaqt=0.1s
+
+> gemma2 google/embeddinggemma-2
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/google/embeddinggemma-2: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'google/embeddinggemma-2'.
+Loading weights:   0%|          | 0/413 [00:00<?, ?it/s]Loading weights:  72%|███████▏  | 296/413 [00:00<00:00, 2956.69it/s]Loading weights: 100%|██████████| 413/413 [00:00<00:00, 2766.85it/s]
+  dtype: torch.float32
+  => nDCG@10=0.608  R@1=0.300  R@10=0.850  MRR@10=0.527  vaqt=0.3s
+
+> bge_m3 BAAI/bge-m3
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/BAAI/bge-m3: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'BAAI/bge-m3'.
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 13033.35it/s]
+  dtype: torch.float32
+  => nDCG@10=0.982  R@1=0.950  R@10=1.000  MRR@10=0.975  vaqt=0.1s
+
+> labse sentence-transformers/LaBSE
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/sentence-transformers/LaBSE: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'sentence-transformers/LaBSE'.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4508.25it/s]
+  dtype: torch.float32
+  => nDCG@10=0.863  R@1=0.750  R@10=0.950  MRR@10=0.833  vaqt=0.1s
+
+> me5_large intfloat/multilingual-e5-large
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/intfloat/multilingual-e5-large: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'intfloat/multilingual-e5-large'.
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights:  99%|█████████▉| 389/391 [00:00<00:00, 3883.68it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 3881.88it/s]
+  dtype: torch.float32
+  => nDCG@10=0.883  R@1=0.700  R@10=1.000  MRR@10=0.842  vaqt=0.1s
+
+> me5_base intfloat/multilingual-e5-base
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/intfloat/multilingual-e5-base: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'intfloat/multilingual-e5-base'.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 5078.56it/s]
+  dtype: torch.float32
+  => nDCG@10=0.834  R@1=0.650  R@10=1.000  MRR@10=0.780  vaqt=0.1s
+
+> gte_ml_base Alibaba-NLP/gte-multilingual-base
+Loading weights:   0%|          | 0/136 [00:00<?, ?it/s]Loading weights:   3%|▎         | 4/136 [00:00<00:04, 31.42it/s]Loading weights: 100%|██████████| 136/136 [00:00<00:00, 978.29it/s]
+[transformers] [1mGteModel LOAD REPORT[0m from: Alibaba-NLP/gte-multilingual-base
+Key               | Status     |  | 
+------------------+------------+--+-
+classifier.bias   | UNEXPECTED |  | 
+classifier.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+  dtype: torch.float32
+  => nDCG@10=0.705  R@1=0.450  R@10=0.950  MRR@10=0.625  vaqt=0.1s
+
+> granite_278m ibm-granite/granite-embedding-278m-multilingual
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/ibm-granite/granite-embedding-278m-multilingual: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'ibm-granite/granite-embedding-278m-multilingual'.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 3193.23it/s]
+  dtype: torch.float32
+  => nDCG@10=0.644  R@1=0.350  R@10=1.000  MRR@10=0.534  vaqt=0.1s
+
+> jina_v3 jinaai/jina-embeddings-v3
+[transformers] A new version of the following files was downloaded from https://huggingface.co/jinaai/xlm-roberta-flash-implementation:
+- rotary.py
+. Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.
+[transformers] A new version of the following files was downloaded from https://huggingface.co/jinaai/xlm-roberta-flash-implementation:
+- mlp.py
+- stochastic_depth.py
+- mha.py
+. Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.
+[transformers] A new version of the following files was downloaded from https://huggingface.co/jinaai/xlm-roberta-flash-implementation:
+- block.py
+- embedding.py
+- configuration_xlm_roberta.py
+- xlm_padding.py
+. Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.
+[transformers] A new version of the following files was downloaded from https://huggingface.co/jinaai/xlm-roberta-flash-implementation:
+- modeling_xlm_roberta.py
+. Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/jinaai/jina-embeddings-v3: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'jinaai/jina-embeddings-v3'.
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+[transformers] The tokenizer you are loading from 'jinaai/jina-embeddings-v3' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.
+Loading weights:   0%|          | 0/492 [00:00<?, ?it/s]Loading weights:  67%|██████▋   | 332/492 [00:00<00:00, 3314.98it/s]Loading weights: 100%|██████████| 492/492 [00:00<00:00, 3325.65it/s]
+[transformers] The tokenizer you are loading from 'jinaai/jina-embeddings-v3' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.
+  dtype: torch.float32
+  => nDCG@10=0.957  R@1=0.900  R@10=1.000  MRR@10=0.942  vaqt=0.5s
+
+> gemma_300m unsloth/embeddinggemma-300m
+Loading weights:   0%|          | 0/314 [00:00<?, ?it/s]Loading weights: 100%|██████████| 314/314 [00:00<00:00, 3798.30it/s]
+  dtype: torch.float32
+  => nDCG@10=0.554  R@1=0.350  R@10=0.800  MRR@10=0.477  vaqt=0.2s
+
+> minilm_uz sukhrobnurali/uzbek-minilm
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/sukhrobnurali/uzbek-minilm: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'sukhrobnurali/uzbek-minilm'.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4216.17it/s]
+  dtype: torch.float32
+  => nDCG@10=0.591  R@1=0.400  R@10=0.850  MRR@10=0.512  vaqt=0.1s
+
+> nomic_v2_moe nomic-ai/nomic-embed-text-v2-moe
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/nomic-ai/nomic-embed-text-v2-moe: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'nomic-ai/nomic-embed-text-v2-moe'.
+/raid/Projects/embedding_reranker_rag/hf_cache/modules/transformers_modules/nomic_hyphen_ai/nomic_hyphen_bert_hyphen_2048/7710840340a098cfb869c4f65e87cf2b1b70caca/modeling_hf_nomic_bert.py:1634: UserWarning: Install Nomic's megablocks fork for better speed: `pip install git+https://github.com/nomic-ai/megablocks.git`
+  warnings.warn("Install Nomic's megablocks fork for better speed: " +
+  dtype: torch.float32
+  => nDCG@10=0.913  R@1=0.850  R@10=0.950  MRR@10=0.900  vaqt=0.2s
+
+> arctic_m Snowflake/snowflake-arctic-embed-m-v2.0
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/Snowflake/snowflake-arctic-embed-m-v2.0: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'Snowflake/snowflake-arctic-embed-m-v2.0'.
+Loading weights:   0%|          | 0/136 [00:00<?, ?it/s]Loading weights: 100%|██████████| 136/136 [00:00<00:00, 3767.94it/s]
+  dtype: torch.float32
+  => nDCG@10=0.638  R@1=0.400  R@10=0.900  MRR@10=0.557  vaqt=0.1s
+
+> e5_small_uz_512 sukhrobnurali/uzbek-e5-small
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/sukhrobnurali/uzbek-e5-small: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'sukhrobnurali/uzbek-e5-small'.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 5111.25it/s]
+  dtype: torch.float32
+  => nDCG@10=0.876  R@1=0.750  R@10=0.950  MRR@10=0.850  vaqt=0.1s
+
+> minilm_uz_512 sukhrobnurali/uzbek-minilm
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/sukhrobnurali/uzbek-minilm: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'sukhrobnurali/uzbek-minilm'.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 5030.57it/s]
+  dtype: torch.float32
+  => nDCG@10=0.591  R@1=0.400  R@10=0.850  MRR@10=0.512  vaqt=0.1s
+
+> qwen3_4b_off Qwen/Qwen3-Embedding-4B
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/Qwen/Qwen3-Embedding-4B: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'Qwen/Qwen3-Embedding-4B'.
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:00<00:40,  9.73it/s]Loading weights:  26%|██▌       | 103/398 [00:00<00:00, 594.21it/s]Loading weights:  42%|████▏     | 168/398 [00:00<00:00, 587.39it/s]Loading weights:  59%|█████▉    | 234/398 [00:00<00:00, 590.29it/s]Loading weights:  74%|███████▍  | 294/398 [00:00<00:00, 585.75it/s]Loading weights:  89%|████████▊ | 353/398 [00:00<00:00, 389.56it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 439.42it/s]
+  dtype: torch.float32
+  => nDCG@10=0.957  R@1=0.900  R@10=1.000  MRR@10=0.942  vaqt=1.4s
+
+> qwen3_0.6b_off Qwen/Qwen3-Embedding-0.6B
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/Qwen/Qwen3-Embedding-0.6B: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'Qwen/Qwen3-Embedding-0.6B'.
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]Loading weights:  89%|████████▊ | 275/310 [00:00<00:00, 2727.63it/s]Loading weights: 100%|██████████| 310/310 [00:00<00:00, 2781.61it/s]
+  dtype: torch.float32
+  => nDCG@10=0.760  R@1=0.600  R@10=0.900  MRR@10=0.715  vaqt=0.3s
+
+> gemma2_ret google/embeddinggemma-2
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/google/embeddinggemma-2: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'google/embeddinggemma-2'.
+Loading weights:   0%|          | 0/413 [00:00<?, ?it/s]Loading weights:  69%|██████▉   | 286/413 [00:00<00:00, 2859.58it/s]Loading weights: 100%|██████████| 413/413 [00:00<00:00, 2627.07it/s]
+  dtype: torch.float32
+  => nDCG@10=0.645  R@1=0.400  R@10=0.850  MRR@10=0.577  vaqt=0.3s
+
+> e5_instruct_web intfloat/multilingual-e5-large-instruct
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/intfloat/multilingual-e5-large-instruct: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'intfloat/multilingual-e5-large-instruct'.
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights:  83%|████████▎ | 325/391 [00:00<00:00, 3221.27it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 3279.98it/s]
+  dtype: torch.float32
+  => nDCG@10=0.945  R@1=0.850  R@10=1.000  MRR@10=0.925  vaqt=0.1s
+
+=== Embedding modellar ===
+Model                   R@1       R@5      R@10   nDCG@10    MRR@10   vaqt(s)
+-----------------------------------------------------------------------------
+bge_m3                0.950     1.000     1.000     0.982     0.975       0.1
+arctic                0.900     1.000     1.000     0.957     0.942       0.1
+jina_v3               0.900     1.000     1.000     0.957     0.942       0.5
+qwen3_4b_off          0.900     1.000     1.000     0.957     0.942       1.4
+e5_instruct           0.850     1.000     1.000     0.945     0.925       0.1
+e5_instruct_web       0.850     1.000     1.000     0.945     0.925       0.1
+qwen3_4b              0.850     1.000     1.000     0.938     0.917       1.5
+nomic_v2_moe          0.850     0.950     0.950     0.913     0.900       0.2
+me5_large             0.700     1.000     1.000     0.883     0.842       0.1
+e5_small_uz           0.750     0.950     0.950     0.876     0.850       0.1
+e5_small_uz_512       0.750     0.950     0.950     0.876     0.850       0.1
+labse                 0.750     0.950     0.950     0.863     0.833       0.1
+me5_base              0.650     0.950     1.000     0.834     0.780       0.1
+qwen3_0.6b_off        0.600     0.800     0.900     0.760     0.715       0.3
+qwen3_0.6b            0.500     0.800     0.900     0.722     0.664       0.3
+gte_ml_base           0.450     0.900     0.950     0.705     0.625       0.1
+bm25_stem             0.500     0.750     0.800     0.660     0.614       0.0
+gemma2_ret            0.400     0.850     0.850     0.645     0.577       0.3
+granite_278m          0.350     0.750     1.000     0.644     0.534       0.1
+arctic_m              0.400     0.700     0.900     0.638     0.557       0.1
+gemma2                0.300     0.850     0.850     0.608     0.527       0.3
+minilm_uz             0.400     0.750     0.850     0.591     0.512       0.1
+minilm_uz_512         0.400     0.750     0.850     0.591     0.512       0.1
+gemma_300m            0.350     0.650     0.800     0.554     0.477       0.2
+tfidf                 0.150     0.350     0.400     0.293     0.257       0.0
+bm25                  0.150     0.350     0.400     0.292     0.256       0.0
+
+> reranker bge BAAI/bge-reranker-v2-m3
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/BAAI/bge-reranker-v2-m3: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'BAAI/bge-reranker-v2-m3'.
+Loading weights:   0%|          | 0/393 [00:00<?, ?it/s]Loading weights:  98%|█████████▊| 386/393 [00:00<00:00, 3847.13it/s]Loading weights: 100%|██████████| 393/393 [00:00<00:00, 3877.17it/s]
+  dtype: torch.float32
+  => nDCG@10=0.982  R@1=0.950  R@10=1.000  MRR@10=0.975  vaqt=1.3s  batch=20  xotira~2.2GB
+
+> reranker jina_v2_ml jinaai/jina-reranker-v2-base-multilingual
+[transformers] The tokenizer you are loading from 'jinaai/jina-reranker-v2-base-multilingual' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.
+[transformers] A new version of the following files was downloaded from https://huggingface.co/jinaai/jina-reranker-v2-base-multilingual:
+- mlp.py
+- mha.py
+. Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.
+[transformers] A new version of the following files was downloaded from https://huggingface.co/jinaai/jina-reranker-v2-base-multilingual:
+- block.py
+- embedding.py
+- xlm_padding.py
+. Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.
+Loading weights:   0%|          | 0/153 [00:00<?, ?it/s]Loading weights: 100%|██████████| 153/153 [00:00<00:00, 2215.72it/s]
+  dtype: torch.float32
+  => nDCG@10=0.932  R@1=0.900  R@10=0.950  MRR@10=0.925  vaqt=0.4s  batch=20  xotira~1.2GB
+
+> reranker gte_ml_rerank Alibaba-NLP/gte-multilingual-reranker-base
+/raid/Projects/embedding_reranker_rag/.venv/lib/python3.12/site-packages/transformers/configuration_utils.py:723: FutureWarning: `rope_scaling` is deprecated and will be removed in a future version. Set `rope_parameters` instead, with `rope_type` and `rope_theta` included.
+  warnings.warn(
+Loading weights:   0%|          | 0/140 [00:00<?, ?it/s]Loading weights:   2%|▏         | 3/140 [00:00<00:07, 19.55it/s]Loading weights:   4%|▍         | 6/140 [00:00<00:08, 15.63it/s]Loading weights: 100%|██████████| 140/140 [00:00<00:00, 325.20it/s]
+  dtype: torch.float32
+  => nDCG@10=0.825  R@1=0.700  R@10=1.000  MRR@10=0.772  vaqt=0.5s  batch=20  xotira~1.3GB
+
+> reranker qwen3_0.6b Qwen/Qwen3-Reranker-0.6B
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]Loading weights:  86%|████████▋ | 268/310 [00:00<00:00, 2647.71it/s]Loading weights: 100%|██████████| 310/310 [00:00<00:00, 2718.88it/s]
+  dtype: torch.float32
+  => nDCG@10=0.736  R@1=0.550  R@10=0.950  MRR@10=0.669  vaqt=5.3s  batch=20  xotira~3.4GB
+
+> reranker mxbai_large mixedbread-ai/mxbai-rerank-large-v2
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:00<01:04,  5.19it/s]Loading weights:  12%|█▏        | 41/338 [00:00<00:01, 166.82it/s]Loading weights:  22%|██▏       | 76/338 [00:00<00:01, 226.99it/s]Loading weights:  33%|███▎      | 112/338 [00:00<00:00, 262.17it/s]Loading weights:  44%|████▍     | 149/338 [00:00<00:00, 290.05it/s]Loading weights:  54%|█████▍    | 183/338 [00:00<00:00, 297.63it/s]Loading weights:  65%|██████▍   | 219/338 [00:00<00:00, 301.90it/s]Loading weights:  75%|███████▌  | 255/338 [00:00<00:00, 288.10it/s]Loading weights:  88%|████████▊ | 299/338 [00:01<00:00, 329.48it/s]Loading weights:  99%|█████████▉| 334/338 [00:01<00:00, 321.66it/s]Loading weights: 100%|██████████| 338/338 [00:01<00:00, 280.35it/s]
+  dtype: torch.float32
+  => nDCG@10=0.688  R@1=0.500  R@10=0.950  MRR@10=0.608  vaqt=13.4s  batch=20  xotira~6.6GB
+
+> reranker bge_gemma BAAI/bge-reranker-v2-gemma
+[transformers] We found `hidden_act="gelu"` in this Gemma config. This is a legacy value of the official releases but it is meant to target the tanh approximation. Setting `hidden_act="gelu_pytorch_tanh"` instead.
+Loading weights:   0%|          | 0/164 [00:00<?, ?it/s]Loading weights:  59%|█████▊    | 96/164 [00:00<00:00, 820.81it/s]Loading weights: 100%|██████████| 164/164 [00:00<00:00, 925.34it/s]
+  dtype: torch.float32
+  => nDCG@10=0.718  R@1=0.550  R@10=0.900  MRR@10=0.660  vaqt=12.9s  batch=20  xotira~10.9GB
+
+> reranker qwen3_4b Qwen/Qwen3-Reranker-4B
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:00<00:45,  8.76it/s]Loading weights:  26%|██▌       | 102/398 [00:00<00:00, 531.74it/s]Loading weights:  41%|████▏     | 165/398 [00:00<00:00, 565.76it/s]Loading weights:  56%|█████▋    | 224/398 [00:00<00:00, 574.62it/s]Loading weights:  72%|███████▏  | 286/398 [00:00<00:00, 589.64it/s]Loading weights:  87%|████████▋ | 346/398 [00:00<00:00, 339.55it/s]Loading weights:  98%|█████████▊| 392/398 [00:00<00:00, 352.71it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 409.39it/s]
+  dtype: torch.float32
+  => nDCG@10=0.957  R@1=0.900  R@10=1.000  MRR@10=0.942  vaqt=32.4s  batch=20  xotira~17.2GB
+
+=== Rerankerlar (arctic top-20 ustida) ===
+Model                          R@1       R@5      R@10   nDCG@10    MRR@10   vaqt(s)
+------------------------------------------------------------------------------------
+arctic + bge                 0.950     1.000     1.000     0.982     0.975       1.3
+arctic (rerankersiz)         0.900     1.000     1.000     0.957     0.942       0.0
+arctic + qwen3_4b            0.900     1.000     1.000     0.957     0.942      32.4
+arctic + jina_v2_ml          0.900     0.950     0.950     0.932     0.925       0.4
+arctic + gte_ml_rerank       0.700     0.850     1.000     0.825     0.772       0.5
+arctic + qwen3_0.6b          0.550     0.800     0.950     0.736     0.669       5.3
+arctic + bge_gemma           0.550     0.800     0.900     0.718     0.660      12.9
+arctic + mxbai_large         0.500     0.750     0.950     0.688     0.608      13.4
+
+Natijalar saqlandi: natija_tutun/tutun.json
+Tutun sinovi o'tdi: hamma model ishladi, hammasi float32.
+exit: 0

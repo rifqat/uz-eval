@@ -1,0 +1,346 @@
+{
+ "source": "lex.uz",
+ "out": "lex_moddalar.jsonl",
+ "min_words": 12,
+ "n_records": 4445,
+ "n_docs": 12,
+ "docs": [
+  {
+   "doc": 6445145,
+   "name": "Konstitutsiya (2023)",
+   "title_lat": "OʻZBEKISTON RESPUBLIKASI KONSTITUTSIYASI",
+   "title_cyr": "ЎЗБЕКИСТОН РЕСПУБЛИКАСИ КОНСТИТУЦИЯСИ",
+   "url_lat": "https://lex.uz/docs/-6445145",
+   "url_cyr": "https://lex.uz/docs/6445145",
+   "articles_lat": 155,
+   "articles_cyr": 155,
+   "articles_common": 155,
+   "kept": 147,
+   "page_title_lat": "30.04.2023. Oʻzbekiston Respublikasi Konstitutsiyasi",
+   "page_title_cyr": "30.04.2023. Ўзбекистон Республикаси Конституцияси",
+   "script_check": {
+    "lat": {
+     "cyr_share": 0.0,
+     "uz_cyr_letters_share": 0.0
+    },
+    "cyr": {
+     "cyr_share": 1.0,
+     "uz_cyr_letters_share": 0.0507
+    }
+   },
+   "html_cached_at": {
+    "lat": "2026-11-06T05:02:51",
+    "cyr": "2026-11-06T05:02:57"
+   }
+  },
+  {
+   "doc": 6257288,
+   "name": "Mehnat kodeksi",
+   "title_lat": "Oʻzbekiston Respublikasining Mehnat kodeksi",
+   "title_cyr": "Ўзбекистон Республикасининг Меҳнат кодекси",
+   "url_lat": "https://lex.uz/docs/-6257288",
+   "url_cyr": "https://lex.uz/docs/6257288",
+   "articles_lat": 593,
+   "articles_cyr": 593,
+   "articles_common": 593,
+   "kept": 593,
+   "page_title_lat": "28.10.2022. Oʻzbekiston Respublikasining Mehnat kodeksi",
+   "page_title_cyr": "28.10.2022. Ўзбекистон Республикасининг Меҳнат кодекси",
+   "script_check": {
+    "lat": {
+     "cyr_share": 0.0,
+     "uz_cyr_letters_share": 0.0
+    },
+    "cyr": {
+     "cyr_share": 1.0,
+     "uz_cyr_letters_share": 0.053
+    }
+   },
+   "html_cached_at": {
+    "lat": "2026-11-06T04:52:40",
+    "cyr": "2026-11-06T04:52:40"
+   }
+  },
+  {
+   "doc": 4674902,
+   "name": "Soliq kodeksi",
+   "title_lat": "Oʻzbekiston Respublikasining Soliq kodeksi",
+   "title_cyr": "Ўзбекистон Республикасининг Солиқ кодекси",
+   "url_lat": "https://lex.uz/docs/-4674902",
+   "url_cyr": "https://lex.uz/docs/4674902",
+   "articles_lat": 500,
+   "articles_cyr": 500,
+   "articles_common": 500,
+   "kept": 487,
+   "page_title_lat": "30.12.2019. Oʻzbekiston Respublikasining Soliq kodeksi",
+   "page_title_cyr": "30.12.2019. Ўзбекистон Республикасининг Солиқ кодекси",
+   "script_check": {
+    "lat": {
+     "cyr_share": 0.0,
+     "uz_cyr_letters_share": 0.0
+    },
+    "cyr": {
+     "cyr_share": 1.0,
+     "uz_cyr_letters_share": 0.0532
+    }
+   },
+   "html_cached_at": {
+    "lat": "2026-11-06T05:03:04",
+    "cyr": "2026-11-06T05:03:16"
+   }
+  },
+  {
+   "doc": 111189,
+   "name": "Fuqarolik kodeksi (1-qism)",
+   "title_lat": "OʻZBEKISTON RESPUBLIKASINING FUQAROLIK KODEKSI",
+   "title_cyr": "ЎЗБЕКИСТОН РЕСПУБЛИКАСИНИНГ ФУҚАРОЛИК КОДЕКСИ",
+   "url_lat": "https://lex.uz/docs/-111189",
+   "url_cyr": "https://lex.uz/docs/111189",
+   "articles_lat": 386,
+   "articles_cyr": 386,
+   "articles_common": 386,
+   "kept": 381,
+   "page_title_lat": "21.12.1995. Oʻzbekiston Respublikasining Fuqarolik kodeksi (birinchi qism)",
+   "page_title_cyr": "21.12.1995. Ўзбекистон Республикасининг Фуқаролик кодекси (биринчи қисм)",
+   "script_check": {
+    "lat": {
+     "cyr_share": 0.0,
+     "uz_cyr_letters_share": 0.0
+    },
+    "cyr": {
+     "cyr_share": 1.0,
+     "uz_cyr_letters_share": 0.0553
+    }
+   },
+   "html_cached_at": {
+    "lat": "2026-11-06T05:03:22",
+    "cyr": "2026-11-06T05:03:27"
+   }
+  },
+  {
+   "doc": 180552,
+   "name": "Fuqarolik kodeksi (2-qism)",
+   "title_lat": "OʻZBEKISTON RESPUBLIKASINING FUQAROLIK KODEKSI",
+   "title_cyr": "ЎЗБЕКИСТОН РЕСПУБЛИКАСИНИНГ ФУҚАРОЛИК КОДЕКСИ",
+   "url_lat": "https://lex.uz/docs/-180552",
+   "url_cyr": "https://lex.uz/docs/180552",
+   "articles_lat": 811,
+   "articles_cyr": 811,
+   "articles_common": 811,
+   "kept": 808,
+   "page_title_lat": "29.08.1996. Oʻzbekiston Respublikasining Fuqarolik kodeksi (ikkinchi qism)",
+   "page_title_cyr": "29.08.1996. Ўзбекистон Республикасининг Фуқаролик кодекси (иккинчи қисм)",
+   "script_check": {
+    "lat": {
+     "cyr_share": 0.0,
+     "uz_cyr_letters_share": 0.0
+    },
+    "cyr": {
+     "cyr_share": 1.0,
+     "uz_cyr_letters_share": 0.0518
+    }
+   },
+   "html_cached_at": {
+    "lat": "2026-11-06T06:22:33",
+    "cyr": "2026-11-06T06:22:38"
+   }
+  },
+  {
+   "doc": 104720,
+   "name": "Oila kodeksi",
+   "title_lat": "OʻZBEKISTON RESPUBLIKASINING OILA KODEKSI",
+   "title_cyr": "ЎЗБЕКИСТОН РЕСПУБЛИКАСИНИНГ ОИЛА КОДЕКСИ",
+   "url_lat": "https://lex.uz/docs/-104720",
+   "url_cyr": "https://lex.uz/docs/104720",
+   "articles_lat": 220,
+   "articles_cyr": 220,
+   "articles_common": 220,
+   "kept": 219,
+   "page_title_lat": "30.04.1998. Oʻzbekiston Respublikasining Oila kodeksi",
+   "page_title_cyr": "30.04.1998. Ўзбекистон Республикасининг Оила кодекси",
+   "script_check": {
+    "lat": {
+     "cyr_share": 0.0,
+     "uz_cyr_letters_share": 0.0
+    },
+    "cyr": {
+     "cyr_share": 1.0,
+     "uz_cyr_letters_share": 0.0558
+    }
+   },
+   "html_cached_at": {
+    "lat": "2026-11-06T05:04:20",
+    "cyr": "2026-11-06T05:04:26"
+   }
+  },
+  {
+   "doc": 111453,
+   "name": "Jinoyat kodeksi",
+   "title_lat": "OʻZBEKISTON RESPUBLIKASINING JINOYAT KODEKSI",
+   "title_cyr": "ЎЗБЕКИСТОН РЕСПУБЛИКАСИНИНГ ЖИНОЯТ КОДЕКСИ",
+   "url_lat": "https://lex.uz/docs/-111453",
+   "url_cyr": "https://lex.uz/docs/111453",
+   "articles_lat": 406,
+   "articles_cyr": 406,
+   "articles_common": 406,
+   "kept": 405,
+   "page_title_lat": "22.09.1994. Oʻzbekiston Respublikasining Jinoyat kodeksi",
+   "page_title_cyr": "22.09.1994. Ўзбекистон Республикасининг Жиноят кодекси",
+   "script_check": {
+    "lat": {
+     "cyr_share": 0.0,
+     "uz_cyr_letters_share": 0.0
+    },
+    "cyr": {
+     "cyr_share": 1.0,
+     "uz_cyr_letters_share": 0.0471
+    }
+   },
+   "html_cached_at": {
+    "lat": "2026-11-06T05:04:31",
+    "cyr": "2026-11-06T05:04:39"
+   }
+  },
+  {
+   "doc": 97664,
+   "name": "Ma'muriy javobgarlik to'g'risidagi kodeks",
+   "title_lat": "Oʻzbekiston Respublikasining Maʼmuriy javobgarlik toʻgʻrisidagi kodeksi",
+   "title_cyr": "Ўзбекистон Республикасининг Маъмурий жавобгарлик тўғрисидаги кодекси",
+   "url_lat": "https://lex.uz/docs/-97664",
+   "url_cyr": "https://lex.uz/docs/97664",
+   "articles_lat": 673,
+   "articles_cyr": 673,
+   "articles_common": 673,
+   "kept": 672,
+   "page_title_lat": "22.09.1994. Oʻzbekiston Respublikasining Maʼmuriy javobgarlik toʻgʻrisidagi kodeksi",
+   "page_title_cyr": "22.09.1994. Ўзбекистон Республикасининг Маъмурий жавобгарлик тўғрисидаги кодекси",
+   "script_check": {
+    "lat": {
+     "cyr_share": 0.0,
+     "uz_cyr_letters_share": 0.0
+    },
+    "cyr": {
+     "cyr_share": 1.0,
+     "uz_cyr_letters_share": 0.0525
+    }
+   },
+   "html_cached_at": {
+    "lat": "2026-11-06T06:22:44",
+    "cyr": "2026-11-06T06:22:49"
+   }
+  },
+  {
+   "doc": 152653,
+   "name": "Yer kodeksi",
+   "title_lat": "OʻZBEKISTON RESPUBLIKASINING YER KODEKSI",
+   "title_cyr": "ЎЗБЕКИСТОН РЕСПУБЛИКАСИНИНГ ЕР КОДЕКСИ",
+   "url_lat": "https://lex.uz/docs/-152653",
+   "url_cyr": "https://lex.uz/docs/152653",
+   "articles_lat": 110,
+   "articles_cyr": 110,
+   "articles_common": 110,
+   "kept": 110,
+   "page_title_lat": "30.04.1998. Oʻzbekiston Respublikasining Yer kodeksi",
+   "page_title_cyr": "30.04.1998. Ўзбекистон Республикасининг Ер кодекси",
+   "script_check": {
+    "lat": {
+     "cyr_share": 0.0,
+     "uz_cyr_letters_share": 0.0
+    },
+    "cyr": {
+     "cyr_share": 1.0,
+     "uz_cyr_letters_share": 0.0491
+    }
+   },
+   "html_cached_at": {
+    "lat": "2026-11-06T06:22:53",
+    "cyr": "2026-11-06T06:22:57"
+   }
+  },
+  {
+   "doc": 106136,
+   "name": "Uy-joy kodeksi",
+   "title_lat": "Oʻzbekiston Respublikasining UY-JOY KODEKSI",
+   "title_cyr": "Ўзбекистон Республикасининг УЙ-ЖОЙ КОДЕКСИ",
+   "url_lat": "https://lex.uz/docs/-106136",
+   "url_cyr": "https://lex.uz/docs/106136",
+   "articles_lat": 141,
+   "articles_cyr": 141,
+   "articles_common": 141,
+   "kept": 140,
+   "page_title_lat": "24.12.1998. Oʻzbekiston Respublikasining Uy-joy kodeksi",
+   "page_title_cyr": "24.12.1998. Ўзбекистон Республикасининг Уй-жой кодекси",
+   "script_check": {
+    "lat": {
+     "cyr_share": 0.0,
+     "uz_cyr_letters_share": 0.0
+    },
+    "cyr": {
+     "cyr_share": 1.0,
+     "uz_cyr_letters_share": 0.0428
+    }
+   },
+   "html_cached_at": {
+    "lat": "2026-11-06T06:23:00",
+    "cyr": "2026-11-06T06:23:04"
+   }
+  },
+  {
+   "doc": 2876354,
+   "name": "Bojxona kodeksi",
+   "title_lat": "Oʻzbekiston Respublikasining Bojxona kodeksi",
+   "title_cyr": "Ўзбекистон Республикасининг Божхона кодекси",
+   "url_lat": "https://lex.uz/docs/-2876354",
+   "url_cyr": "https://lex.uz/docs/2876354",
+   "articles_lat": 419,
+   "articles_cyr": 419,
+   "articles_common": 419,
+   "kept": 415,
+   "page_title_lat": "20.01.2016. Oʻzbekiston Respublikasining Bojxona kodeksi",
+   "page_title_cyr": "20.01.2016. Ўзбекистон Республикасининг Божхона кодекси",
+   "script_check": {
+    "lat": {
+     "cyr_share": 0.0,
+     "uz_cyr_letters_share": 0.0
+    },
+    "cyr": {
+     "cyr_share": 1.0,
+     "uz_cyr_letters_share": 0.043
+    }
+   },
+   "html_cached_at": {
+    "lat": "2026-11-06T06:23:08",
+    "cyr": "2026-11-06T06:23:12"
+   }
+  },
+  {
+   "doc": 5013007,
+   "name": "Ta'lim to'g'risida",
+   "title_lat": "Taʼlim toʻgʻrisida",
+   "title_cyr": "Таълим тўғрисида",
+   "url_lat": "https://lex.uz/docs/-5013007",
+   "url_cyr": "https://lex.uz/docs/5013007",
+   "articles_lat": 72,
+   "articles_cyr": 72,
+   "articles_common": 72,
+   "kept": 68,
+   "page_title_lat": "O‘RQ-637-сон 23.09.2020. Taʼlim toʻgʻrisida",
+   "page_title_cyr": "ЎРҚ-637-сон 23.09.2020. Таълим тўғрисида",
+   "script_check": {
+    "lat": {
+     "cyr_share": 0.0,
+     "uz_cyr_letters_share": 0.0
+    },
+    "cyr": {
+     "cyr_share": 0.998,
+     "uz_cyr_letters_share": 0.0386
+    }
+   },
+   "html_cached_at": {
+    "lat": "2026-11-06T05:08:05",
+    "cyr": "2026-11-06T05:08:10"
+   }
+  }
+ ],
+ "failed": []
+}

@@ -1,0 +1,224 @@
+{
+ "model": "claude-opus-5-5",
+ "stage": "draft+critic",
+ "batch_in": "data/uzrag/claude/lex/batch_007.json",
+ "items": [
+  {
+   "id": "lex2876354_2876541",
+   "rasmiy": "Chegaradan yuk va mashina olib o'tish hamda boj to'lash tartibi qaysi qonunda belgilangan?",
+   "sozlashuv": "chegaradan yuk, mashina olib otish qaysi zakonda yozilgan?",
+   "sozlashuv_kirill": "чегарадан юк, машина олиб ўтиш қайси законда ёзилган?",
+   "revised": true,
+   "draft": {
+    "rasmiy": "Chegaradan yuk va mashina olib o'tish hamda bojxona to'lovlarini undirish qaysi qonunda tartibga solingan?",
+    "sozlashuv": "chegaradan yuk, mashina olib otish qaysi zakonda yozilgan?",
+    "sozlashuv_kirill": "чегарадан юк, машина олиб ўтиш қайси законда ёзилган?"
+   },
+   "note": "rasmiy copied the verbatim span 'bojxona to'lovlarini undirish'; paraphrased"
+  },
+  {
+   "id": "lex4674902_5651093",
+   "rasmiy": "Ayrim hududlarda ish yuritayotgan tadbirkor o'zgarmas summadagi daromad solig'ini har uch oyda qancha to'laydi?",
+   "sozlashuv": "alohida hududda IP bolsam fiksirovanniy nalog kvartaliga qancha?",
+   "sozlashuv_kirill": "алоҳида ҳудудда ИП бўлсам фиксированный налог кварталига қанча?",
+   "revised": false
+  },
+  {
+   "id": "lex5013007_5014024",
+   "rasmiy": "Rivojlanishida nuqsoni bor bolani ixtisoslashgan maktabga o'tkazish uchun kimning roziligi va xulosasi kerak?",
+   "sozlashuv": "nogiron bolani maxsus shkolaga berish uchun kimni ruxsati kerak?",
+   "sozlashuv_kirill": "ногирон болани махсус школага бериш учун кимни рухсати керак?",
+   "revised": false
+  },
+  {
+   "id": "lex6257288_6266512",
+   "rasmiy": "Yangi tug'ilgan chaqaloqni asrab olgan xodimga necha kunlik haq to'lanadigan ta'til beriladi?",
+   "sozlashuv": "chaqaloq asrab olsam ishdan qancha kun otpusk beriladi?",
+   "sozlashuv_kirill": "чақалоқ асраб олсам ишдан қанча кун отпуск берилади?",
+   "revised": false
+  },
+  {
+   "id": "lex6445145_6445559",
+   "rasmiy": "Hokimiyat fuqarolarning namoyish yoki mitingini qanday sababga ko'ra to'xtatishi yoki man etishi mumkin?",
+   "sozlashuv": "miting otkazishni hokimiyat qanaqa sabab bilan taqiqlay oladi?",
+   "sozlashuv_kirill": "митинг ўтказишни ҳокимият қанақа сабаб билан тақиқлай олади?",
+   "revised": false
+  },
+  {
+   "id": "lex97664_201586",
+   "rasmiy": "Ma'muriy jazo haqidagi qaror huquqbuzarning ish yoki o'qish joyida kimga ma'lum qilinadi?",
+   "sozlashuv": "administrativ jazo haqida ishxonamda yoki oqishimda kimga aytishadi?",
+   "sozlashuv_kirill": "административ жазо ҳақида ишхонамда ёки ўқишимда кимга айтишади?",
+   "revised": false
+  },
+  {
+   "id": "lex104720_159920",
+   "rasmiy": "Chet davlatda o'sha mamlakat qonuniga ko'ra qayd etilgan nikoh O'zbekistonda qanday holatda haqiqiy hisoblanadi?",
+   "sozlashuv": "chet elda rospis qilgan bolsak Ozbekistonda qachon tan olinadi?",
+   "sozlashuv_kirill": "чет элда роспис қилган бўлсак Ўзбекистонда қачон тан олинади?",
+   "revised": false
+  },
+  {
+   "id": "lex106136_148273",
+   "rasmiy": "Kvartira haqi va kommunal to'lovlar tizimini qaysi davlat organi tartibga soladi?",
+   "sozlashuv": "kommunalka uchun tolov tizimini qaysi organ boshqaradi?",
+   "sozlashuv_kirill": "коммуналка учун тўлов тизимини қайси орган бошқаради?",
+   "revised": true,
+   "draft": {
+    "rasmiy": "Kvartira haqi va kommunal to'lovlar qanday bo'lishini hukumatning qaysi organi belgilaydi?",
+    "sozlashuv": "kommunalka uchun tolov tizimini qaysi organ boshqaradi?",
+    "sozlashuv_kirill": "коммуналка учун тўлов тизимини қайси орган бошқаради?"
+   },
+   "note": "answer is the Cabinet (the government itself), so 'hukumatning qaysi organi' misleads; also aligned with sozlashuv (payment system)"
+  },
+  {
+   "id": "lex111189_153668",
+   "rasmiy": "Shartnomada muddatni qanday usullarda, masalan sana yoki biror voqea orqali, ko'rsatish mumkin?",
+   "sozlashuv": "dogovorda srokni qanaqa korsatsa boladi?",
+   "sozlashuv_kirill": "договорда срокни қанақа кўрсатса бўлади?",
+   "revised": false
+  },
+  {
+   "id": "lex111453_174974",
+   "rasmiy": "Qasddan qilingan qaysi jinoyatlar og'ir jinoyat toifasiga kiradi, jazo muddati qancha bo'ladi?",
+   "sozlashuv": "ogir jinoyat deb qanaqa jinoyatga aytiladi, necha yil qamoq bolsa?",
+   "sozlashuv_kirill": "оғир жиноят деб қанақа жиноятга айтилади, неча йил қамоқ бўлса?",
+   "revised": false
+  },
+  {
+   "id": "lex152653_153062",
+   "rasmiy": "Qanday yer uchastkasini bo'laklarga ajratib, har birini alohida uchastka qilish mumkin?",
+   "sozlashuv": "uchastkani ikkiga bolib alohida qilsa boladimi, qanaqa sharti bor?",
+   "sozlashuv_kirill": "участкани иккига бўлиб алоҳида қилса бўладими, қанақа шарти бор?",
+   "revised": false
+  },
+  {
+   "id": "lex180552_189060",
+   "rasmiy": "Quruvchi qo'shimcha ish kerakligini aytganda buyurtmachi javob bermasa, necha kundan keyin ishni to'xtatishi kerak?",
+   "sozlashuv": "zakazchik qoshimcha ish haqida javob bermasa podryadchik qachon ishni toxtatadi?",
+   "sozlashuv_kirill": "заказчик қўшимча иш ҳақида жавоб бермаса подрядчик қачон ишни тўхтатади?",
+   "revised": false
+  },
+  {
+   "id": "lex2876354_2879469",
+   "rasmiy": "Bojxonada qayta ishlashda chetdan keltirilgan tovarning o'rnini bosuvchi tovar qanday xususiyatlarga ega bo'lishi kerak?",
+   "sozlashuv": "tamojnyada ekvivalent tovar degani nima, qanaqa tovar boladi?",
+   "sozlashuv_kirill": "таможняда эквивалент товар дегани нима, қанақа товар бўлади?",
+   "revised": true,
+   "draft": {
+    "rasmiy": "Bojxonada qayta ishlashda olib kirilgan tovarning o'rnini bosuvchi tovar qanday xususiyatlarga ega bo'lishi kerak?",
+    "sozlashuv": "tamojnyada ekvivalent tovar degani nima, qanaqa tovar boladi?",
+    "sozlashuv_kirill": "таможняда эквивалент товар дегани нима, қанақа товар бўлади?"
+   },
+   "note": "rasmiy reused the passage's repeated legal term 'olib kirilgan tovar'; paraphrased as 'chetdan keltirilgan'"
+  },
+  {
+   "id": "lex4674902_4688035",
+   "rasmiy": "Qurilishi bitmagan noturar bino qachondan boshlab jismoniy shaxs uchun mol-mulk solig'iga tortiladi?",
+   "sozlashuv": "bitmagan binoga ham nalog tolanadimi, necha oydan keyin?",
+   "sozlashuv_kirill": "битмаган бинога ҳам налог тўланадими, неча ойдан кейин?",
+   "revised": false
+  },
+  {
+   "id": "lex5013007_7803144",
+   "rasmiy": "Bolalarga darsdan tashqari qo'shimcha ta'lim beradigan qanday muassasalar bor?",
+   "sozlashuv": "bolaga kruzhok qidiryapman, qoshimcha talim beradigan joylar qanaqa boladi?",
+   "sozlashuv_kirill": "болага кружок қидиряпман, қўшимча таълим берадиган жойлар қанақа бўлади?",
+   "revised": true,
+   "draft": {
+    "rasmiy": "Bolalar uchun qo'shimcha ta'lim beradigan muassasalarga qanday joylar, masalan musiqa yoki sport maktablari, kiradi?",
+    "sozlashuv": "bolaga kruzhok qidiryapman, qoshimcha talim beradigan joylar qanaqa boladi?",
+    "sozlashuv_kirill": "болага кружок қидиряпман, қўшимча таълим берадиган жойлар қанақа бўлади?"
+   },
+   "note": "rasmiy copied 'Bolalar uchun qo'shimcha ta'lim' and gave away part of the answer (music/sport schools); simplified"
+  },
+  {
+   "id": "lex6257288_6262348",
+   "rasmiy": "Haftada besh kun ishlaydigan xodim kuniga eng ko'pi bilan necha soat ishlashi mumkin?",
+   "sozlashuv": "5 kunlik grafikda kuniga maksimum necha soat ishlatsa boladi?",
+   "sozlashuv_kirill": "5 кунлик графикда кунига максимум неча соат ишлатса бўлади?",
+   "revised": true,
+   "draft": {
+    "rasmiy": "Besh kunlik ish haftasida bir kunlik ish vaqti eng ko'pi bilan necha soat bo'lishi mumkin?",
+    "sozlashuv": "5 kunlik grafikda kuniga maksimum necha soat ishlatsa boladi?",
+    "sozlashuv_kirill": "5 кунлик графикда кунига максимум неча соат ишлатса бўлади?"
+   },
+   "note": "rasmiy copied the 4-word span 'besh kunlik ish haftasida'; paraphrased"
+  },
+  {
+   "id": "lex6445145_6445834",
+   "rasmiy": "Markaziy bank boshqaruvi raisini qaysi organ tayinlaydi va lavozimidan bo'shatadi?",
+   "sozlashuv": "Markaziy bank raisini kim qoyadi, kim olib tashlaydi?",
+   "sozlashuv_kirill": "Марказий банк раисини ким қўяди, ким олиб ташлайди?",
+   "revised": false
+  },
+  {
+   "id": "lex97664_5451055",
+   "rasmiy": "Sun'iy intellekt yordamida boshqalarning shaxsiy ma'lumotlarini noqonuniy tarqatgan odamga qancha jarima solinadi?",
+   "sozlashuv": "neyroset bilan birovni shaxsiy malumotini internetga tarqatsa qancha shtraf?",
+   "sozlashuv_kirill": "нейросеть билан бировни шахсий маълумотини интернетга тарқатса қанча штраф?",
+   "revised": false
+  },
+  {
+   "id": "lex104720_159382",
+   "rasmiy": "Aliment to'lash bo'yicha kelishuvni ikkinchi tomon rozi bo'lmasa, qanday yo'l bilan o'zgartirish mumkin?",
+   "sozlashuv": "aliment boyicha kelishuvni ozgartirmoqchiman, sobiq erim rozi emas, nima qilsa boladi?",
+   "sozlashuv_kirill": "алимент бўйича келишувни ўзгартирмоқчиман, собиқ эрим рози эмас, нима қилса бўлади?",
+   "revised": false
+  },
+  {
+   "id": "lex106136_148795",
+   "rasmiy": "Korxona o'z mablag'ini qo'shib qurdirgan uyda bo'shagan kvartira avvalo kimga beriladi?",
+   "sozlashuv": "zavod pul qoshib qurgan domda bosh kvartira chiqsa kimga berishadi?",
+   "sozlashuv_kirill": "завод пул қўшиб қурган домда бўш квартира чиқса кимга беришади?",
+   "revised": false
+  },
+  {
+   "id": "lex111189_154677",
+   "rasmiy": "Garovga qo'yilgan mashinani boshqa odamga ijaraga berish uchun kimning roziligi kerak?",
+   "sozlashuv": "zalogdagi mashinani arendaga bersam boladimi, kimdan ruxsat olish kerak?",
+   "sozlashuv_kirill": "залогдаги машинани арендага берсам бўладими, кимдан рухсат олиш керак?",
+   "revised": false
+  },
+  {
+   "id": "lex111453_5679143",
+   "rasmiy": "Litsenziyasiz faoliyat yuritgan shaxs qanday shartlarda jinoiy javobgarlikdan qutulib qolishi mumkin?",
+   "sozlashuv": "litsenziyasiz ishlaganim uchun ugolovniy ish ochilsa qanday qutulsa boladi?",
+   "sozlashuv_kirill": "лицензиясиз ишлаганим учун уголовный иш очилса қандай қутулса бўлади?",
+   "revised": false
+  },
+  {
+   "id": "lex152653_153941",
+   "rasmiy": "Yer uchastkasiga huquqni davlat ro'yxatidan o'tkazish ariza berilgandan keyin necha kunda bajariladi?",
+   "sozlashuv": "yerimni registratsiya qilish necha kunda bitadi?",
+   "sozlashuv_kirill": "еримни регистрация қилиш неча кунда битади?",
+   "revised": true,
+   "draft": {
+    "rasmiy": "Yer uchastkasiga bo'lgan huquqni davlat ro'yxatidan o'tkazish ariza berilgandan keyin necha kun ichida bajariladi?",
+    "sozlashuv": "yerimni registratsiya qilish necha kunda bitadi?",
+    "sozlashuv_kirill": "еримни регистрация қилиш неча кунда битади?"
+   },
+   "note": "rasmiy copied the 5-word span 'yer uchastkasiga bo'lgan huquqni davlat'; shortened"
+  },
+  {
+   "id": "lex180552_1110346",
+   "rasmiy": "Birovning asarini qayta ishlab yangi asar yaratgan odam qanday shart bilan unga mualliflik huquqiga ega bo'ladi?",
+   "sozlashuv": "birovni kitobini qayta ishlab yozsam avtorlik huquqi menda boladimi, nima shart?",
+   "sozlashuv_kirill": "бировни китобини қайта ишлаб ёзсам авторлик ҳуқуқи менда бўладими, нима шарт?",
+   "revised": false
+  },
+  {
+   "id": "lex2876354_2885906",
+   "rasmiy": "Xalqaro tashkilotda ishlaydiganlar va ularning oilasiga bojxona imtiyozlari qaysi hujjatlar asosida beriladi?",
+   "sozlashuv": "xalqaro tashkilotda ishlaydiganlarga tamojnya lgotalari qayerda belgilangan?",
+   "sozlashuv_kirill": "халқаро ташкилотда ишлайдиганларга таможня льготалари қаерда белгиланган?",
+   "revised": true,
+   "draft": {
+    "rasmiy": "Xalqaro tashkilot xodimlari va ularning oila a'zolariga bojxona imtiyozlari qaysi hujjatlar asosida beriladi?",
+    "sozlashuv": "xalqaro tashkilotda ishlaydiganlarga tamojnya lgotalari qayerda belgilangan?",
+    "sozlashuv_kirill": "халқаро ташкилотда ишлайдиганларга таможня льготалари қаерда белгиланган?"
+   },
+   "note": "rasmiy copied the long span 'xodimlari va ularning oila a'zolari(ga) bojxona imtiyozlari'; paraphrased"
+  }
+ ]
+}

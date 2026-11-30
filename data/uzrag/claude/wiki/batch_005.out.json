@@ -1,0 +1,200 @@
+{
+ "model": "claude-opus-5-5",
+ "stage": "draft+critic",
+ "batch_in": "data/uzrag/claude/wiki/batch_005.json",
+ "items": [
+  {
+   "id": "wiki755562_1",
+   "rasmiy": "Oliy Majlis qoshidagi qonunchilik muammolari instituti qonun loyihalari bo'yicha qanday ishlarni bajaradi?",
+   "sozlashuv": "parlament qoshidagi qonunchilik instituti zakon proyektlari bilan nima ish qiladi?",
+   "sozlashuv_kirill": "парламент қошидаги қонунчилик институти закон проектлари билан нима иш қилади?",
+   "revised": false
+  },
+  {
+   "id": "wiki755646_0",
+   "rasmiy": "Braziliyalik futbolchi Samuel da Silva Vieira Italiyaning qaysi klubida o'ynagan?",
+   "sozlashuv": "Samuel degan brazil futbolchi Italiyada qaysi komandada oynagan?",
+   "sozlashuv_kirill": "Самуэл деган бразил футболчи Италияда қайси командада ўйнаган?",
+   "revised": false
+  },
+  {
+   "id": "wiki757138_2",
+   "rasmiy": "Massimo Donati Seltik klubiga qancha pulga va necha yillik shartnoma bilan o'tgan?",
+   "sozlashuv": "Donatini Seltik necha pulga olgan, kontrakti necha yillik?",
+   "sozlashuv_kirill": "Донатини Селтик неча пулга олган, контракти неча йиллик?",
+   "revised": false
+  },
+  {
+   "id": "wiki757487_5",
+   "rasmiy": "Rus faylasuflari orasida yevrosiyochilik g'oyasini qaysi olimlar ilgari surgan?",
+   "sozlashuv": "yevraziychilar kimlar bolgan, qaysi rus olimlari?",
+   "sozlashuv_kirill": "евразийчилар кимлар бўлган, қайси рус олимлари?",
+   "revised": false
+  },
+  {
+   "id": "wiki757908_2",
+   "rasmiy": "Cheryl Miller Janubiy Kaliforniya universiteti jamoasida o'ynab, jami qancha ochko to'plagan?",
+   "sozlashuv": "Cheryl Miller studentlik paytida umumiy nechta ochko yiqqan?",
+   "sozlashuv_kirill": "Шерил Миллер студентлик пайтида умумий нечта очко йиққан?",
+   "revised": false
+  },
+  {
+   "id": "wiki758592_0",
+   "rasmiy": "Seriyali qotil Bobbi Jo Longning qo'lga olinishiga qaysi qurbonining bergan ma'lumotlari sabab bo'lgan?",
+   "sozlashuv": "Bobbi Jo Longni ushlashga qaysi qiz yordam bergan?",
+   "sozlashuv_kirill": "Бобби Жо Лонгни ушлашга қайси қиз ёрдам берган?",
+   "revised": false
+  },
+  {
+   "id": "wiki759012_1",
+   "rasmiy": "Tennischi Stefan Houdet 2013-yilgi mavsumda qaysi Grand Slam turnirlarida yakkalikda g'olib bo'lgan?",
+   "sozlashuv": "Houdet 2013da qaysi katta turnirlarni yolgiz ozi yutgan?",
+   "sozlashuv_kirill": "Худет 2013да қайси катта турнирларни ёлғиз ўзи ютган?",
+   "revised": false
+  },
+  {
+   "id": "wiki760400_1",
+   "rasmiy": "Kriketchi Dug Ring qayerda tug'ilgan va qaysi maktabda ta'lim olgan?",
+   "sozlashuv": "Dug Ring asli qayerlik, maktabni qayerda oqigan?",
+   "sozlashuv_kirill": "Дуг Ринг асли қаерлик, мактабни қаерда ўқиган?",
+   "revised": false
+  },
+  {
+   "id": "wiki763027_3",
+   "rasmiy": "Blyuz ijrochisi Taj Mahal 1972-yilda qaysi filmda rol o'ynab, unga musiqa yozgan?",
+   "sozlashuv": "Taj Mahal 72-yilda qaysi kinoda oynab, muzikasini ham yozgan?",
+   "sozlashuv_kirill": "Таж Маҳал 72-йилда қайси кинода ўйнаб, музикасини ҳам ёзган?",
+   "revised": false
+  },
+  {
+   "id": "wiki763108_0",
+   "rasmiy": "NBA jamoasiga murabbiylik qilgan ilk qora tanli kim bo'lgan?",
+   "sozlashuv": "NBAdagi birinchi qora tanli trener kim edi?",
+   "sozlashuv_kirill": "НБАдаги биринчи қора танли тренер ким эди?",
+   "revised": true,
+   "draft": {
+    "rasmiy": "NBA tarixida jamoani boshqargan birinchi qora tanli murabbiy kim bo'lgan?",
+    "sozlashuv": "NBAdagi birinchi qora tanli trener kim edi?",
+    "sozlashuv_kirill": "НБАдаги биринчи қора танли тренер ким эди?"
+   },
+   "note": "rasmiy echoed the passage phrase 'birinchi qora tanli murabbiy' verbatim; reworded"
+  },
+  {
+   "id": "wiki763385_9",
+   "rasmiy": "Nega xristian rohiblari qora rangli liboslar kiyishadi, bu nimani bildiradi?",
+   "sozlashuv": "monaxlar nega qora kiyim kiyib yurishadi?",
+   "sozlashuv_kirill": "монахлар нега қора кийим кийиб юришади?",
+   "revised": false
+  },
+  {
+   "id": "wiki763438_1",
+   "rasmiy": "Futbolchi Jeymi Adams 2014-yilda Wigtown va Bladnoch klubiga nima sababdan o'tgan?",
+   "sozlashuv": "Jeymi Adams nega Wigtownga otgan, sababi nima ekan?",
+   "sozlashuv_kirill": "Жейми Адамс нега Вигтаунга ўтган, сабаби нима экан?",
+   "revised": true,
+   "draft": {
+    "rasmiy": "Futbolchi Jeymi Adams 2014-yilda Wigtown and Bladnoch klubiga nima sababdan o'tgan?",
+    "sozlashuv": "Jeymi Adams nega Wigtownga otgan, sababi nima ekan?",
+    "sozlashuv_kirill": "Жейми Адамс нега Вигтаунга ўтган, сабаби нима экан?"
+   },
+   "note": "English 'and' inside an Uzbek sentence; replaced with 'va'"
+  },
+  {
+   "id": "wiki763698_3",
+   "rasmiy": "Avstraliyadagi Dulwich Hill mavzesiga tramvaylar qaysi yillargacha qatnab turgan?",
+   "sozlashuv": "Dulwich Hillda tramvay qachon yopilib ketgan?",
+   "sozlashuv_kirill": "Далвич Хиллда трамвай қачон ёпилиб кетган?",
+   "revised": false
+  },
+  {
+   "id": "wiki763828_0",
+   "rasmiy": "Malta fuqarolari o'z pasporti bilan nechta mamlakatga vizasiz kira oladi?",
+   "sozlashuv": "Malta pasporti bor odam qancha davlatga vizasiz kira oladi?",
+   "sozlashuv_kirill": "Мальта паспорти бор одам қанча давлатга визасиз кира олади?",
+   "revised": false
+  },
+  {
+   "id": "wiki763842_1",
+   "rasmiy": "Xorvatiya kommunistlari qachon bir nechta partiya ishtirokidagi erkin saylov o'tkazishga qaror qilgan?",
+   "sozlashuv": "Xorvatiyada kompartiya qachon erkin saylov qilishga qaror qilgan?",
+   "sozlashuv_kirill": "Хорватияда компартия қачон эркин сайлов қилишга қарор қилган?",
+   "revised": false
+  },
+  {
+   "id": "wiki764567_3",
+   "rasmiy": "Mark Petrovsius Moskva Patriarxiyasi jurnalida Troitse-Sergiyev lavrasi haqida qaysi yillarda maqola chiqargan?",
+   "sozlashuv": "Mark Petrovsius lavra haqidagi maqolalarini qachon yozgan?",
+   "sozlashuv_kirill": "Марк Петровсиус лавра ҳақидаги мақолаларини қачон ёзган?",
+   "revised": false
+  },
+  {
+   "id": "wiki765199_1",
+   "rasmiy": "Yangi Zelandiyaning maori tilidagi \"Aotearoa\" nomi qanday tarjima qilinadi?",
+   "sozlashuv": "Aotearoa degani nima degani, tarjimasi qanaqa?",
+   "sozlashuv_kirill": "Аотеароа дегани нима дегани, таржимаси қанақа?",
+   "revised": false
+  },
+  {
+   "id": "wiki765243_1",
+   "rasmiy": "Pol Zipser NBA draftida qaysi klub tomonidan nechanchi raqam ostida tanlangan?",
+   "sozlashuv": "Zipserni draftda kim olgan, nechanchi bolib?",
+   "sozlashuv_kirill": "Зипсерни драфтда ким олган, нечанчи бўлиб?",
+   "revised": false
+  },
+  {
+   "id": "wiki766375_3",
+   "rasmiy": "Tennischi Mel Pursel o'yinchilik faoliyatidan keyin qaysi universitetda murabbiy bo'lib ishlagan?",
+   "sozlashuv": "Mel Purselning trenerlik qilgan joyi qayer, qaysi universitet?",
+   "sozlashuv_kirill": "Мел Пурселнинг тренерлик қилган жойи қаер, қайси университет?",
+   "revised": false
+  },
+  {
+   "id": "wiki766874_0",
+   "rasmiy": "Tennischi Bill Jonston necha marta AQSh chempionatida ikkinchi o'rinda qolgan?",
+   "sozlashuv": "Jonston AQSh chempionatida necha marta finalda yutqazgan?",
+   "sozlashuv_kirill": "Жонстон АҚШ чемпионатида неча марта финалда ютқазган?",
+   "revised": true,
+   "draft": {
+    "rasmiy": "Tennischi Bill Jonston AQSh chempionatida necha marta ikkinchi o'rinni egallagan?",
+    "sozlashuv": "Jonston AQSh chempionatida necha marta finalda yutqazgan?",
+    "sozlashuv_kirill": "Жонстон АҚШ чемпионатида неча марта финалда ютқазган?"
+   },
+   "note": "rasmiy copied the passage sentence 'AQSh chempionatida ... marta ikkinchi o'rinni egallagan'; reworded"
+  },
+  {
+   "id": "wiki767574_3",
+   "rasmiy": "Jovanni Rivera futbolni tugatgach, qaysi partiyadan Italiya parlamentiga saylangan?",
+   "sozlashuv": "Rivera futbolni tashlab qaysi partiyadan deputat bolgan?",
+   "sozlashuv_kirill": "Ривера футболни ташлаб қайси партиядан депутат бўлган?",
+   "revised": false
+  },
+  {
+   "id": "wiki767624_1",
+   "rasmiy": "\"Bird Box\" filmida odamlar nima sababdan o'z joniga qasd qila boshlaydi?",
+   "sozlashuv": "Bird Box kinosida odamlar nega ozini oldirib qoyadi?",
+   "sozlashuv_kirill": "Bird Box киносида одамлар нега ўзини ўлдириб қўяди?",
+   "revised": false
+  },
+  {
+   "id": "wiki768367_5",
+   "rasmiy": "Ko'pchilik bir voqeani bir xilda noto'g'ri eslashini psixologlar qanday sabablar bilan tushuntiradi?",
+   "sozlashuv": "nega kopchilik bitta narsani xato eslab qoladi, psixologlar nima deydi?",
+   "sozlashuv_kirill": "нега кўпчилик битта нарсани хато эслаб қолади, психологлар нима дейди?",
+   "revised": false
+  },
+  {
+   "id": "wiki768417_1",
+   "rasmiy": "\"Qozoqfilm\" kinostudiyasi 1991-yildan beri qancha film ishlab chiqargan?",
+   "sozlashuv": "Qozoqfilm 91dan beri nechta kino olgan?",
+   "sozlashuv_kirill": "Қозоқфильм 91дан бери нечта кино олган?",
+   "revised": false
+  },
+  {
+   "id": "wiki768976_0",
+   "rasmiy": "Yaponiyalik tennischi Shingo Kunieda eng uzun g'alabali seriyasida ketma-ket nechta o'yin yutgan?",
+   "sozlashuv": "Kunieda eng kopi bilan ketma-ket nechta match yutgan?",
+   "sozlashuv_kirill": "Куниэда энг кўпи билан кетма-кет нечта матч ютган?",
+   "revised": false
+  }
+ ]
+}

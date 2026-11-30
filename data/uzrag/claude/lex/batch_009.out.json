@@ -1,0 +1,200 @@
+{
+  "model": "claude-opus-5-5",
+  "stage": "draft+critic",
+  "batch_in": "data/uzrag/claude/lex/batch_009.json",
+  "items": [
+    {
+      "id": "lex5013007_5013799",
+      "rasmiy": "Kollejni oxirigacha o'qimay tashlab ketgan talabaga qanday hujjat beriladi?",
+      "sozlashuv": "kollejni bitirmasdan ketsam qanaqa dokument berishadi",
+      "sozlashuv_kirill": "коллежни битирмасдан кетсам қанақа документ беришади",
+      "revised": false
+    },
+    {
+      "id": "lex6257288_6258963",
+      "rasmiy": "Korxonada jamoa shartnomasini tuzish uchun muzokara boshlashni qaysi tomon taklif qilishi mumkin?",
+      "sozlashuv": "kollektiv dogovor tuzishni kim boshlab berishi mumkin, ishchilarmi yo rahbariyat?",
+      "sozlashuv_kirill": "коллектив договор тузишни ким бошлаб бериши мумкин, ишчиларми ё раҳбарият?",
+      "revised": false
+    },
+    {
+      "id": "lex6445145_6446102",
+      "rasmiy": "Konstitutsiyaviy sud sudyalari qancha muddatga saylanadi?",
+      "sozlashuv": "konstitutsion sudga sudya nechchi yilga saylanarkan",
+      "sozlashuv_kirill": "конституцион судга судья неччи йилга сайланаркан",
+      "revised": false
+    },
+    {
+      "id": "lex97664_8044504",
+      "rasmiy": "Avtomobil yo'lini ruxsatsiz kovlab, keyin tiklamagan odamga qaysi idora jarima soladi?",
+      "sozlashuv": "yolni kovlab tashlab ketishsa qaysi organ shtraf soladi",
+      "sozlashuv_kirill": "йўлни ковлаб ташлаб кетишса қайси орган штраф солади",
+      "revised": false
+    },
+    {
+      "id": "lex104720_158603",
+      "rasmiy": "Nikohdan o'tish uchun ariza topshirgach, odatda qancha muddat kutish kerak?",
+      "sozlashuv": "zagsga ariza bersak rospisgacha necha kun kutamiz",
+      "sozlashuv_kirill": "загсга ариза берсак росписгача неча кун кутамиз",
+      "revised": false
+    },
+    {
+      "id": "lex106136_148665",
+      "rasmiy": "Buziladigan uyni boshqa joyga ko'chirib qayta qurish tartibini qaysi davlat organi belgilaydi?",
+      "sozlashuv": "uy snosga tushsa, boshqa joyga kochirib qurish qoidasini kim tasdiqlaydi",
+      "sozlashuv_kirill": "уй сносга тушса, бошқа жойга кўчириб қуриш қоидасини ким тасдиқлайди",
+      "revised": false
+    },
+    {
+      "id": "lex111189_155980",
+      "rasmiy": "Shartnomani o'zgartirish haqidagi taklifimga sherigim javob bermasa, qancha kutgach sudga murojaat qilsam bo'ladi?",
+      "sozlashuv": "dogovorni ozgartirishni sorasam javob bermayapti, qachon sudga bersam boladi",
+      "sozlashuv_kirill": "договорни ўзгартиришни сўрасам жавоб бермаяпти, қачон судга берсам бўлади",
+      "revised": false
+    },
+    {
+      "id": "lex111453_2734590",
+      "rasmiy": "Tadbirkorni qonunsiz tekshirishni takrorlagan mansabdor shaxsga qanday jinoiy jazo beriladi?",
+      "sozlashuv": "nezakonniy proverka uchun shtraf olgan proverkachi yana shunday qilsa qanaqa jazo bor",
+      "sozlashuv_kirill": "незаконный проверка учун штраф олган проверкачи яна шундай қилса қанақа жазо бор",
+      "revised": true,
+      "draft": {
+        "rasmiy": "Tadbirkorni qonunsiz tekshirishni takrorlagan mansabdor shaxsga qanday jinoiy jazo beriladi?",
+        "sozlashuv": "biznesimni nezakonniy proverka qilishdi, buning uchun proverkachiga qanaqa jazo bor",
+        "sozlashuv_kirill": "бизнесимни незаконный проверка қилишди, бунинг учун проверкачига қанақа жазо бор"
+      },
+      "note": "sozlashuv dropped the repeat-offence condition (first offence is a different, administrative norm); restored it to match rasmiy"
+    },
+    {
+      "id": "lex152653_153315",
+      "rasmiy": "Qo'shnim o'z yeri orqali o'tishga ruxsat bermasa, bu huquqni qanday yo'l bilan olish mumkin?",
+      "sozlashuv": "qoshni yeridan otishga ruxsat bermayapti, nima qilsa boladi",
+      "sozlashuv_kirill": "қўшни еридан ўтишга рухсат бермаяпти, нима қилса бўлади",
+      "revised": false
+    },
+    {
+      "id": "lex180552_196540",
+      "rasmiy": "Mukofot va'dasi bekor qilinsa, topshiriqni bajarish uchun pul sarflagan kishiga xarajati qancha miqdorgacha qoplanadi?",
+      "sozlashuv": "mukofot eloni otmen qilinsa, sarflagan pulimni qaytarishadimi, qanchagacha",
+      "sozlashuv_kirill": "мукофот эълони отмен қилинса, сарфлаган пулимни қайтаришадими, қанчагача",
+      "revised": false
+    },
+    {
+      "id": "lex2876354_2885909",
+      "rasmiy": "Xorijdagi O'zbekiston elchixonalari rasmiy ehtiyoj uchun olib kiradigan yuklarga qanday bojxona imtiyozi beriladi?",
+      "sozlashuv": "chet eldagi posolstvomizga tamojnyada qanaqa lgotalar bor",
+      "sozlashuv_kirill": "чет элдаги посольствомизга таможняда қанақа льготалар бор",
+      "revised": false
+    },
+    {
+      "id": "lex4674902_4679505",
+      "rasmiy": "Soliq tekshiruvida ekspertiza tayinlansa, tekshirilayotgan korxona qanday huquqlarga ega bo'ladi?",
+      "sozlashuv": "nalogovaya proverkada ekspert qoyishsa, men nimalar qila olaman",
+      "sozlashuv_kirill": "налоговая проверкада эксперт қўйишса, мен нималар қила оламан",
+      "revised": false
+    },
+    {
+      "id": "lex5013007_5013966",
+      "rasmiy": "Qaysi toifadagi talabalar yotoqxonada bepul yashash huquqiga ega?",
+      "sozlashuv": "obshagada kimlar tekinga yashashi mumkin",
+      "sozlashuv_kirill": "общагада кимлар текинга яшаши мумкин",
+      "revised": false
+    },
+    {
+      "id": "lex6257288_6260215",
+      "rasmiy": "Muddatli mehnat shartnomasi eng ko'pi bilan necha yilga tuzilishi mumkin?",
+      "sozlashuv": "srochniy trudovoy dogovorni maksimum necha yilga tuzsa boladi",
+      "sozlashuv_kirill": "срочный трудовой договорни максимум неча йилга тузса бўлади",
+      "revised": false
+    },
+    {
+      "id": "lex6445145_6445392",
+      "rasmiy": "Qoraqalpog'iston Respublikasi fuqarosi bir vaqtning o'zida qaysi davlat fuqarosi ham sanaladi?",
+      "sozlashuv": "qoraqalpogistonliklarning grajdanstvosi qanaqa, ozbekistonnikimi yo alohida",
+      "sozlashuv_kirill": "қорақалпоғистонликларнинг гражданствоси қанақа, ўзбекистонникими ё алоҳида",
+      "revised": false
+    },
+    {
+      "id": "lex97664_5451178",
+      "rasmiy": "Ishga joylashtiruvchi xususiy agentlik rahbari Migratsiya agentligiga hisobot bermasa, qancha jarima to'laydi?",
+      "sozlashuv": "chastniy kadrovoy agentlik migratsiyaga otchyot bermasa qancha shtraf",
+      "sozlashuv_kirill": "частный кадровый агентлик миграцияга отчёт бермаса қанча штраф",
+      "revised": true,
+      "draft": {
+        "rasmiy": "Xususiy bandlik agentligi rahbari faoliyati haqidagi ma'lumotni Migratsiya agentligiga topshirmasa, qancha jarima to'laydi?",
+        "sozlashuv": "chastniy kadrovoy agentlik migratsiyaga otchyot bermasa qancha shtraf",
+        "sozlashuv_kirill": "частный кадровый агентлик миграцияга отчёт бермаса қанча штраф"
+      },
+      "note": "rasmiy copied passage phrases ('xususiy bandlik agentligi', 'faoliyati haqidagi ma'lumot'); paraphrased with everyday words"
+    },
+    {
+      "id": "lex104720_159746",
+      "rasmiy": "Tug'ilish, nikoh kabi yozuvlar qayd etilgan daftarlar FHDYO arxivida necha yil saqlanadi?",
+      "sozlashuv": "zagsda eski yozuvlar kitobi nechchi yilgacha saqlanarkan",
+      "sozlashuv_kirill": "загсда эски ёзувлар китоби неччи йилгача сақланаркан",
+      "revised": false
+    },
+    {
+      "id": "lex106136_8498570",
+      "rasmiy": "Vasiylikdagi bolaga tegishli uyni boshqa uyga almashtirish uchun kimning ruxsati kerak?",
+      "sozlashuv": "opekadagi bolaning kvartirasini obmen qilish uchun kimdan razreshenie olish kerak",
+      "sozlashuv_kirill": "опекадаги боланинг квартирасини обмен қилиш учун кимдан разрешение олиш керак",
+      "revised": false
+    },
+    {
+      "id": "lex111189_6647335",
+      "rasmiy": "Qo'shnining yeridan tashqari yana qaysi ko'chmas mulkidan qisman foydalanish huquqini rasmiylashtirish mumkin?",
+      "sozlashuv": "servitutni yerdan boshqa nimalarga qoysa boladi",
+      "sozlashuv_kirill": "сервитутни ердан бошқа нималарга қўйса бўлади",
+      "revised": false
+    },
+    {
+      "id": "lex111453_8193205",
+      "rasmiy": "Diniy adabiyotni noqonuniy tarqatgani uchun avval jarima olgan odam yana qo'lga tushsa, qanday jazo beriladi?",
+      "sozlashuv": "diniy kitob tarqatib ikkinchi marta ushlansa qanaqa jazo bor",
+      "sozlashuv_kirill": "диний китоб тарқатиб иккинчи марта ушланса қанақа жазо бор",
+      "revised": false
+    },
+    {
+      "id": "lex152653_155704",
+      "rasmiy": "Yerdan foydalanish yuzasidan bir korxonani bir yilda necha marta tekshirish mumkin?",
+      "sozlashuv": "yer boyicha proverka bir yilda necha marta kelishi mumkin",
+      "sozlashuv_kirill": "ер бўйича проверка бир йилда неча марта келиши мумкин",
+      "revised": false
+    },
+    {
+      "id": "lex180552_195459",
+      "rasmiy": "Mulk qaysi hollarda yoki qanday hujjat asosida ishonchli boshqaruvga beriladi?",
+      "sozlashuv": "mulkni doveritelniy upravleniyega berishning qanaqa yollari bor",
+      "sozlashuv_kirill": "мулкни доверительный управлениега беришнинг қанақа йўллари бор",
+      "revised": true,
+      "draft": {
+        "rasmiy": "Mulkni boshqa shaxsning ishonchli boshqaruviga topshirish qanday asoslarda yuzaga keladi?",
+        "sozlashuv": "mulkni doveritelniy upravleniyega berishning qanaqa yollari bor",
+        "sozlashuv_kirill": "мулкни доверительный управлениега беришнинг қанақа йўллари бор"
+      },
+      "note": "rasmiy mirrored the legal 'asoslarda vujudga keladi' structure and read unnaturally ('topshirish ... yuzaga keladi'); rephrased naturally"
+    },
+    {
+      "id": "lex2876354_2883432",
+      "rasmiy": "Tijorat yuk mashinasi chegaradan o'tganda transport deklaratsiyasida qanday ma'lumotlar ko'rsatiladi?",
+      "sozlashuv": "fura chegaradan otganda deklaratsiyaga nimalarni yozish kerak",
+      "sozlashuv_kirill": "фура чегарадан ўтганда декларацияга нималарни ёзиш керак",
+      "revised": false
+    },
+    {
+      "id": "lex4674902_4688907",
+      "rasmiy": "Yillik daromadi qancha bo'lgan korxona va tadbirkorlar aylanmadan soliq to'laydi?",
+      "sozlashuv": "oborotdan nalog tolash uchun daromad limiti qancha",
+      "sozlashuv_kirill": "оборотдан налог тўлаш учун даромад лимити қанча",
+      "revised": false
+    },
+    {
+      "id": "lex5013007_5013259",
+      "rasmiy": "To'qqizinchi sinfni tamomlagan o'quvchi kasb-hunar maktabida necha yil va qanday shartlarda o'qiydi?",
+      "sozlashuv": "9-sinfdan keyin kasb-hunar maktabida necha yil oqiladi, tekinmi",
+      "sozlashuv_kirill": "9-синфдан кейин касб-ҳунар мактабида неча йил ўқилади, текинми",
+      "revised": false
+    }
+  ]
+}

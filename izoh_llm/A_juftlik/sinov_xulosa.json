@@ -1,0 +1,18 @@
+{
+ "mode": "juftlik",
+ "model": "claude-opus-5",
+ "n_questions": 20,
+ "n_requests": 244,
+ "status": {
+  "ok": 244
+ },
+ "sinov_cost_usd": 2.1323,
+ "mean_output_tokens_per_request": 16.30327868852459,
+ "max_output_tokens": 173,
+ "scores": {
+  "2": 24,
+  "1": 25,
+  "0": 195
+ },
+ "est_full_batch_cost_usd": null
+}

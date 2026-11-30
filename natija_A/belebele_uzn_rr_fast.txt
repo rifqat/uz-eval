@@ -1,0 +1,39 @@
+Hujjatlar: 488, savollar: 900, qurilma: cuda
+
+> arctic Snowflake/snowflake-arctic-embed-l-v2.0
+  dtype: torch.float32
+  => nDCG@10=0.879  R@1=0.818  R@10=0.937  MRR@10=0.860  vaqt=6.6s
+
+=== Embedding modellar ===
+Model          R@1       R@5      R@10   nDCG@10    MRR@10   vaqt(s)
+--------------------------------------------------------------------
+arctic       0.818     0.914     0.937     0.879     0.860       6.6
+
+> reranker bge BAAI/bge-reranker-v2-m3
+  dtype: torch.float32
+  => nDCG@10=0.937  R@1=0.913  R@10=0.956  MRR@10=0.930  vaqt=277.3s  batch=20  xotira~3.7GB
+
+> reranker jina_v2_ml jinaai/jina-reranker-v2-base-multilingual
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+[transformers] The tokenizer you are loading from 'jinaai/jina-reranker-v2-base-multilingual' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.
+  dtype: torch.float32
+  => nDCG@10=0.923  R@1=0.888  R@10=0.954  MRR@10=0.913  vaqt=93.3s  batch=20  xotira~2.8GB
+
+> reranker gte_ml_rerank Alibaba-NLP/gte-multilingual-reranker-base
+  dtype: torch.float32
+  => nDCG@10=0.775  R@1=0.632  R@10=0.918  MRR@10=0.729  vaqt=115.9s  batch=20  xotira~2.7GB
+
+> reranker qwen3_0.6b Qwen/Qwen3-Reranker-0.6B
+  dtype: torch.float32
+  => nDCG@10=0.910  R@1=0.863  R@10=0.952  MRR@10=0.897  vaqt=791.8s  batch=20  xotira~8.5GB
+
+=== Rerankerlar (arctic top-20 ustida) ===
+Model                          R@1       R@5      R@10   nDCG@10    MRR@10   vaqt(s)
+------------------------------------------------------------------------------------
+arctic + bge                 0.913     0.951     0.956     0.937     0.930     277.3
+arctic + jina_v2_ml          0.888     0.946     0.954     0.923     0.913      93.3
+arctic + qwen3_0.6b          0.863     0.939     0.952     0.910     0.897     791.8
+arctic (rerankersiz)         0.818     0.914     0.937     0.879     0.860       0.0
+arctic + gte_ml_rerank       0.632     0.868     0.918     0.775     0.729     115.9
+
+Natijalar saqlandi: natija_A/belebele_uzn_rr_fast.json

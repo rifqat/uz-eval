@@ -1,0 +1,200 @@
+{
+  "model": "claude-opus-5-5",
+  "stage": "draft+critic",
+  "batch_in": "data/uzrag/claude/wiki/batch_006.json",
+  "items": [
+    {
+      "id": "wiki769439_0",
+      "rasmiy": "Kuchli elektr maydonida zarralar juftligi o'z-o'zidan paydo bo'lishi g'oyasini birinchi bo'lib kim va qachon ilgari surgan?",
+      "sozlashuv": "elektr maydondan elektron-pozitron jufti chiqadi degan fikrni kim birinchi aytgan, qaysi yili?",
+      "sozlashuv_kirill": "электр майдондан электрон-позитрон жуфти чиқади деган фикрни ким биринчи айтган, қайси йили?",
+      "revised": false
+    },
+    {
+      "id": "wiki769646_3",
+      "rasmiy": "IBM kompaniyasini boshqargan birinchi ayol rahbar qachon iste'foga chiqdi va uning o'rnini kim egalladi?",
+      "sozlashuv": "Romettidan keyin IBMga kim direktor boldi, u qachon ketgandi?",
+      "sozlashuv_kirill": "Рометтидан кейин IBMга ким директор бўлди, у қачон кетганди?",
+      "revised": false
+    },
+    {
+      "id": "wiki770082_13",
+      "rasmiy": "Nemis xalq rivoyatiga ko'ra Ryurik va uning ikki ukasiga qaysi knyazliklar tekkan?",
+      "sozlashuv": "nemis rivoyatida Ryurik va ukalariga qaysi shaharlar tekkan ekan?",
+      "sozlashuv_kirill": "немис ривоятида Рюрик ва укаларига қайси шаҳарлар теккан экан?",
+      "revised": true,
+      "draft": {
+        "rasmiy": "Nemis xalq rivoyatiga ko'ra Ryurik va uning ikki ukasiga qaysi knyazliklar tegib qolgan?",
+        "sozlashuv": "nemis rivoyatida Ryurik va ukalariga qaysi shaharlar tekkan ekan?",
+        "sozlashuv_kirill": "немис ривоятида Рюрик ва укаларига қайси шаҳарлар теккан экан?"
+      },
+      "note": "rasmiy: 'tegib qolgan' (accidentally touched/fell) is unnatural for a share of inheritance in literary Uzbek; replaced with 'tekkan'"
+    },
+    {
+      "id": "wiki770383_2",
+      "rasmiy": "Basketbolchi TaShawn Thomas Isroilda nima sababdan va qancha muddatga o'yinlardan chetlatilgan?",
+      "sozlashuv": "TaShawn Thomasni Isroilda nimaga diskvalifikatsiya qilishgan, necha oyga?",
+      "sozlashuv_kirill": "ТаШон Томасни Исроилда нимага дисквалификация қилишган, неча ойга?",
+      "revised": false
+    },
+    {
+      "id": "wiki771071_5",
+      "rasmiy": "Dolli Parton AQSh Kongressi kutubxonasidan qanday mukofot olgan va bu qachon bo'lgan?",
+      "sozlashuv": "Dolly Partonga Kongress kutubxonasi qanaqa medal bergan, qaysi yili?",
+      "sozlashuv_kirill": "Долли Партонга Конгресс кутубхонаси қанақа медаль берган, қайси йили?",
+      "revised": false
+    },
+    {
+      "id": "wiki771425_0",
+      "rasmiy": "Hind aktrisasi Pandari Bai qaysi tillarda va taxminan nechta filmda rol o'ynagan?",
+      "sozlashuv": "Pandari Bai jami qancha filmda chiqqan, qaysi tillardagi kinolarda?",
+      "sozlashuv_kirill": "Пандари Бай жами қанча фильмда чиққан, қайси тиллардаги киноларда?",
+      "revised": false
+    },
+    {
+      "id": "wiki771515_6",
+      "rasmiy": "Sovet televideniyesidagi «To'liq uy» (Anshlag) hazil ko'rsatuvi birinchi marta qachon efirga uzatilgan?",
+      "sozlashuv": "sovet paytidagi Toliq uy (Anshlag) hazil peredachasi qachon boshlangan?",
+      "sozlashuv_kirill": "совет пайтидаги Тўлиқ уй (Аншлаг) ҳазил передачаси қачон бошланган?",
+      "revised": false
+    },
+    {
+      "id": "wiki771768_2",
+      "rasmiy": "Shannyn Sossamon bosh rolda o'ynagan «40 kun va 40 tun» komediyasi qancha daromad keltirgan?",
+      "sozlashuv": "Sossamon chiqqan 40 Days and 40 Nights kinosi prokatda qancha yiggan?",
+      "sozlashuv_kirill": "Соссамон чиққан 40 Days and 40 Nights киноси прокатда қанча йиғган?",
+      "revised": false
+    },
+    {
+      "id": "wiki772011_0",
+      "rasmiy": "Aaron Gray maktabni tugatgach, qaysi universitet basketbol jamoasiga borishni tanlagan?",
+      "sozlashuv": "Aaron Gray shkoladan keyin qaysi kollej jamoasini tanlagan ekan?",
+      "sozlashuv_kirill": "Аарон Грей школадан кейин қайси коллеж жамоасини танлаган экан?",
+      "revised": false
+    },
+    {
+      "id": "wiki772217_6",
+      "rasmiy": "Suzuvchi Annet Kellermanning xoki vafotidan keyin qayerga sochib yuborilgan?",
+      "sozlashuv": "Annet Kellerman vafot etgach kulini qayerga sepishgan ekan?",
+      "sozlashuv_kirill": "Аннет Келлерман вафот этгач кулини қаерга сепишган экан?",
+      "revised": false
+    },
+    {
+      "id": "wiki772363_1",
+      "rasmiy": "Avstraliyadagi Walkley jurnalistika mukofotlarini kim va qaysi yili ta'sis etgan?",
+      "sozlashuv": "Walkley mukofotini kim boshlagan, qaysi yildan beri beriladi?",
+      "sozlashuv_kirill": "Уолкли мукофотини ким бошлаган, қайси йилдан бери берилади?",
+      "revised": false
+    },
+    {
+      "id": "wiki772557_11",
+      "rasmiy": "Anna Shcherbakova oyog'i singanidan keyin qaysi to'rt aylanishli sakrashni o'zlashtirgan?",
+      "sozlashuv": "Sherbakova oyogi sinib qolgandan keyin qaysi kvadni organgan?",
+      "sozlashuv_kirill": "Шербакова оёғи синиб қолгандан кейин қайси квадни ўрганган?",
+      "revised": false
+    },
+    {
+      "id": "wiki773891_3",
+      "rasmiy": "David Aebischer darvozabonlik qilgan Shveysariya yoshlar terma jamoasi 1998-yilgi jahon chempionatida qanday natija ko'rsatgan?",
+      "sozlashuv": "1998 yilgi yoshlar chempionatida Aebischer bilan Shveysariya nechanchi orin olgan?",
+      "sozlashuv_kirill": "1998 йилги ёшлар чемпионатида Эбишер билан Швейцария нечанчи ўрин олган?",
+      "revised": false
+    },
+    {
+      "id": "wiki775947_1",
+      "rasmiy": "Bahraynda qizlar uchun ochilgan ilk dunyoviy maktab qanday nomlangan va qachon tashkil topgan?",
+      "sozlashuv": "Bahraynda qizlarga birinchi oddiy shkola qachon ochilgan, nomi nima?",
+      "sozlashuv_kirill": "Баҳрайнда қизларга биринчи оддий школа қачон очилган, номи нима?",
+      "revised": false
+    },
+    {
+      "id": "wiki776364_0",
+      "rasmiy": "Koreyalik qo'shiqchi Bae Seul-ki ikkinchi albomining nomi nima va u qachon chiqqan?",
+      "sozlashuv": "Bae Seul-kining ikkinchi albomi qanaqa nomda, qachon chiqqandi?",
+      "sozlashuv_kirill": "Бэ Сил-гининг иккинчи альбоми қанақа номда, қачон чиққанди?",
+      "revised": false
+    },
+    {
+      "id": "wiki776716_0",
+      "rasmiy": "Krakatau vulqoni atrofidagi orollar guruhiga nechta katta orol kiradi va ular qanday nomlanadi?",
+      "sozlashuv": "Krakatauda nechta katta orol bor, nomlari nima?",
+      "sozlashuv_kirill": "Кракатауда нечта катта орол бор, номлари нима?",
+      "revised": true,
+      "draft": {
+        "rasmiy": "Krakatau vulqoni atrofidagi orollar guruhi nechta asosiy oroldan iborat va ularning nomlari qanday?",
+        "sozlashuv": "Krakatauda nechta katta orol bor, nomlari nima?",
+        "sozlashuv_kirill": "Кракатауда нечта катта орол бор, номлари нима?"
+      },
+      "note": "rasmiy copied the passage span 'asosiy oroldan iborat'; paraphrased as 'nechta katta orol kiradi'"
+    },
+    {
+      "id": "wiki776906_1",
+      "rasmiy": "Lilya Budjurovaning uyida qachon va kimga oid jinoyat ishi yuzasidan tintuv qilingan?",
+      "sozlashuv": "Budjurovanikida obisk qachon bolgan, kimning ishi boyicha?",
+      "sozlashuv_kirill": "Буджурованикида обиск қачон бўлган, кимнинг иши бўйича?",
+      "revised": false
+    },
+    {
+      "id": "wiki777206_1",
+      "rasmiy": "Amerikalik voleybolchi Micha Hancock qachon va qaysi shaharda dunyoga kelgan?",
+      "sozlashuv": "Micha Hancock qayerlik, nechanchi yilda tugilgan?",
+      "sozlashuv_kirill": "Мика Хэнкок қаерлик, нечанчи йилда туғилган?",
+      "revised": false
+    },
+    {
+      "id": "wiki777372_7",
+      "rasmiy": "Tennischi Ilie Nastase 2018-yilda nima sababdan politsiya tomonidan hibsga olingan?",
+      "sozlashuv": "Nastaseni 2018 yili politsiya nima uchun ushlab olgan?",
+      "sozlashuv_kirill": "Настасени 2018 йили полиция нима учун ушлаб олган?",
+      "revised": false
+    },
+    {
+      "id": "wiki777633_8",
+      "rasmiy": "Irina Deryugina qaysi yili va nima uchun Malika Olga ordenining birinchi darajasi bilan taqdirlangan?",
+      "sozlashuv": "Deryuginaga Olga ordenining 1-darajasini qachon berishgan, nima uchun?",
+      "sozlashuv_kirill": "Дерюгинага Ольга орденининг 1-даражасини қачон беришган, нима учун?",
+      "revised": false
+    },
+    {
+      "id": "wiki778153_1",
+      "rasmiy": "Eton devor o'yinida jamoa qanday qilib ochko to'playdi va har bir harakat qanchaga baholanadi?",
+      "sozlashuv": "Eton devor oyinida ochkolar qanaqa hisoblanadi, nimaga necha ochko?",
+      "sozlashuv_kirill": "Итон девор ўйинида очколар қанақа ҳисобланади, нимага неча очко?",
+      "revised": false
+    },
+    {
+      "id": "wiki778763_0",
+      "rasmiy": "Adidas Brazuca to'pining nomi qanday usulda tanlangan, yana qaysi nomlar taklif qilingan edi?",
+      "sozlashuv": "Brazuka degan nomni qanaqa tanlashgan, yana qanday variantlar bor edi?",
+      "sozlashuv_kirill": "Бразука деган номни қанақа танлашган, яна қандай вариантлар бор эди?",
+      "revised": false
+    },
+    {
+      "id": "wiki780398_0",
+      "rasmiy": "Badiiy gimnastikada 16 yoshida Olimpiada g'olibi bo'lgan birinchi sportchi kim edi?",
+      "sozlashuv": "16 yoshda olimpiada chempioni bolgan birinchi gimnastka kim ekan?",
+      "sozlashuv_kirill": "16 ёшда олимпиада чемпиони бўлган биринчи гимнастка ким экан?",
+      "revised": false
+    },
+    {
+      "id": "wiki780832_0",
+      "rasmiy": "Kamerunlik futbolchi Estelle Johnson avval qaysi klublar safida o'ynagan?",
+      "sozlashuv": "Estelle Johnson oldin qaysi komandalarda oynagan?",
+      "sozlashuv_kirill": "Эстель Жонсон олдин қайси командаларда ўйнаган?",
+      "revised": true,
+      "draft": {
+        "rasmiy": "Kamerun terma jamoasi himoyachisi Estelle Johnson avval qaysi klublarda o'ynagan?",
+        "sozlashuv": "Estelle Johnson oldin qaysi komandalarda oynagan?",
+        "sozlashuv_kirill": "Эстель Жонсон олдин қайси командаларда ўйнаган?"
+      },
+      "note": "rasmiy near-verbatim copied 'Kamerun terma jamoasida himoyachi' from the passage; rephrased as 'Kamerunlik futbolchi'"
+    },
+    {
+      "id": "wiki781971_1",
+      "rasmiy": "Seit Toirov deportatsiyadan keyin O'zbekistonda qayerda va qanday ishda ishlagan?",
+      "sozlashuv": "Seit Toirov surgundan keyin qayerga borgan, nima ishlagan?",
+      "sozlashuv_kirill": "Сеит Тоиров сургундан кейин қаерга борган, нима ишлаган?",
+      "revised": false
+    }
+  ]
+}

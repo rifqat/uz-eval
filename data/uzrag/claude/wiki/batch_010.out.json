@@ -1,0 +1,218 @@
+{
+  "model": "claude-opus-5-5",
+  "stage": "draft+critic",
+  "batch_in": "data/uzrag/claude/wiki/batch_010.json",
+  "items": [
+    {
+      "id": "wiki882432_1",
+      "rasmiy": "Kolumb 1492-yilda Hindistonga dengiz orqali yo'l izlab, aslida qaysi orollarga borib qolgan?",
+      "sozlashuv": "Kolumb Hindistonga ketyapman deb qaysi orollarga chiqib qolgan?",
+      "sozlashuv_kirill": "Колумб Ҳиндистонга кетяпман деб қайси оролларга чиқиб қолган?",
+      "revised": true,
+      "draft": {
+        "rasmiy": "Kolumb Hindistonga dengiz yo'lini izlab, 1492-yilda aslida qaysi orollarga borib qolgan?",
+        "sozlashuv": "Kolumb Hindistonga ketyapman deb qaysi orollarga chiqib qolgan?",
+        "sozlashuv_kirill": "Колумб Ҳиндистонга кетяпман деб қайси оролларга чиқиб қолган?"
+      },
+      "note": "rasmiy copied 'Hindistonga dengiz yo'lini' verbatim; paraphrased"
+    },
+    {
+      "id": "wiki899239_4",
+      "rasmiy": "Pokistonning Charsadda shahrida kollej direktori talaba tomonidan nima sababdan o'ldirilgan?",
+      "sozlashuv": "Charsaddada kollej direktorini talaba nimaga oldirib qoygan?",
+      "sozlashuv_kirill": "Чарсаддада коллеж директорини талаба нимага ўлдириб қўйган?",
+      "revised": false
+    },
+    {
+      "id": "wiki9039_0",
+      "rasmiy": "2010-yilda Chilidagi shaxtada konchilar yer ostida necha kun qamalib qolgan?",
+      "sozlashuv": "2010da Chilida shaxtyorlar necha kun yer tagida qolib ketgan?",
+      "sozlashuv_kirill": "2010да Чилида шахтёрлар неча кун ер тагида қолиб кетган?",
+      "revised": false
+    },
+    {
+      "id": "wiki910049_2",
+      "rasmiy": "«Siroj ul-muslimin» asariga ko'ra, Alisher Navoiy aqidada qaysi yo'nalishga mansub bo'lgan?",
+      "sozlashuv": "Siroj ul-musliminga qaraganda Navoiy aqidada qaysi yolda bolgan?",
+      "sozlashuv_kirill": "Сирож ул-муслиминга қараганда Навоий ақидада қайси йўлда бўлган?",
+      "revised": true,
+      "draft": {
+        "rasmiy": "Alisher Navoiy «Siroj ul-muslimin» asarida o'zini qaysi aqidaviy yo'nalish tarafdori ekanini bildirgan?",
+        "sozlashuv": "Siroj ul-musliminga qaraganda Navoiy aqidada qaysi yolda bolgan?",
+        "sozlashuv_kirill": "Сирож ул-муслиминга қараганда Навоий ақидада қайси йўлда бўлган?"
+      },
+      "note": "rasmiy ungrammatical ('o'zini ... tarafdori ekanini'); rewritten"
+    },
+    {
+      "id": "wiki920669_0",
+      "rasmiy": "Yeldes Tiyesovning tug'ilgan sanasi hujjatlarda nega 1-mart qilib yozilgan?",
+      "sozlashuv": "Tiyesovning tugilgan kuni nimaga dokumentlarda 1-mart bop qolgan?",
+      "sozlashuv_kirill": "Тиесовнинг туғилган куни нимага документларда 1-март бўп қолган?",
+      "revised": true,
+      "draft": {
+        "rasmiy": "Yeldes Tiyesovning hujjatlarida tug'ilgan kuni nima sababdan mart oyining boshi deb ko'rsatilgan?",
+        "sozlashuv": "Tiyesovning tugilgan kuni nimaga dokumentlarda 1-mart bop qolgan?",
+        "sozlashuv_kirill": "Тиесовнинг туғилган куни нимага документларда 1-март бўп қолган?"
+      },
+      "note": "rasmiy near-verbatim 'mart oyining ... deb ko'rsatilgan'; paraphrased"
+    },
+    {
+      "id": "wiki921330_3",
+      "rasmiy": "Xonanda Alekseevning «Mening yulduzim» nomli albomi rasman qaysi kuni chiqqan?",
+      "sozlashuv": "Alekseev Mening yulduzim albomini qachon chiqargandi?",
+      "sozlashuv_kirill": "Алексеев Менинг юлдузим альбомини қачон чиқарганди?",
+      "revised": false
+    },
+    {
+      "id": "wiki923087_2",
+      "rasmiy": "«Haepiniseu» serialida Xan Tae Seok nega kasallikka davo topishga shunchalik intiladi?",
+      "sozlashuv": "Haepiniseu doramasida Xan Tae Seok nimaga lekarstvo qidiryapti?",
+      "sozlashuv_kirill": "Хэпинисеу дорамасида Хан Тэ Сок нимага лекарство қидиряпти?",
+      "revised": false
+    },
+    {
+      "id": "wiki924711_5",
+      "rasmiy": "Qo'l bilagidan yaralanib qon ketayotgan odamga birinchi yordam qanday ko'rsatiladi?",
+      "sozlashuv": "Bilagi kesilib qon oqyapti, darrov nima qilish kerak?",
+      "sozlashuv_kirill": "Билаги кесилиб қон оқяпти, дарров нима қилиш керак?",
+      "revised": false
+    },
+    {
+      "id": "wiki924974_2",
+      "rasmiy": "Materialshunoslik fanida materiallarning asosiy turlari qaysilar hisoblanadi?",
+      "sozlashuv": "Materialshunoslikda materiallarni qanaqa katta guruhlarga bolishadi?",
+      "sozlashuv_kirill": "Материалшуносликда материалларни қанақа катта гуруҳларга бўлишади?",
+      "revised": true,
+      "draft": {
+        "rasmiy": "Materialshunoslik fanida materiallarning asosiy turlari qaysilar hisoblanadi?",
+        "sozlashuv": "Materialshunoslikda materiallarni nechta katta guruhga ajratishadi?",
+        "sozlashuv_kirill": "Материалшуносликда материалларни нечта катта гуруҳга ажратишади?"
+      },
+      "note": "sozlashuv asked 'how many' while rasmiy asks 'which'; aligned to the same need"
+    },
+    {
+      "id": "wiki926079_1",
+      "rasmiy": "2003-yilgi NBA draftidan qaysi o'yinchi butun karyerasini o'zini tanlagan jamoada o'tkazgan?",
+      "sozlashuv": "2003 NBA draftida kim bir umr bitta komandada oynagan?",
+      "sozlashuv_kirill": "2003 NBA драфтида ким бир умр битта командада ўйнаган?",
+      "revised": false
+    },
+    {
+      "id": "wiki930180_0",
+      "rasmiy": "Bijapurdan Huvina Hipparagi shahriga qanday transportda va qaysi shaharlar orqali yetib boriladi?",
+      "sozlashuv": "Bijapurdan Huvina Hipparagiga nimada, qayerdan otib borsa boladi?",
+      "sozlashuv_kirill": "Бижапурдан Ҳувина Ҳиппарагига нимада, қаердан ўтиб борса бўлади?",
+      "revised": true,
+      "draft": {
+        "rasmiy": "Huvina Hipparagi shahriga Bijapurdan qanday transport bilan va qaysi yo'l orqali borish mumkin?",
+        "sozlashuv": "Bijapurdan Huvina Hipparagiga avtobusda qanaqa borsa boladi?",
+        "sozlashuv_kirill": "Бижапурдан Ҳувина Ҳиппарагига автобусда қанақа борса бўлади?"
+      },
+      "note": "rasmiy copied 'yo'l orqali borish mumkin' verbatim; sozlashuv presupposed the bus (part of the answer); both aligned to transport+route"
+    },
+    {
+      "id": "wiki935154_3",
+      "rasmiy": "Ko'z qovog'idagi xalazionni dastlab qanday usullar bilan davolash tavsiya etiladi?",
+      "sozlashuv": "Qovoqda xalazion chiqdi, birinchi navbatda nima qilsa boladi?",
+      "sozlashuv_kirill": "Қовоқда халазион чиқди, биринчи навбатда нима қилса бўлади?",
+      "revised": false
+    },
+    {
+      "id": "wiki939672_1",
+      "rasmiy": "Markaziy Osiyoni ilmiy o'rganish soha sifatida qaysi tarixiy voqealar davrida shakllana boshlagan?",
+      "sozlashuv": "Markaziy Osiyoshunoslik qachon, nimadan boshlangan ozi?",
+      "sozlashuv_kirill": "Марказий Осиёшунослик қачон, нимадан бошланган ўзи?",
+      "revised": false
+    },
+    {
+      "id": "wiki942443_2",
+      "rasmiy": "Turkiyada ebru san'atining zamonaviy uslubida ijod qilgan rassomlar kimlar?",
+      "sozlashuv": "Turkiyada zamonaviy ebru chizadigan mashhur ustalar kimlar?",
+      "sozlashuv_kirill": "Туркияда замонавий эбру чизадиган машҳур усталар кимлар?",
+      "revised": false
+    },
+    {
+      "id": "wiki943989_4",
+      "rasmiy": "UEFA Afrika futbol konfederatsiyasi bilan hamkorlikda qaysi musobaqani o'tkazgan?",
+      "sozlashuv": "UEFA bilan CAF birgalashib qaysi kubokni otkazgandi?",
+      "sozlashuv_kirill": "УЕФА билан КАФ биргалашиб қайси кубокни ўтказганди?",
+      "revised": false
+    },
+    {
+      "id": "wiki947200_0",
+      "rasmiy": "AQShdagi ingliz tili o'qituvchilari milliy kengashi qanday mukofotlarni beradi?",
+      "sozlashuv": "Amerikadagi ingliz tili uchitellari kengashi qanaqa nagradalar beradi?",
+      "sozlashuv_kirill": "Америкадаги инглиз тили учителлари кенгаши қанақа наградалар беради?",
+      "revised": false
+    },
+    {
+      "id": "wiki949246_2",
+      "rasmiy": "WikiShia saytida maqolalarni kimlar tahrir qila oladi?",
+      "sozlashuv": "WikiShiada maqolalarni kimlar redaktirovat qilsa boladi?",
+      "sozlashuv_kirill": "Викишиада мақолаларни кимлар редактировать қилса бўлади?",
+      "revised": false
+    },
+    {
+      "id": "wiki949527_3",
+      "rasmiy": "AQShda yadro farmatsevti bo'lib ishlash uchun qanday ma'lumot va malaka talab qilinadi?",
+      "sozlashuv": "Amerikada yadroviy farmatsevt bolish uchun nima oqish kerak?",
+      "sozlashuv_kirill": "Америкада ядровий фармацевт бўлиш учун нима ўқиш керак?",
+      "revised": false
+    },
+    {
+      "id": "wiki949632_3",
+      "rasmiy": "Shoir Gjekë Marinaj «Horses» she'ri e'lon qilingach, Albaniyadan qanday yo'l bilan qochib ketgan?",
+      "sozlashuv": "Marinaj sheri chiqqandan keyin Albaniyadan qayoqqa, qanaqa qochgan?",
+      "sozlashuv_kirill": "Маринаж шеъри чиққандан кейин Албаниядан қаёққа, қанақа қочган?",
+      "revised": false
+    },
+    {
+      "id": "wiki950304_3",
+      "rasmiy": "Saraton hujayralari qanday qilib 2,6-diaminopurin ta'siriga berilmaydigan bo'lib qoladi?",
+      "sozlashuv": "Rak hujayralari 2,6-diaminopuringa nimaga tasirlanmay qoladi?",
+      "sozlashuv_kirill": "Рак ҳужайралари 2,6-диаминопуринга нимага таъсирланмай қолади?",
+      "revised": false
+    },
+    {
+      "id": "wiki951918_1",
+      "rasmiy": "Kardiojarroh Renat Akchurin yurak jarrohligi bo'yicha malakasini qaysi xorijiy klinikada oshirgan?",
+      "sozlashuv": "Akchurin Amerikada kimning klinikasida stajirovka otgan?",
+      "sozlashuv_kirill": "Акчурин Америкада кимнинг клиникасида стажировка ўтган?",
+      "revised": false
+    },
+    {
+      "id": "wiki952584_11",
+      "rasmiy": "DICOM standartidagi MPPS xizmati orqali tekshiruvga oid qanday ma'lumotlar jo'natiladi?",
+      "sozlashuv": "DICOMda MPPS degani nima, u nimalarni jonatib beradi?",
+      "sozlashuv_kirill": "DICOMда MPPS дегани нима, у нималарни жўнатиб беради?",
+      "revised": true,
+      "draft": {
+        "rasmiy": "DICOM tizimida MPPS xizmati tekshiruv haqida qanday ma'lumotlarni yuborishga imkon beradi?",
+        "sozlashuv": "DICOMda MPPS degani nima, u nimalarni jonatib beradi?",
+        "sozlashuv_kirill": "DICOMда MPPS дегани нима, у нималарни жўнатиб беради?"
+      },
+      "note": "rasmiy mirrored 'tekshiruv haqida ... yuborish imkonini beradi'; paraphrased"
+    },
+    {
+      "id": "wiki953142_2",
+      "rasmiy": "Umumiy kollektorli tranzistor sxemasi kuchaytirgichlarning qaysi qismida ko'p qo'llaniladi?",
+      "sozlashuv": "Umumiy kollektorli ulanishni usilitelning qayerida ishlatishadi?",
+      "sozlashuv_kirill": "Умумий коллекторли уланишни усилителнинг қаерида ишлатишади?",
+      "revised": false
+    },
+    {
+      "id": "wiki954029_2",
+      "rasmiy": "Faylasuf Karl Popper Darvinning tabiiy tanlanish nazariyasi haqida dastlab qanday fikrda bo'lgan?",
+      "sozlashuv": "Popper boshida Darvinning evolyutsiyasini qanaqa deb oylagan?",
+      "sozlashuv_kirill": "Поппер бошида Дарвиннинг эволюциясини қанақа деб ўйлаган?",
+      "revised": false
+    },
+    {
+      "id": "wiki954076_1",
+      "rasmiy": "Qirg'iz rassomi G'apar Aytiyev Ikkinchi jahon urushida qaysi jangda og'ir yarador bo'lgan?",
+      "sozlashuv": "Gapar Aytiyev urushda qayerda qattiq yaralangan?",
+      "sozlashuv_kirill": "Ғапар Айтиев урушда қаерда қаттиқ яраланган?",
+      "revised": false
+    }
+  ]
+}

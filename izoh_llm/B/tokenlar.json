@@ -1,0 +1,17 @@
+{
+ "model": "claude-sonnet-5-5",
+ "sample": 200,
+ "mean_input_tokens_sample": 12211.315,
+ "max_input_tokens_sample": 48184,
+ "tokens_per_char": 0.547783903881555,
+ "fixed_part_est": 1146.4033340958813,
+ "est_total_input_tokens": 13162681,
+ "n_requests": 1200,
+ "est_input_cost_batch_usd": 13.162681669996324,
+ "prices_per_mtok": {
+  "input": 2.0,
+  "output": 10.0,
+  "date": "2026-10-06",
+  "batch_discount": 0.5
+ }
+}

@@ -1,0 +1,730 @@
+{
+ "source": "Mac HF cache",
+ "cache": "/Users/roma/.cache/huggingface/hub",
+ "n": 30,
+ "total_gb": 75.52,
+ "entries": [
+  {
+   "repo": "Alibaba-NLP/gte-multilingual-base",
+   "revision": "3a27607e6a68d1ea949a635b70c7ca4796b8f574",
+   "pinned_in_code": true,
+   "set_refs_main": false,
+   "used_by": [
+    "embedder:gte_ml_base"
+   ],
+   "files": [
+    "1_Pooling/config.json",
+    "README.md",
+    "config.json",
+    "model.safetensors",
+    "modules.json",
+    "sentence_bert_config.json",
+    "special_tokens_map.json",
+    "tokenizer.json",
+    "tokenizer_config.json"
+   ],
+   "bytes": 627964733
+  },
+  {
+   "repo": "Alibaba-NLP/gte-multilingual-reranker-base",
+   "revision": "8215cf04918ba6f7b6a62bb44238ce2953d8831c",
+   "pinned_in_code": false,
+   "set_refs_main": true,
+   "used_by": [
+    "reranker:gte_ml_rerank"
+   ],
+   "files": [
+    ".gitattributes",
+    "README.md",
+    "config.json",
+    "model.safetensors",
+    "special_tokens_map.json",
+    "tokenizer.json",
+    "tokenizer_config.json"
+   ],
+   "bytes": 629028751
+  },
+  {
+   "repo": "Alibaba-NLP/new-impl",
+   "revision": "40ced75c3017eb27626c9d4ea981bde21a2662f4",
+   "pinned_in_code": false,
+   "set_refs_main": true,
+   "used_by": [
+    "remote_code"
+   ],
+   "files": [
+    "README.md",
+    "configuration.py",
+    "modeling.py"
+   ],
+   "bytes": 70786
+  },
+  {
+   "repo": "BAAI/bge-m3",
+   "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+   "pinned_in_code": false,
+   "set_refs_main": true,
+   "used_by": [
+    "embedder:bge_m3"
+   ],
+   "files": [
+    ".gitattributes",
+    "1_Pooling/config.json",
+    "config.json",
+    "config_sentence_transformers.json",
+    "imgs/.DS_Store",
+    "imgs/others.webp",
+    "modules.json",
+    "pytorch_model.bin",
+    "sentence_bert_config.json",
+    "sentencepiece.bpe.model",
+    "special_tokens_map.json",
+    "tokenizer.json",
+    "tokenizer_config.json"
+   ],
+   "bytes": 2293344560
+  },
+  {
+   "repo": "BAAI/bge-reranker-v2-gemma",
+   "revision": "1787044f8b6fb740a9de4557c3a12377f84d9e17",
+   "pinned_in_code": false,
+   "set_refs_main": true,
+   "used_by": [
+    "reranker:bge_gemma"
+   ],
+   "files": [
+    ".gitattributes",
+    "README.md",
+    "config.json",
+    "generation_config.json",
+    "model-00001-of-00003.safetensors",
+    "model-00002-of-00003.safetensors",
+    "model-00003-of-00003.safetensors",
+    "model.safetensors.index.json",
+    "special_tokens_map.json",
+    "tokenizer.json",
+    "tokenizer.model",
+    "tokenizer_config.json"
+   ],
+   "bytes": 10046461807
+  },
+  {
+   "repo": "BAAI/bge-reranker-v2-m3",
+   "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+   "pinned_in_code": false,
+   "set_refs_main": true,
+   "used_by": [
+    "reranker:bge"
+   ],
+   "files": [
+    "README.md",
+    "config.json",
+    "model.safetensors",
+    "sentencepiece.bpe.model",
+    "special_tokens_map.json",
+    "tokenizer.json",
+    "tokenizer_config.json"
+   ],
+   "bytes": 2293259337
+  },
+  {
+   "repo": "Qwen/Qwen3-Embedding-0.6B",
+   "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+   "pinned_in_code": false,
+   "set_refs_main": true,
+   "used_by": [
+    "embedder:qwen3_0.6b",
+    "embedder:qwen3_0.6b_off"
+   ],
+   "files": [
+    ".gitattributes",
+    "1_Pooling/config.json",
+    "README.md",
+    "config.json",
+    "config_sentence_transformers.json",
+    "generation_config.json",
+    "merges.txt",
+    "model.safetensors",
+    "modules.json",
+    "tokenizer.json",
+    "tokenizer_config.json",
+    "vocab.json"
+   ],
+   "bytes": 1207489041
+  },
+  {
+   "repo": "Qwen/Qwen3-Embedding-4B",
+   "revision": "5cf2132abc99cad020ac570b19d031efec650f2b",
+   "pinned_in_code": false,
+   "set_refs_main": true,
+   "used_by": [
+    "embedder:qwen3_4b",
+    "embedder:qwen3_4b_off"
+   ],
+   "files": [
+    ".gitattributes",
+    "1_Pooling/config.json",
+    "README.md",
+    "config.json",
+    "config_sentence_transformers.json",
+    "generation_config.json",
+    "merges.txt",
+    "model-00001-of-00002.safetensors",
+    "model-00002-of-00002.safetensors",
+    "model.safetensors.index.json",
+    "modules.json",
+    "tokenizer.json",
+    "tokenizer_config.json",
+    "vocab.json"
+   ],
+   "bytes": 8059521975
+  },
+  {
+   "repo": "Qwen/Qwen3-Reranker-0.6B",
+   "revision": "e61197ed45024b0ed8a2d74b80b4d909f1255473",
+   "pinned_in_code": false,
+   "set_refs_main": true,
+   "used_by": [
+    "reranker:qwen3_0.6b"
+   ],
+   "files": [
+    "chat_template.jinja",
+    "config.json",
+    "generation_config.json",
+    "merges.txt",
+    "model.safetensors",
+    "tokenizer.json",
+    "tokenizer_config.json",
+    "vocab.json"
+   ],
+   "bytes": 1207471008
+  },
+  {
+   "repo": "Qwen/Qwen3-Reranker-4B",
+   "revision": "22e683669bc0f0bd69640a1354a6d0aebcfeede5",
+   "pinned_in_code": false,
+   "set_refs_main": true,
+   "used_by": [
+    "reranker:qwen3_4b"
+   ],
+   "files": [
+    ".gitattributes",
+    "1_LogitScore/config.json",
+    "README.md",
+    "chat_template.jinja",
+    "config.json",
+    "config_sentence_transformers.json",
+    "generation_config.json",
+    "merges.txt",
+    "model-00001-of-00002.safetensors",
+    "model-00002-of-00002.safetensors",
+    "model.safetensors.index.json",
+    "modules.json",
+    "sentence_bert_config.json",
+    "special_tokens_map.json",
+    "tokenizer.json",
+    "tokenizer_config.json",
+    "vocab.json"
+   ],
+   "bytes": 8059548421
+  },
+  {
+   "repo": "Snowflake/snowflake-arctic-embed-l-v2.0",
+   "revision": "ac6544c8a46e00af67e330e85a9028c66b8cfd9a",
+   "pinned_in_code": false,
+   "set_refs_main": true,
+   "used_by": [
+    "embedder:arctic"
+   ],
+   "files": [
+    "1_Pooling/config.json",
+    "README.md",
+    "config.json",
+    "config_sentence_transformers.json",
+    "model.safetensors",
+    "modules.json",
+    "sentencepiece.bpe.model",
+    "special_tokens_map.json",
+    "tokenizer.json",
+    "tokenizer_config.json"
+   ],
+   "bytes": 2293471502
+  },
+  {
+   "repo": "Snowflake/snowflake-arctic-embed-m-v2.0",
+   "revision": "95c2741480856aa9666782eb4afe11959938017f",
+   "pinned_in_code": false,
+   "set_refs_main": true,
+   "used_by": [
+    "embedder:arctic_m"
+   ],
+   "files": [
+    ".gitattributes",
+    "1_Pooling/config.json",
+    "README.md",
+    "config.json",
+    "config_sentence_transformers.json",
+    "configuration_hf_alibaba_nlp_gte.py",
+    "model.safetensors",
+    "modeling_hf_alibaba_nlp_gte.py",
+    "modules.json",
+    "special_tokens_map.json",
+    "tokenizer.json",
+    "tokenizer_config.json"
+   ],
+   "bytes": 1238875076
+  },
+  {
+   "repo": "facebook/nllb-200-3.3B",
+   "revision": "1a07f7d195896b2114afcb79b7b57ab512e7b43e",
+   "pinned_in_code": false,
+   "set_refs_main": true,
+   "used_by": [
+    "nllb:3.3b"
+   ],
+   "files": [
+    ".gitattributes",
+    "config.json",
+    "generation_config.json",
+    "pytorch_model-00001-of-00003.bin",
+    "pytorch_model-00002-of-00003.bin",
+    "pytorch_model-00003-of-00003.bin",
+    "pytorch_model.bin.index.json",
+    "sentencepiece.bpe.model",
+    "special_tokens_map.json",
+    "tokenizer.json",
+    "tokenizer_config.json"
+   ],
+   "bytes": 17599745003
+  },
+  {
+   "repo": "facebook/nllb-200-distilled-1.3B",
+   "revision": "7be3e24664b38ce1cac29b8aeed6911aa0cf0576",
+   "pinned_in_code": false,
+   "set_refs_main": true,
+   "used_by": [
+    "nllb:1.3b"
+   ],
+   "files": [
+    ".gitattributes",
+    "config.json",
+    "generation_config.json",
+    "pytorch_model.bin",
+    "sentencepiece.bpe.model",
+    "special_tokens_map.json",
+    "tokenizer.json",
+    "tokenizer_config.json"
+   ],
+   "bytes": 5505071799
+  },
+  {
+   "repo": "facebook/nllb-200-distilled-600M",
+   "revision": "f8d333a098d19b4fd9a8b18f94170487ad3f821d",
+   "pinned_in_code": false,
+   "set_refs_main": true,
+   "used_by": [
+    "nllb:600m"
+   ],
+   "files": [
+    ".gitattributes",
+    "config.json",
+    "generation_config.json",
+    "pytorch_model.bin",
+    "sentencepiece.bpe.model",
+    "special_tokens_map.json",
+    "tokenizer.json",
+    "tokenizer_config.json"
+   ],
+   "bytes": 2482647588
+  },
+  {
+   "repo": "google/embeddinggemma-2",
+   "revision": "f9972ac22e696a105c482202646979e33e4b5a1e",
+   "pinned_in_code": false,
+   "set_refs_main": true,
+   "used_by": [
+    "embedder:gemma2",
+    "embedder:gemma2_ret"
+   ],
+   "files": [
+    ".gitattributes",
+    "1_Pooling/config.json",
+    "2_Normalize/config.json",
+    "README.md",
+    "chat_template.jinja",
+    "config.json",
+    "config_sentence_transformers.json",
+    "model.safetensors",
+    "modules.json",
+    "preprocessor_config.json",
+    "processor_config.json",
+    "sentence_bert_config.json",
+    "tokenizer.json",
+    "tokenizer.model",
+    "tokenizer_config.json"
+   ],
+   "bytes": 1525810627
+  },
+  {
+   "repo": "ibm-granite/granite-embedding-278m-multilingual",
+   "revision": "a9cb5338491faf32b73dd17b714a31821c021bbf",
+   "pinned_in_code": false,
+   "set_refs_main": true,
+   "used_by": [
+    "embedder:granite_278m"
+   ],
+   "files": [
+    ".gitattributes",
+    "1_Pooling/config.json",
+    "README.md",
+    "config.json",
+    "model.safetensors",
+    "modules.json",
+    "sentence_bert_config.json",
+    "sentencepiece.bpe.model",
+    "special_tokens_map.json",
+    "tokenizer.json",
+    "tokenizer_config.json"
+   ],
+   "bytes": 570874099
+  },
+  {
+   "repo": "intfloat/multilingual-e5-base",
+   "revision": "d128750597153bb5987e10b1c3493a34e5a4502a",
+   "pinned_in_code": false,
+   "set_refs_main": true,
+   "used_by": [
+    "embedder:me5_base"
+   ],
+   "files": [
+    ".eval_results/ArguAna.yaml",
+    ".gitattributes",
+    "1_Pooling/config.json",
+    "README.md",
+    "config.json",
+    "model.safetensors",
+    "modules.json",
+    "sentence_bert_config.json",
+    "sentencepiece.bpe.model",
+    "special_tokens_map.json",
+    "tokenizer.json",
+    "tokenizer_config.json"
+   ],
+   "bytes": 1134536483
+  },
+  {
+   "repo": "intfloat/multilingual-e5-large",
+   "revision": "3d7cfbdacd47fdda877c5cd8a79fbcc4f2a574f3",
+   "pinned_in_code": false,
+   "set_refs_main": true,
+   "used_by": [
+    "embedder:me5_large"
+   ],
+   "files": [
+    ".eval_results/ArguAna.yaml",
+    ".eval_results/BrightAopsRetrieval.yaml",
+    ".eval_results/BrightBiologyLongRetrieval.yaml",
+    ".eval_results/BrightBiologyRetrieval.yaml",
+    ".eval_results/BrightEarthScienceLongRetrieval.yaml",
+    ".eval_results/BrightEarthScienceRetrieval.yaml",
+    ".eval_results/BrightEconomicsLongRetrieval.yaml",
+    ".eval_results/BrightEconomicsRetrieval.yaml",
+    ".eval_results/BrightLeetcodeRetrieval.yaml",
+    ".eval_results/BrightPonyLongRetrieval.yaml",
+    ".eval_results/BrightPonyRetrieval.yaml",
+    ".eval_results/BrightPsychologyLongRetrieval.yaml",
+    ".eval_results/BrightPsychologyRetrieval.yaml",
+    ".eval_results/BrightRoboticsLongRetrieval.yaml",
+    ".eval_results/BrightRoboticsRetrieval.yaml",
+    ".eval_results/BrightStackoverflowLongRetrieval.yaml",
+    ".eval_results/BrightStackoverflowRetrieval.yaml",
+    ".eval_results/BrightSustainableLivingLongRetrieval.yaml",
+    ".eval_results/BrightSustainableLivingRetrieval.yaml",
+    ".eval_results/BrightTheoremQAQuestionsRetrieval.yaml",
+    ".eval_results/BrightTheoremQATheoremsRetrieval.yaml",
+    ".gitattributes",
+    "1_Pooling/config.json",
+    "config.json",
+    "model.safetensors",
+    "modules.json",
+    "sentence_bert_config.json",
+    "sentencepiece.bpe.model",
+    "special_tokens_map.json",
+    "tokenizer.json",
+    "tokenizer_config.json"
+   ],
+   "bytes": 2261780436
+  },
+  {
+   "repo": "intfloat/multilingual-e5-large-instruct",
+   "revision": "274baa43b0e13e37fafa6428dbc7938e62e5c439",
+   "pinned_in_code": false,
+   "set_refs_main": true,
+   "used_by": [
+    "embedder:e5_instruct",
+    "embedder:e5_instruct_web"
+   ],
+   "files": [
+    "1_Pooling/config.json",
+    "README.md",
+    "config.json",
+    "config_sentence_transformers.json",
+    "model.safetensors",
+    "modules.json",
+    "sentence_xlm-roberta_config.json",
+    "sentencepiece.bpe.model",
+    "special_tokens_map.json",
+    "tokenizer.json",
+    "tokenizer_config.json"
+   ],
+   "bytes": 1142121329
+  },
+  {
+   "repo": "jinaai/jina-embeddings-v3",
+   "revision": "ab036b023d30b4d1138c4c3bfa9f0c445ab455d6",
+   "pinned_in_code": false,
+   "set_refs_main": true,
+   "used_by": [
+    "embedder:jina_v3"
+   ],
+   "files": [
+    ".gitattributes",
+    "1_Pooling/config.json",
+    "README.md",
+    "config.json",
+    "config_sentence_transformers.json",
+    "custom_st.py",
+    "model.safetensors",
+    "modules.json",
+    "special_tokens_map.json",
+    "tokenizer.json",
+    "tokenizer_config.json"
+   ],
+   "bytes": 1162517850
+  },
+  {
+   "repo": "jinaai/jina-reranker-v2-base-multilingual",
+   "revision": "9cfeff2df7d40d1b78e75e5e9cebec92a99813c9",
+   "pinned_in_code": false,
+   "set_refs_main": true,
+   "used_by": [
+    "reranker:jina_v2_ml"
+   ],
+   "files": [
+    ".gitattributes",
+    ".gitignore",
+    "README.md",
+    "block.py",
+    "config.json",
+    "configuration_xlm_roberta.py",
+    "embedding.py",
+    "mha.py",
+    "mlp.py",
+    "model.safetensors",
+    "modeling_xlm_roberta.py",
+    "special_tokens_map.json",
+    "stochastic_depth.py",
+    "tokenizer.json",
+    "tokenizer_config.json",
+    "xlm_padding.py"
+   ],
+   "bytes": 574115198
+  },
+  {
+   "repo": "jinaai/xlm-roberta-flash-implementation",
+   "revision": "bd55a5ec8e6c0fb1d6c26efb4b6a4a74ce8a88d3",
+   "pinned_in_code": false,
+   "set_refs_main": true,
+   "used_by": [
+    "remote_code"
+   ],
+   "files": [
+    "block.py",
+    "configuration_xlm_roberta.py",
+    "embedding.py",
+    "mha.py",
+    "mlp.py",
+    "modeling_lora.py",
+    "modeling_xlm_roberta.py",
+    "rotary.py",
+    "stochastic_depth.py",
+    "xlm_padding.py"
+   ],
+   "bytes": 175899
+  },
+  {
+   "repo": "mixedbread-ai/mxbai-rerank-large-v2",
+   "revision": "ca7e1ee484c37c0ddd8d178a9a5c33cec575c5e6",
+   "pinned_in_code": false,
+   "set_refs_main": true,
+   "used_by": [
+    "reranker:mxbai_large"
+   ],
+   "files": [
+    ".gitattributes",
+    "1_LogitScore/config.json",
+    "LICENSE",
+    "README.md",
+    "added_tokens.json",
+    "chat_template.jinja",
+    "config.json",
+    "config_sentence_transformers.json",
+    "generation_config.json",
+    "merges.txt",
+    "model.safetensors",
+    "modules.json",
+    "sentence_bert_config.json",
+    "special_tokens_map.json",
+    "tokenizer.json",
+    "tokenizer_config.json",
+    "vocab.json"
+   ],
+   "bytes": 3103404814
+  },
+  {
+   "repo": "nomic-ai/nomic-bert-2048",
+   "revision": "7710840340a098cfb869c4f65e87cf2b1b70caca",
+   "pinned_in_code": false,
+   "set_refs_main": true,
+   "used_by": [
+    "remote_code"
+   ],
+   "files": [
+    "configuration_hf_nomic_bert.py",
+    "modeling_hf_nomic_bert.py"
+   ],
+   "bytes": 105521
+  },
+  {
+   "repo": "nomic-ai/nomic-embed-text-v2-moe",
+   "revision": "1066b6599d099fbb93dfcb64f9c37a7c9e503e85",
+   "pinned_in_code": false,
+   "set_refs_main": true,
+   "used_by": [
+    "embedder:nomic_v2_moe"
+   ],
+   "files": [
+    ".gitattributes",
+    "1_Pooling/config.json",
+    "README.md",
+    "config.json",
+    "config_sentence_transformers.json",
+    "model.safetensors",
+    "modules.json",
+    "sentence_bert_config.json",
+    "sentencepiece.bpe.model",
+    "special_tokens_map.json",
+    "tokenizer.json",
+    "tokenizer_config.json"
+   ],
+   "bytes": 1923355536
+  },
+  {
+   "repo": "sentence-transformers/LaBSE",
+   "revision": "836121a0533e5664b21c7aacc5d22951f2b8b25b",
+   "pinned_in_code": false,
+   "set_refs_main": true,
+   "used_by": [
+    "embedder:labse"
+   ],
+   "files": [
+    ".gitattributes",
+    "1_Pooling/config.json",
+    "2_Dense/config.json",
+    "2_Dense/model.safetensors",
+    "config.json",
+    "config_sentence_transformers.json",
+    "model.safetensors",
+    "modules.json",
+    "sentence_bert_config.json",
+    "special_tokens_map.json",
+    "tokenizer.json",
+    "tokenizer_config.json",
+    "vocab.txt"
+   ],
+   "bytes": 1900941907
+  },
+  {
+   "repo": "sukhrobnurali/uzbek-e5-small",
+   "revision": "f3a557ba5d3c1e6549c20d94231f606ba1d9b337",
+   "pinned_in_code": false,
+   "set_refs_main": true,
+   "used_by": [
+    "embedder:e5_small_uz",
+    "embedder:e5_small_uz_512"
+   ],
+   "files": [
+    ".gitattributes",
+    "1_Pooling/config.json",
+    "README.md",
+    "config.json",
+    "config_sentence_transformers.json",
+    "model.safetensors",
+    "modules.json",
+    "sentence_bert_config.json",
+    "tokenizer.json",
+    "tokenizer_config.json"
+   ],
+   "bytes": 487730539
+  },
+  {
+   "repo": "sukhrobnurali/uzbek-minilm",
+   "revision": "cc59dfeec5c28e6d0f134b4a5709c6ffcbe7c1a3",
+   "pinned_in_code": false,
+   "set_refs_main": true,
+   "used_by": [
+    "embedder:minilm_uz",
+    "embedder:minilm_uz_512"
+   ],
+   "files": [
+    ".gitattributes",
+    "1_Pooling/config.json",
+    "README.md",
+    "config.json",
+    "config_sentence_transformers.json",
+    "model.safetensors",
+    "modules.json",
+    "sentence_bert_config.json",
+    "tokenizer.json",
+    "tokenizer_config.json"
+   ],
+   "bytes": 487730384
+  },
+  {
+   "repo": "unsloth/embeddinggemma-300m",
+   "revision": "bfa3c846ac738e62aa61806ef9112d34acb1dc5a",
+   "pinned_in_code": true,
+   "set_refs_main": false,
+   "used_by": [
+    "embedder:gemma_300m"
+   ],
+   "files": [
+    "1_Pooling/config.json",
+    "2_Dense/config.json",
+    "2_Dense/model.safetensors",
+    "3_Dense/config.json",
+    "3_Dense/model.safetensors",
+    "README.md",
+    "added_tokens.json",
+    "config.json",
+    "config_sentence_transformers.json",
+    "model.safetensors",
+    "modules.json",
+    "sentence_bert_config.json",
+    "special_tokens_map.json",
+    "tokenizer.json",
+    "tokenizer_config.json"
+   ],
+   "bytes": 1264924040
+  }
+ ],
+ "skipped": [
+  {
+   "repo": "mixedbread-ai/mxbai-rerank-base-v2",
+   "used_by": [
+    "reranker:mxbai_base"
+   ],
+   "why": "keshda yo'q"
+  }
+ ]
+}

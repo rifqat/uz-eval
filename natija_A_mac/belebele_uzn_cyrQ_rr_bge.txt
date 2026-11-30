@@ -1,0 +1,22 @@
+Hujjatlar: 488, savollar: 900, qurilma: mps
+
+> arctic Snowflake/snowflake-arctic-embed-l-v2.0
+W1106 07:58:26.115000 96882 .venv/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+  dtype: torch.float32
+  => nDCG@10=0.768  R@1=0.680  R@10=0.861  MRR@10=0.739  vaqt=7.0s
+
+=== Embedding modellar ===
+Model          R@1       R@5      R@10   nDCG@10    MRR@10   vaqt(s)
+--------------------------------------------------------------------
+arctic       0.680     0.826     0.861     0.768     0.739       7.0
+
+> reranker bge BAAI/bge-reranker-v2-m3
+  => nDCG@10=0.878  R@1=0.852  R@10=0.899  MRR@10=0.871  vaqt=283.4s  batch=20  xotira~3.0GB
+
+=== Rerankerlar (arctic top-20 ustida) ===
+Model                        R@1       R@5      R@10   nDCG@10    MRR@10   vaqt(s)
+----------------------------------------------------------------------------------
+arctic + bge               0.852     0.891     0.899     0.878     0.871     283.4
+arctic (rerankersiz)       0.680     0.826     0.861     0.768     0.739       0.0
+
+Natijalar saqlandi: natija_A/belebele_uzn_cyrQ_rr_bge.json

@@ -1,0 +1,56 @@
+{
+ "annotator": "A",
+ "model": "claude-opus-5",
+ "mode": "juftlik",
+ "status_requests": {
+  "ok": 13708
+ },
+ "missing_requests": 0,
+ "resubmitted_ids": 0,
+ "pairs": {
+  "n": 13408,
+  "n_scored": 13408,
+  "dist": {
+   "0": 10791,
+   "1": 1189,
+   "2": 1428
+  },
+  "share_2": 0.10650357995226731,
+  "share_ge1": 0.19518198090692124,
+  "share_0": 0.8048180190930787
+ },
+ "positive_control_source_docs": {
+  "n": 1200,
+  "n_scored": 1200,
+  "dist": {
+   "0": 0,
+   "1": 24,
+   "2": 1176
+  },
+  "share_2": 0.98,
+  "share_ge1": 1.0,
+  "share_0": 0.0,
+  "expected": "2 (kamida 1)"
+ },
+ "negative_control_random_docs": {
+  "n": 300,
+  "n_scored": 300,
+  "dist": {
+   "0": 300,
+   "1": 0,
+   "2": 0
+  },
+  "share_2": 0.0,
+  "share_ge1": 0.0,
+  "share_0": 1.0,
+  "expected": "0"
+ },
+ "usage_total": {
+  "input_tokens": 21062338,
+  "output_tokens": 230163,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0
+ },
+ "cost_usd_batch": 55.53,
+ "prices_date": "2026-10-06"
+}

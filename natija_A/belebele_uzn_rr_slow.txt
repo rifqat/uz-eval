@@ -1,0 +1,34 @@
+Hujjatlar: 488, savollar: 900, qurilma: cuda
+
+> arctic Snowflake/snowflake-arctic-embed-l-v2.0
+  dtype: torch.float32
+  => nDCG@10=0.879  R@1=0.818  R@10=0.937  MRR@10=0.860  vaqt=6.6s
+
+=== Embedding modellar ===
+Model          R@1       R@5      R@10   nDCG@10    MRR@10   vaqt(s)
+--------------------------------------------------------------------
+arctic       0.818     0.914     0.937     0.879     0.860       6.6
+
+> reranker mxbai_large mixedbread-ai/mxbai-rerank-large-v2
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+  dtype: torch.float32
+  => nDCG@10=0.829  R@1=0.723  R@10=0.930  MRR@10=0.797  vaqt=1871.0s  batch=20  xotira~15.2GB
+
+> reranker bge_gemma BAAI/bge-reranker-v2-gemma
+[transformers] We found `hidden_act="gelu"` in this Gemma config. This is a legacy value of the official releases but it is meant to target the tanh approximation. Setting `hidden_act="gelu_pytorch_tanh"` instead.
+  dtype: torch.float32
+  => nDCG@10=0.916  R@1=0.874  R@10=0.952  MRR@10=0.904  vaqt=2168.9s  batch=20  xotira~26.5GB
+
+> reranker qwen3_4b Qwen/Qwen3-Reranker-4B
+  dtype: torch.float32
+  => nDCG@10=0.933  R@1=0.904  R@10=0.956  MRR@10=0.925  vaqt=4852.9s  batch=20  xotira~29.3GB
+
+=== Rerankerlar (arctic top-20 ustida) ===
+Model                        R@1       R@5      R@10   nDCG@10    MRR@10   vaqt(s)
+----------------------------------------------------------------------------------
+arctic + qwen3_4b          0.904     0.951     0.956     0.933     0.925    4852.9
+arctic + bge_gemma         0.874     0.941     0.952     0.916     0.904    2168.9
+arctic (rerankersiz)       0.818     0.914     0.937     0.879     0.860       0.0
+arctic + mxbai_large       0.723     0.892     0.930     0.829     0.797    1871.0
+
+Natijalar saqlandi: natija_A/belebele_uzn_rr_slow.json

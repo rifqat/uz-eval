@@ -1,0 +1,29 @@
+hal qilinadigan juftliklar (|A-B| >= 2): 12
+  7d41772e5895 lex104720_159095_s: A=2 B=0 -> hakam=0 (ok)
+  467d39b19042 lex104720_159353_s: A=0 B=2 -> hakam=0 (ok)
+  7edf01bde50d lex111189_5445337_s: A=2 B=0 -> hakam=2 (ok)
+  97fd8f69f5d3 lex111453_234149_r: A=0 B=2 -> hakam=0 (ok)
+  dd0c5bf23e79 lex180552_186440_s: A=2 B=0 -> hakam=2 (ok)
+  d934a9a0c34e lex6257288_6261516_s: A=2 B=0 -> hakam=0 (ok)
+  7d16ed2fc999 lex6257288_6267355_s: A=2 B=0 -> hakam=0 (ok)
+  24806fb9667e lex97664_8044504_s: A=2 B=0 -> hakam=2 (ok)
+  0330fdd36bbd wiki741099_1_r: A=2 B=0 -> hakam=1 (ok)
+  caa3cc8c1ab6 wiki744715_6_s: A=2 B=0 -> hakam=0 (ok)
+  06f3e5d7b8e2 wiki744715_6_s: A=2 B=0 -> hakam=1 (ok)
+  41ca4f4e422a wiki807459_1_s: A=2 B=0 -> hakam=2 (ok)
+{
+ "n": 12,
+ "agreement": {
+  "with_a": 6,
+  "with_b": 4,
+  "neither": 2,
+  "failed": 0
+ },
+ "usage_total": {
+  "input_tokens": 16891,
+  "output_tokens": 741,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0
+ },
+ "cost_usd": 0.206
+}

@@ -1,0 +1,25 @@
+{
+ "batches": [
+  {
+   "id": "msgbatch_015AQ3A8YVdrw37RR5Jvzrr9",
+   "n": 10000,
+   "created": "2026-11-10T14:39:18",
+   "only_failed": false,
+   "prompt_sha": "eabcf8a18f9b",
+   "model": "claude-opus-5",
+   "effort": "low",
+   "max_tokens": 8000
+  },
+  {
+   "id": "msgbatch_012J1T8puFHLW9ZgM4XTxv2h",
+   "n": 3708,
+   "created": "2026-11-10T14:39:21",
+   "only_failed": false,
+   "prompt_sha": "eabcf8a18f9b",
+   "model": "claude-opus-5",
+   "effort": "low",
+   "max_tokens": 8000
+  }
+ ],
+ "collected_batches": 2
+}

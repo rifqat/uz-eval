@@ -1,0 +1,20 @@
+Hujjatlar: 1263, savollar: 1263, qurilma: mps
+
+> arctic Snowflake/snowflake-arctic-embed-l-v2.0
+W1106 12:02:15.747000 4559 .venv/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+  dtype: torch.float32
+  => nDCG@10=0.887  R@1=0.813  R@10=0.959  MRR@10=0.864  vaqt=8.9s
+
+=== Embedding modellar ===
+Model          R@1       R@5      R@10   nDCG@10    MRR@10   vaqt(s)
+--------------------------------------------------------------------
+arctic       0.813     0.933     0.959     0.887     0.864       8.9
+
+> reranker mxbai_large mixedbread-ai/mxbai-rerank-large-v2
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+  dtype: torch.float32
+  => nDCG@10=0.825  R@1=0.709  R@10=0.936  MRR@10=0.789  vaqt=2340.0s  batch=20  xotira~17.1GB
+
+> reranker bge_gemma BAAI/bge-reranker-v2-gemma
+[transformers] We found `hidden_act="gelu"` in this Gemma config. This is a legacy value of the official releases but it is meant to target the tanh approximation. Setting `hidden_act="gelu_pytorch_tanh"` instead.
+  dtype: torch.float32

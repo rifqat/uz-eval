@@ -1,0 +1,58 @@
+{
+ "annotator": "hakam",
+ "n": 6,
+ "labels": [
+  {
+   "pair_id": "720515f1f9b6",
+   "qid": "lex111189_5445337_s",
+   "doc_id": "lex104720_158803",
+   "score": 0,
+   "note": "hakam claude-fable-5; A=0 B=2"
+  },
+  {
+   "pair_id": "b65a3f831ae4",
+   "qid": "lex4674902_4679868_s",
+   "doc_id": "lex4674902_4681587",
+   "score": 0,
+   "note": "hakam claude-fable-5; A=0 B=2"
+  },
+  {
+   "pair_id": "5c7cd87411ed",
+   "qid": "lex97664_1736881_r",
+   "doc_id": "lex4674902_4681479",
+   "score": 2,
+   "note": "hakam claude-fable-5; A=2 B=0"
+  },
+  {
+   "pair_id": "b2f0138ff96a",
+   "qid": "wiki744715_6_s",
+   "doc_id": "wiki964376_11",
+   "score": 2,
+   "note": "hakam claude-fable-5; A=2 B=0"
+  },
+  {
+   "pair_id": "9a5f180c89cc",
+   "qid": "wiki750416_1_s",
+   "doc_id": "wiki15728_0",
+   "score": 0,
+   "note": "hakam claude-fable-5; A=0 B=2"
+  },
+  {
+   "pair_id": "0ef5dd4d5782",
+   "qid": "wiki783748_8_s",
+   "doc_id": "wiki744715_1",
+   "score": 0,
+   "note": "hakam claude-fable-5; A=2 B=0"
+  }
+ ],
+ "llm": {
+  "model": "claude-fable-5",
+  "mode": "juftlik",
+  "effort": "low",
+  "max_tokens": 8000,
+  "prompt_version": "v2",
+  "prompt_sha": "eabcf8a18f9b",
+  "selection": "|A-B| >= 2",
+  "blind": true
+ }
+}

@@ -1,0 +1,21 @@
+  50/200
+  100/200
+  150/200
+  200/200
+{
+ "model": "claude-opus-5",
+ "sample": 200,
+ "mean_input_tokens_sample": 12209.315,
+ "max_input_tokens_sample": 48182,
+ "tokens_per_char": 0.547783903881555,
+ "fixed_part_est": 1144.4033340958813,
+ "est_total_input_tokens": 13160281,
+ "n_requests": 1200,
+ "est_input_cost_batch_usd": 32.90070417499081,
+ "prices_per_mtok": {
+  "input": 5.0,
+  "output": 25.0,
+  "date": "2026-10-06",
+  "batch_discount": 0.5
+ }
+}
